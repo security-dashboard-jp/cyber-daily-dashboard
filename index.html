@@ -497,54 +497,81 @@
       /*REPORT_DATA_START*/
 var REPORT_DATA = {
   "meta": {
-    "dateValue": "2026-12-07",
-    "dateLabel": "2026/12/07",
+    "dateValue": "2026-12-08",
+    "dateLabel": "2026/12/08",
     "dateOptions": [
       {
-        "value": "2026-12-07",
-        "label": "2026/12/07"
+        "value": "2026-12-08",
+        "label": "2026/12/08"
       }
     ],
-    "period": "対象期間: 主に 2026-12-05〜2026-12-07 公表分"
+    "period": "対象期間: 主に 2026-12-06〜2026-12-08 公表分"
   },
   "snsTrial": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "findings": [
       {
-        "angle": "ジャーナリストの構図付け：ChromeのP-256信頼停止を「NSAのポスト量子警告への初の公的な対応」と位置づけた。NSA勧告→Chrome措置の因果の並びは、単体の発表記事には出にくい切り口。",
-        "author": "Kevin Collier (@kevincollier.bsky.social)",
-        "posted_at": "2026-12-05T04:07（表示時刻、タイムゾーン未確認）",
+        "angle": "「半分のウェブを暗号化するツール」の既定変更という規模感。Chromeの3/15期限を受けたエコシステム側の対応で、利用者は自動更新（snap）で受け取れるが手動設定者は対応が必要。MTC／ML-KEM／ML-DSAへの準備も進行中。",
+        "author": "Paktechstan (@hamzafaisal.bsky.social)",
+        "posted_at": "2026-12-06T12:34:06Z",
         "source": "Bluesky",
-        "summary": "「私の知る限り、NSAのポスト量子暗号への即時移行警告に対する初の公的な対応だ。来年3月15日以降、Google ChromeはP-256暗号を使うWebサイト証明書を信頼しなくなる」と投稿。Google Security Blog「Keeping HTTPS Connections Safe in Chrome」へリンク。",
+        "summary": "EFFがCertbotの既定証明書をP-256からP-384へ切り替える（最優先事項）。約5000万ドメインを管理するツールで、新規・更新証明書がP-384で発行されるようになる。",
         "uniqueness": "既出",
-        "url": "https://bsky.app/profile/kevincollier.bsky.social/post/3n3uiedfpbc2a"
+        "url": "https://bsky.app/profile/hamzafaisal.bsky.social/post/3n3ytdlf6x227"
       },
       {
-        "angle": "返信で「期限後もCAがP-256鍵を発行し続けた場合、このタイムラインはどうなるのか」という実務的な問いが付いた。CA側の発行継続という、発表記事では触れられにくい論点。",
-        "author": "Łukasz Olejnik (@lukaszolejnik.bsky.social)",
-        "posted_at": "2026-12-04T07:58:41Z",
+        "angle": "ベンダー自らの期限前倒し。2026年末までに内部CA等がPQC対応、2027年Q1にMTC（Merkle Tree Certificate）発行開始、重要ベンダーにもPQC利用を義務付け。",
+        "author": "Cloudflare (@cloudflare.social)",
+        "posted_at": "2026-12-03T07:23（表示時刻、タイムゾーン未確認）",
         "source": "Bluesky",
-        "summary": "「GoogleがECDSA P-256（secp256r1）を信頼しないと発表。信頼停止は2027年3月15日から。GoogleはP-256サーバー鍵からの移行を強く推奨」と投稿。Google Security Blogへリンク。",
+        "summary": "完全ポスト量子化の期限を2029年から2027年に前倒し。AI加速研究とNSA／CISA／ONCDの12/2共同声明を受けた判断。",
         "uniqueness": "既出",
-        "url": "https://bsky.app/profile/lukaszolejnik.bsky.social/post/3n3tczbmih22a"
+        "url": "https://bsky.app/profile/cloudflare.social/post/3n3rbdfqgg32q"
       },
       {
-        "angle": "日本のSynology NAS利用者向けの具体的な緩和策（当面HTTP/2を切る）を提示した日本語記事の共有。IPA・JPCERT/CCの注意喚起（11/19）を受けた家庭向けの実践的アドバイスという切り口。",
-        "author": "kurashikibouzu (@kurashikibouzu.bsky.social)",
-        "posted_at": "2026-11-23T00:20:05Z",
+        "angle": "P-256信頼停止がChromeだけでなくEdge／WebView2にも波及する点。",
+        "author": "TechHelpKB.com (@techhelpkb.bsky.social)",
+        "posted_at": "2026-12-06T14:55:33Z",
         "source": "Bluesky",
-        "summary": "「同じ欠陥は自宅のファイルボックスにもあった ― nginxの脆弱性と、Synology NAS所有者が当面HTTP/2を切るべき理由」と題するSecurity Lab記事を共有。2026年11月18日にnginxの複数脆弱性が公開され、翌19日にIPAとJPCERT/CCが注意喚起した経緯を紹介。",
+        "summary": "Chromeと同様、2027年3月15日からEdgeもECDSA P-256 CA鍵を使うサイトに警告を表示する。WebView2アプリにも及ぶ（Neowin記事の共有）。",
         "uniqueness": "既出",
-        "url": "https://bsky.app/profile/kurashikibouzu.bsky.social/post/3n2wub4wjt22i"
+        "url": "https://bsky.app/profile/techhelpkb.bsky.social/post/3n3z3alguek2p"
       },
       {
-        "angle": "ジャーナリストによる総合：AI支援の脆弱性研究の多産化→各社のパッチ頻度急増→不安定なソフトが連鎖障害を起こした、という「障害の一般理論」。返信では「テストより速くパッチを当てれば不安定になるのは意思決定の問題」「パッチ自体もAIで書かれている」などの実務者議論が続いた。",
-        "author": "Kevin Collier (@kevincollier.bsky.social)",
-        "posted_at": "2026-11-21T14:28（表示時刻、タイムゾーン未確認）",
+        "angle": "Chromiumの公開コードレビュー履歴からのフォレンジック。Googleは動機を説明しておらず、NSA警告との因果は未確認と筆者自身が明記している。",
+        "author": "SkynetAndChill (@druce.ai)",
+        "posted_at": "2026-12-06T13:55:04Z",
         "source": "Bluesky",
-        "summary": "「政府とテックのリーダーたちが今週、相次ぐ障害の一般理論で一致した（どの企業も自社の障害原因だとは言っていないが）。AI支援の脆弱性研究が非常に多産になり、誰もがかつてないほど大量にパッチを当てているため、皆が不安定なソフトウェアの上にいる、というもの」と投稿。",
+        "summary": "GoogleがNSAのAI暗号警告の11日前に、Chromeのリモート設定（Variations）署名鍵をP-256単独からML-DSA-44＋P-256のハイブリッド複合鍵3本へ急遽切り替えた。旧鍵は一度ハイブリッド署名シードを受け取ると恒久的に不信任化される一方通行の移行。",
         "uniqueness": "既出",
-        "url": "https://bsky.app/profile/kevincollier.bsky.social/post/3n2u5kbadrs2q"
+        "url": "https://bsky.app/profile/druce.ai/post/3n3yxug2bul2j"
+      },
+      {
+        "angle": "「静かに」配信された緊急更新で、何を直すのか公式に説明がない点。12月Patch Tuesday当日の前触れとしても注目。",
+        "author": "Neowin (@neowin.net)",
+        "posted_at": "2026-12-06T08:41:00Z",
+        "source": "Bluesky",
+        "summary": "MicrosoftがWindows 11 24H2／25H2／26H2向けに緊急の帯域外OOBE更新KB5130475を静かに配信。初期セットアップ時のみ適用され、変更履歴に修正内容の記載なし。",
+        "uniqueness": "既出",
+        "url": "https://bsky.app/profile/neowin.net/post/3n3ygcqbpus2y"
+      },
+      {
+        "angle": "自社センサーネットワークの観測データ（探索IPの動き）という一次情報。同じIP群がFortiWebやCisco ISEも確認している。",
+        "author": "CrowdSec (@crowdsec.bsky.social)",
+        "posted_at": "2026-11-23T05:32（表示時刻、タイムゾーン未確認）",
+        "source": "Bluesky",
+        "summary": "CVE-2026-39813（CVSS 9.8）はFortiSandboxのバージョン・設定バックアップを無認証で読める欠陥。11月18日以降、自社ネットワークで24のIPによる探索を観測。",
+        "uniqueness": "独自",
+        "url": "https://bsky.app/profile/crowdsec.bsky.social/post/3n2yaktpqnc2d"
+      },
+      {
+        "angle": "管理者向けサービスヘルス情報の解説。月例パッチ当日に現場が直面する運用上の注意点。",
+        "author": "KBY Technologies (@kbytech.bsky.social)",
+        "posted_at": "2026-12-06T03:30（表示時刻、タイムゾーン未確認）",
+        "source": "Bluesky",
+        "summary": "Windows Updateの適用中、Intuneデバイスがチェックインを逃してポリシーやアプリの配信が遅れる問題。Microsoftの修正は12月9日予定。それまでは手動同期で回避（サービスヘルス通知IT1549049の解説）。",
+        "uniqueness": "独自",
+        "url": "https://bsky.app/profile/kbytech.bsky.social/post/3n3yprr66ir2h"
       }
     ]
   },
@@ -561,17 +588,17 @@ var REPORT_DATA = {
     {
       "icon": "radar",
       "bg": "var(--critical)",
-      "badge": "34",
+      "badge": "38",
       "label": "脆弱性",
-      "sub": "緊急 34件",
+      "sub": "緊急 38件",
       "target": "vulnerabilities",
-      "ariaLabel": "脆弱性（緊急 34件）へ移動する",
+      "ariaLabel": "脆弱性（緊急 38件）へ移動する",
       "sev": "緊急"
     },
     {
       "icon": "shield",
       "bg": "#7a271a",
-      "badge": "8",
+      "badge": "9",
       "label": "KEV",
       "sub": "悪用確認済み",
       "target": "vulnerabilities",
@@ -581,16 +608,16 @@ var REPORT_DATA = {
     {
       "icon": "bug",
       "bg": "var(--accent)",
-      "badge": "37",
+      "badge": "41",
       "label": "脆弱性一覧",
-      "sub": "全37件",
+      "sub": "全41件",
       "target": "vulnerabilities",
-      "ariaLabel": "脆弱性一覧（全37件）へ移動する"
+      "ariaLabel": "脆弱性一覧（全41件）へ移動する"
     },
     {
       "icon": "checklist",
       "bg": "#027a48",
-      "badge": "11",
+      "badge": "15",
       "label": "対策",
       "sub": "やること一覧",
       "target": "countermeasures",
@@ -599,38 +626,38 @@ var REPORT_DATA = {
     {
       "icon": "pin",
       "bg": "var(--medium)",
-      "badge": "13",
+      "badge": "16",
       "label": "国内事案",
-      "sub": "13件",
+      "sub": "16件",
       "target": "incidents",
-      "ariaLabel": "国内事案（13件）へ移動する"
+      "ariaLabel": "国内事案（16件）へ移動する"
     },
     {
       "icon": "database",
       "bg": "#b54708",
       "badge": null,
       "label": "漏洩件数",
-      "sub": "約1,328万件",
+      "sub": "約1,615万件",
       "target": "incidents",
-      "ariaLabel": "漏洩件数（約1,328万件）へ移動する"
+      "ariaLabel": "漏洩件数（約1,615万件）へ移動する"
     },
     {
       "icon": "building",
       "bg": "#363f72",
-      "badge": "4",
+      "badge": "5",
       "label": "ベンダー",
-      "sub": "4件更新",
+      "sub": "5件更新",
       "target": "vendor",
-      "ariaLabel": "ベンダー（4件更新）へ移動する"
+      "ariaLabel": "ベンダー（5件更新）へ移動する"
     },
     {
       "icon": "landmark",
       "bg": "#363f72",
-      "badge": "3",
+      "badge": "6",
       "label": "IPA・SCS",
-      "sub": "3件掲載",
+      "sub": "6件掲載",
       "target": "ipa",
-      "ariaLabel": "IPA・SCS（3件掲載）へ移動する"
+      "ariaLabel": "IPA・SCS（6件掲載）へ移動する"
     },
     {
       "icon": "instagram",
@@ -651,23 +678,23 @@ var REPORT_DATA = {
       "ariaLabel": "質問（五月に聞く）へ移動する"
     }
   ],
-  "xStatus": "X: X API未接続のため未確認（X引用は二次情報のみ確認。本日は 本日確認できず。TeamCity・OpenEMRの二次報道はX投稿の引用を含まない。X投稿URL・拡散状況は未確認／取得不可）",
+  "xStatus": "X: X API未接続のため未確認（X引用は二次情報のみ確認。本日は 本日確認できず。Exchangeゼロデイ・Edimax等の二次記事はX投稿の引用を含まない。X投稿URL・拡散状況は未確認／取得不可）",
   "forecast": {
     "level": "嵐",
     "statsLines": [
-      "緊急 34 ・ 高 2 ・ KEV 8",
-      "国内 13 ・ 漏洩 約1,328万件"
+      "緊急 38 ・ 高 2 ・ KEV 9",
+      "国内 16 ・ 漏洩 約1,615万件"
     ],
     "patterns": [
       {
         "topic": "サイバー",
         "face": "serious",
-        "text": "今日も「嵐」だよ。CVSS 10.0が2件も新規に飛び込んできたよ。AIゲートウェイのLiteLLM（CVE-2026-145672）はログインなしでマスターキーやAPIキーが漏れる欠陥で、Enterprise版プロキシを使っていたら今日中に更新とキーの再発行を。パッケージマネージャのpnpm（CVE-2026-145650）も10.0だよ。さらに今日はAzure API ManagementとPingIDMのKEV対応期限の当日。まだの人は今日中に片付けよう。国内ではバリューHR（約12.9万人、保険証番号含む）、クルーズ（旅券番号含む約4,000件）、大阪ガス（9サービス停止）と漏えい・不正アクセスの公表が続いているよ。今日から脆弱性ごとに「現実度」バッジ（試行）を付け始めたよ。悪用が確認済みかどうかがひと目で分かるようにしたよ。月曜だから週間まとめ版も一緒に届けるね。気になることがあれば聞いてね。"
+        "text": "今日も「嵐」だよ。Microsoft Exchange Serverにパッチ未提供のゼロデイ（CVE-2026-145693）が来たよ。悪用が確認されていて、KEVにも追加されたよ。オンプレのExchangeを使っていたら、今日中に緊急の緩和策が効いているか確認してね。Edimaxのルーターは検証コードが公開済み、Tendaにも新しい欠陥が出ているよ。国内では西武グループの約286万人分の漏えいが公表されたよ。PASMOの番号も含まれているから、該当する人は利用履歴とチャージの確認を。今日から「現実度」バッジに確認範囲も付けるようになったよ。どこまで調べたかがひと目で分かるようにしたよ。気になることがあれば聞いてね。"
       },
       {
         "topic": "ベンダー",
         "face": "serious",
-        "text": "ベンダー情報だよ。今日は Synology に公式更新があったよ。SA_26_11（CVE-2026-13136 CVSS 10.0、ほかCVE-2025-15660 9.6／CVE-2026-13135 5.3）。MailPlus Serverの認可不備で未認証の攻撃者が任意ファイルの読み書きとDoSが可能。12-05日報未掲載のため今号で新規掲載。CMS（SA-26:24）・DSM（SA-26:21）は継続注意12/06・12/07の新規更新なし。 ほか 3 件のベンダー更新も確認してるよ。"
+        "text": "ベンダー情報だよ。今日は Synology に公式更新があったよ。SA_26_11（CVE-2026-13136 CVSS 10.0、ほかCVE-2025-15660 9.6／CVE-2026-13135 5.3）。MailPlus Serverの認可不備で未認証の攻撃者が任意ファイルの読み書きとDoSが可能。12-05日報未掲載のため今号で新規掲載。CMS（SA-26:24）・DSM（SA-26:21）は継続注意12/06・12/07の新規更新なし。CMS（SA-26:24）の修正版は3.2.1-1259等。12/08の新規更新なし。 ほか 4 件のベンダー更新も確認してるよ。"
       },
       {
         "topic": "グルメ",
@@ -686,43 +713,43 @@ var REPORT_DATA = {
       "rank": 1,
       "severity": "緊急",
       "followup": false,
-      "title": "LiteLLM Enterprise版プロキシ 未認証ファイル読み取り",
-      "meta": "CVE-2026-145672 ・ CVSS 10.0 (v3) ・ 悪用報告なし（2026-12-07時点）。KEV未掲載",
-      "overview": "AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。",
-      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなし",
-      "url": "Enterprise版プロキシを1.103.10／1.104.8／1.105.6／1.106.5以上へ更新し、マスターキーと各プロバイダのAPIキーを再発行。検証：一次情報で確認（GitHubアドバイザリ・NVD）",
-      "ask": "「LiteLLM Enterprise版プロキシ 未認証ファイル読み取り」について、まず何をすべき？"
+      "title": "Microsoft Exchange Server SE OWA XSS ゼロデイ",
+      "meta": "CVE-2026-145693 ・ CVSS 9.3 (v3) ・ 悪用確認済み（Microsoftが「Exploitation Detected」。KEV追加 2026-12-07、CISAの対応目安 2026-12-10）",
+      "overview": "オンプレミスのExchange Server Subscription Edition（SE）のWebメール「Outlook on the web（OWA）」に、細工したメールを開くだけで任意のJavaScriptが実行される欠陥。攻撃者にアカウントは不要で、被害者のOWAセッションでメールの読み取り・送信ができる。Microsoftが12/06に公表し、悪用の確認を明言。恒久の修正版は未提供。Exchange Onlineは対象外。2016／2019はサポート終了のため修正版は提供されない。",
+      "action": "悪用確認済み／根拠：CISA KEV掲載（2026-12-07追加）・Microsoft「Exploitation Detected」",
+      "url": "Exchange Emergency Mitigation Service（EEMS）でCVE-2026-42897用の緩和策を再適用（2026年6月以降の更新が入ったSEでは自動）。EEMSが使えない環境はExchange On-premises Mitigation Tool（EOMT）で手動適用。恒久修正版の公開を待って更新。検証：一次情報で確認（CISAアラート・MSRC・Exchange Teamブログ）",
+      "ask": "「Microsoft Exchange Server SE OWA XSS ゼロデイ」について、まず何をすべき？"
     },
     {
       "rank": 2,
       "severity": "緊急",
       "followup": true,
-      "title": "Azure API Management 権限昇格",
-      "meta": "CVE-2026-139934 ・ CVSS 9.8 (v3) ・ 悪用確認済み（Microsoftが「Exploitation Detected」）。KEV追加 2026-12-04、対応期限 本日2026-12-07",
-      "overview": "【続報】KEV対応期限は本日12/07。12/05・12/06・12/07の新規情報なし。企業がAPIを公開・管理するクラウドサービス「Azure API Management」の旧来版（Classic）に、ログインなしで管理操作ができる欠陥。攻撃者は保存されていたAPIの秘密情報（Named Values、サブスクリプションキー、管理APIトークン等）を盗める。Microsoftは11/19に基盤側の修正を済ませたが、それまでに盗まれた秘密情報は今も有効なため、利用者側での秘密情報のローテーションが必須。",
-      "action": "悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）・Microsoft「Exploitation Detected」",
-      "url": "秘密情報のローテーション、Service Health通知MZK9-GH0の確認。対象外：APIM v2全tier、Classic Consumption tier。検証：一次情報で確認（CISAアラート・MSRC）",
-      "ask": "「Azure API Management 権限昇格」について、まず何をすべき？"
+      "title": "LiteLLM Enterprise版プロキシ 未認証ファイル読み取り",
+      "meta": "CVE-2026-145672 ・ CVSS 10.0 (v3) ・ 悪用報告なし（2026-12-08時点）。KEV未掲載",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。",
+      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなし（範囲：ベンダー公式・NVD・KEV）",
+      "url": "Enterprise版プロキシを1.103.10／1.104.8／1.105.6／1.106.5以上へ更新し、マスターキーと各プロバイダのAPIキーを再発行。検証：一次情報で確認（GitHubアドバイザリ・NVD）",
+      "ask": "「LiteLLM Enterprise版プロキシ 未認証ファイル読み取り」について、まず何をすべき？"
     },
     {
       "rank": 3,
       "severity": "緊急",
-      "followup": true,
-      "title": "PingIDM スクリプト実行・権限昇格",
-      "meta": "CVE-2026-80325／80326 ・ CVSS 9.3 (v3) ・ 悪用確認済み（CISA KEV）。KEV追加 2026-12-04、対応期限 本日2026-12-07",
-      "overview": "【続報】KEV対応期限は本日12/07。12/05・12/06・12/07の新規情報なし。社員のIDや権限を一元管理するサーバ製品PingIDMで、一般権限のアカウントでもサーバ上で任意のスクリプトを実行できたり（80325）、本来見られない項目にアクセスできたり（80326）して、ID管理システム全体を乗っ取られる恐れ。「誰が何に入れるか」を決める要のため影響が大きい。",
-      "action": "悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）",
-      "url": "8.1.2／8.0.3／7.5.4へ更新。アップグレードだけでは不十分で構成変更も必須。7.4／7.3系は修正版がなく7.5.4以降へ移行。検証：一次情報で確認（CISAアラート＋CVEレコード。Ping公式アドバイザリ原文は要ログインのため未確認）",
-      "ask": "「PingIDM スクリプト実行・権限昇格」について、まず何をすべき？"
+      "followup": false,
+      "title": "Edimax BR-6288ACL 未認証リモートコード実行",
+      "meta": "CVE-2026-145767 ほか3件 ・ CVSS 10.0 (v3) ・ 検証コード公開済み（GitHub）。悪用未確認（2026-12-08時点）。KEV未掲載",
+      "overview": "家庭・小規模オフィス向けルーター「Edimax BR-6288ACL」（ファームウェア1.12）のWeb管理画面に、ログインなしでOSコマンドを実行できる欠陥が4件。/goform/formAcceptなどの細工した引数でリモートから任意コマンドが実行される。検証コードがGitHubで公開済み。悪用の確認はなし。修正版は未確認。",
+      "action": "攻撃コード公開（悪用未確認）／根拠：NVDにPoC公開ありと記載・GitHubに検証コードあり。KEV未掲載・悪用未確認",
+      "url": "該当ルーターの利用を確認し、管理画面の外部公開を遮断・隔離。修正版の公開を待つ。検証：一次情報で確認（NVD・GitHub）",
+      "ask": "「Edimax BR-6288ACL 未認証リモートコード実行」について、まず何をすべき？"
     },
     {
       "rank": 4,
       "severity": "緊急",
-      "followup": false,
+      "followup": true,
       "title": "pnpm パストラバーサル",
-      "meta": "CVE-2026-145650 ・ CVSS 10.0 (v3) ・ 悪用報告なし（2026-12-07時点）。KEV未掲載",
-      "overview": "開発現場で広く使われるパッケージマネージャ「pnpm」12.0.0〜12.9.xに、悪意ある依存関係が細工したバージョン文字列でストア外へファイルを書き込める欠陥。enable-global-virtual-store有効時、gitフックなどのファイルを上書きされ、コード実行される恐れ。",
-      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-jg5c-8mvg-5wph・NVD。公開PoC・KEVなし",
+      "meta": "CVE-2026-145650 ・ CVSS 10.0 (v3) ・ 悪用報告なし（2026-12-08時点）。KEV未掲載",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。開発現場で広く使われるパッケージマネージャ「pnpm」12.0.0〜12.9.xに、悪意ある依存関係が細工したバージョン文字列でストア外へファイルを書き込める欠陥。enable-global-virtual-store有効時、gitフックなどのファイルを上書きされ、コード実行される恐れ。",
+      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-jg5c-8mvg-5wph・NVD。公開PoC・KEVなし（範囲：ベンダー公式・NVD・KEV）",
       "url": "pnpmを12.10.0以上へ更新。enable-global-virtual-storeを利用している環境は特に確認。検証：一次情報で確認（GitHubアドバイザリ・NVD）",
       "ask": "「pnpm パストラバーサル」について、まず何をすべき？"
     },
@@ -730,22 +757,102 @@ var REPORT_DATA = {
       "rank": 5,
       "severity": "緊急",
       "followup": false,
-      "title": "Memphis 既定ルートパスワード",
-      "meta": "CVE-2026-145825 ・ CVSS 9.8 (v3) ・ 悪用報告なし（2026-12-07時点）。KEV未掲載",
-      "overview": "メッセージ配信の仲立ちをするミドルウェア「Memphis」1.4.4までに、ROOT_PASSWORDを設定していないと既定のルートパスワードが有効になる欠陥。ログインなしで管理者として入り、ユーザ・テナント・配信データを操作される恐れ。",
-      "action": "技術情報のみ（攻撃コードなし）／根拠：GitHub公開ソースに既定パスワードの記載あり。公開の攻撃コード・KEVなし",
-      "url": "ROOT_PASSWORDを設定し、1.4.4より新しい修正版の有無を確認。管理APIの外部公開を遮断。検証：一次情報で確認（NVD・GitHub）",
-      "ask": "「Memphis 既定ルートパスワード」について、まず何をすべき？"
+      "title": "Tenda AC5／AC8 未認証リモートコード実行",
+      "meta": "CVE-2026-144940／145883 ・ CVSS 9.9 (v3) ・ 悪用報告なし（2026-12-08時点）。KEV未掲載",
+      "overview": "家庭向けルーター「Tenda AC5」（03.03.14.11）・「Tenda AC8」（02.03.01.90）のWeb管理画面に、ログインなしでリモートから悪用できるバッファオーバーフローの欠陥。AC5は12/02公表のCVE-2026-144937（ucloud）とは別の欠陥。修正版は未確認。悪用・PoCの報告なし。",
+      "action": "技術情報のみ（攻撃コードなし）／根拠：NVD。公開PoC・KEVなし（範囲：NVD・KEV）",
+      "url": "該当ルーターの利用を確認し、管理画面の外部公開を遮断・隔離。修正版の公開を待つ。検証：一次情報で確認（NVD）",
+      "ask": "「Tenda AC5／AC8 未認証リモートコード実行」について、まず何をすべき？"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-145693",
+      "sev": "緊急",
+      "product": "Microsoft Exchange Server Subscription Edition",
+      "vendor": "Microsoft",
+      "category": "メールサーバ",
+      "type": "OWAのクロスサイトスクリプティング。細工したメールをOWAで開くと任意のJavaScriptが実行され、被害者のメールを読み取り・送信される。恒久修正版は未提供",
+      "cvss": "9.3",
+      "exploit": "悪用確認済み（Microsoft）",
+      "verify": "KEV掲載（2026-12-07追加）／CISAの対応目安 2026-12-10",
+      "kev": "KEV掲載",
+      "deadline": "",
+      "route": "一次情報で確認",
+      "os": "Windows Server / オンプレミス",
+      "affected": "全更新レベル（SE）",
+      "fixed": "恒久修正版は未提供。緊急緩和策：EEMSでCVE-2026-42897用の緩和策を再適用（2026年6月以降の更新が入ったSEでは自動）、またはEOMTで手動適用",
+      "action": "悪用確認済み／根拠：CISA KEV掲載（2026-12-07追加）・Microsoft「Exploitation Detected」",
+      "overview": "オンプレミスのExchange Server Subscription Edition（SE）のWebメール「Outlook on the web（OWA）」に、細工したメールを開くだけで任意のJavaScriptが実行される欠陥。攻撃者にアカウントは不要で、被害者のOWAセッションでメールの読み取り・送信ができる。Microsoftが12/06に公表し、悪用の確認を明言。恒久の修正版は未提供。Exchange Onlineは対象外。2016／2019はサポート終了のため修正版は提供されない。",
+      "url": "CISA KEV"
+    },
+    {
+      "cve": "CVE-2026-145767 ほか3件",
+      "sev": "緊急",
+      "product": "Edimax BR-6288ACL",
+      "vendor": "Edimax",
+      "category": "ネットワーク機器",
+      "type": "未認証のOSコマンドインジェクション（145767 formAccept、145769、145771 wlgetHiddenSSID、145858 mp）。リモートから任意コマンド実行が可能で検証コードが公開済み",
+      "cvss": "10.0",
+      "exploit": "検証コード公開済み・悪用未確認",
+      "verify": "KEV未掲載",
+      "kev": "",
+      "deadline": "",
+      "route": "一次情報で確認（修正版は未確認）",
+      "os": "組込みファームウェア",
+      "affected": "1.12",
+      "fixed": "修正版未確認",
+      "action": "Edimax BR-6288ACLを修正版（修正版未確認）へ更新",
+      "overview": "未認証のOSコマンドインジェクション（145767 formAccept、145769、145771 wlgetHiddenSSID、145858 mp）。リモートから任意コマンド実行が可能で検証コードが公開済みの不具合です。1.12 が影響を受けます。修正版は 修正版未確認 です。",
+      "url": "一次情報（NVD）"
+    },
+    {
+      "cve": "CVE-2026-144940",
+      "sev": "緊急",
+      "product": "Tenda AC5",
+      "vendor": "Tenda",
+      "category": "ネットワーク機器",
+      "type": "スタックベース・バッファオーバーフロー。リモートから悪用可能。CVE-2026-144937とは別の欠陥",
+      "cvss": "9.9",
+      "exploit": "悪用報告なし",
+      "verify": "KEV未掲載",
+      "kev": "",
+      "deadline": "",
+      "route": "一次情報で確認（修正版は未確認）",
+      "os": "組込みファームウェア",
+      "affected": "03.03.14.11",
+      "fixed": "修正版未確認",
+      "action": "技術情報のみ（攻撃コードなし）／根拠：NVD。公開PoC・KEVなし（範囲：NVD・KEV）",
+      "overview": "家庭向けルーター「Tenda AC5」（03.03.14.11）・「Tenda AC8」（02.03.01.90）のWeb管理画面に、ログインなしでリモートから悪用できるバッファオーバーフローの欠陥。AC5は12/02公表のCVE-2026-144937（ucloud）とは別の欠陥。修正版は未確認。悪用・PoCの報告なし。",
+      "url": "一次情報（NVD）"
+    },
+    {
+      "cve": "CVE-2026-145883",
+      "sev": "緊急",
+      "product": "Tenda AC8",
+      "vendor": "Tenda",
+      "category": "ネットワーク機器",
+      "type": "バッファオーバーフロー。リモートから悪用可能",
+      "cvss": "9.9",
+      "exploit": "悪用報告なし",
+      "verify": "KEV未掲載",
+      "kev": "",
+      "deadline": "",
+      "route": "一次情報で確認（修正版は未確認）",
+      "os": "組込みファームウェア",
+      "affected": "02.03.01.90_multi",
+      "fixed": "修正版未確認",
+      "action": "Tenda AC8を修正版（修正版未確認）へ更新",
+      "overview": "バッファオーバーフロー。リモートから悪用可能の不具合です。02.03.01.90_multi が影響を受けます。修正版は 修正版未確認 です。",
+      "url": "一次情報（NVD）"
+    },
     {
       "cve": "CVE-2026-145672",
       "sev": "緊急",
       "product": "BerriAI LiteLLM",
       "vendor": "BerriAI",
       "category": "AIゲートウェイ",
-      "type": "Enterpriseライセンス版プロキシの未認証ファイル読み取り。コールバック引数（gcs_path_service_account等）でローカルファイルのパスを指定でき、プロキシが読み取って攻撃者指定のURLへ送る。/proc/self/environからマスターキーと各プロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ",
+      "type": "【続報】12/07から継続。12/08の新規情報なし。Enterpriseライセンス版プロキシの未認証ファイル読み取り。コールバック引数（gcs_path_service_account等）でローカルファイルのパスを指定でき、プロキシが読み取って攻撃者指定のURLへ送る。/proc/self/environからマスターキーと各プロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ",
       "cvss": "10.0",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -755,8 +862,8 @@ var REPORT_DATA = {
       "os": "OS非依存 / 未確認",
       "affected": "Enterpriseライセンス版プロキシ（1.103.10未満／1.104系は1.104.8未満／1.105系は1.105.6未満／1.106系は1.106.5未満）",
       "fixed": "1.103.10／1.104.8／1.105.6／1.106.5以上",
-      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなし",
-      "overview": "AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。",
+      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなし（範囲：ベンダー公式・NVD・KEV）",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。",
       "url": "一次情報（NVD・GitHub）"
     },
     {
@@ -765,7 +872,7 @@ var REPORT_DATA = {
       "product": "pnpm",
       "vendor": "pnpm",
       "category": "開発基盤",
-      "type": "パストラバーサル。悪意ある依存関係が細工したマニフェストのバージョン文字列で、ストア外へファイルを書き込める。enable-global-virtual-store有効時、gitフック等を上書きされコード実行される恐れ",
+      "type": "【続報】12/07から継続。12/08の新規情報なし。パストラバーサル。悪意ある依存関係が細工したマニフェストのバージョン文字列で、ストア外へファイルを書き込める。enable-global-virtual-store有効時、gitフック等を上書きされコード実行される恐れ",
       "cvss": "10.0",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -775,8 +882,8 @@ var REPORT_DATA = {
       "os": "OS非依存 / 未確認",
       "affected": "12.0.0〜12.9.x（enable-global-virtual-store有効時）",
       "fixed": "12.10.0以上",
-      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-jg5c-8mvg-5wph・NVD。公開PoC・KEVなし",
-      "overview": "開発現場で広く使われるパッケージマネージャ「pnpm」12.0.0〜12.9.xに、悪意ある依存関係が細工したバージョン文字列でストア外へファイルを書き込める欠陥。enable-global-virtual-store有効時、gitフックなどのファイルを上書きされ、コード実行される恐れ。",
+      "action": "技術情報のみ（攻撃コードなし）／根拠：GHSA-jg5c-8mvg-5wph・NVD。公開PoC・KEVなし（範囲：ベンダー公式・NVD・KEV）",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。開発現場で広く使われるパッケージマネージャ「pnpm」12.0.0〜12.9.xに、悪意ある依存関係が細工したバージョン文字列でストア外へファイルを書き込める欠陥。enable-global-virtual-store有効時、gitフックなどのファイルを上書きされ、コード実行される恐れ。",
       "url": "一次情報（NVD・GitHub）"
     },
     {
@@ -785,7 +892,7 @@ var REPORT_DATA = {
       "product": "Memphis",
       "vendor": "Memphis",
       "category": "ミドルウェア",
-      "type": "ハードコードされた既定のルートパスワード。ROOT_PASSWORD未設定時、既知のパスワードで管理APIにログインでき、管理者としてユーザ・テナント・配信データを操作される",
+      "type": "【続報】12/07から継続。12/08の新規情報なし。ハードコードされた既定のルートパスワード。ROOT_PASSWORD未設定時、既知のパスワードで管理APIにログインでき、管理者としてユーザ・テナント・配信データを操作される",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -795,8 +902,8 @@ var REPORT_DATA = {
       "os": "OS非依存 / 未確認",
       "affected": "1.4.4まで（ROOT_PASSWORD未設定時）",
       "fixed": "修正版は未確認（ROOT_PASSWORDの設定が必須）",
-      "action": "技術情報のみ（攻撃コードなし）／根拠：GitHub公開ソースに既定パスワードの記載あり。公開の攻撃コード・KEVなし",
-      "overview": "メッセージ配信の仲立ちをするミドルウェア「Memphis」1.4.4までに、ROOT_PASSWORDを設定していないと既定のルートパスワードが有効になる欠陥。ログインなしで管理者として入り、ユーザ・テナント・配信データを操作される恐れ。",
+      "action": "Memphisを修正版（修正版は未確認（ROOT_PASSWORDの設定が必須））へ更新",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。ハードコードされた既定のルートパスワード。ROOT_PASSWORD未設定時、既知のパスワードで管理APIにログインでき、管理者としてユーザ・テナント・配信データを操作されるの不具合です。1.4.4まで（ROOT_PASSWORD未設定時） が影響を受けます。修正版は 修正版は未確認（ROOT_PASSWORDの設定が必須） です。",
       "url": "一次情報（NVD・GitHub）"
     },
     {
@@ -805,7 +912,7 @@ var REPORT_DATA = {
       "product": "NebulaGraph",
       "vendor": "NebulaGraph",
       "category": "データベース",
-      "type": "metad Thrift MetaServiceの認証欠如。ネットワークから到達できるmetadポート経由で、未認証の攻撃者がユーザ・ロール管理RPCを呼び出せる。パスワードハッシュの列挙、アカウント作成、GODロールの付与、パスワードリセットで全グラフ空間を乗っ取られる恐れ",
+      "type": "【続報】12/07から継続。12/08の新規情報なし。metad Thrift MetaServiceの認証欠如。ネットワークから到達できるmetadポート経由で、未認証の攻撃者がユーザ・ロール管理RPCを呼び出せる。パスワードハッシュの列挙、アカウント作成、GODロールの付与、パスワードリセットで全グラフ空間を乗っ取られる恐れ",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -816,7 +923,7 @@ var REPORT_DATA = {
       "affected": "3.8.0まで（metad Thrift MetaService）",
       "fixed": "修正版は未確認",
       "action": "NebulaGraphを修正版（修正版は未確認）へ更新",
-      "overview": "metad Thrift MetaServiceの認証欠如。ネットワークから到達できるmetadポート経由で、未認証の攻撃者がユーザ・ロール管理RPCを呼び出せる。パスワードハッシュの列挙、アカウント作成、GODロールの付与、パスワードリセットで全グラフ空間を乗っ取られる恐れの不具合です。3.8.0まで（metad Thrift MetaService） が影響を受けます。修正版は 修正版は未確認 です。",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。metad Thrift MetaServiceの認証欠如。ネットワークから到達できるmetadポート経由で、未認証の攻撃者がユーザ・ロール管理RPCを呼び出せる。パスワードハッシュの列挙、アカウント作成、GODロールの付与、パスワードリセットで全グラフ空間を乗っ取られる恐れの不具合です。3.8.0まで（metad Thrift MetaService） が影響を受けます。修正版は 修正版は未確認 です。",
       "url": "一次情報（NVD・GitHub）"
     },
     {
@@ -825,7 +932,7 @@ var REPORT_DATA = {
       "product": "Obot",
       "vendor": "Obot",
       "category": "AIエージェント基盤",
-      "type": "認可バイパス。認証済みユーザが自分をanonymousに改名することでMCPサーバのアクセスチェックを迂回し、対象MCPサーバのツール呼び出しが可能になる",
+      "type": "【続報】12/07から継続。12/08の新規情報なし。認可バイパス。認証済みユーザが自分をanonymousに改名することでMCPサーバのアクセスチェックを迂回し、対象MCPサーバのツール呼び出しが可能になる",
       "cvss": "9.6",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -836,7 +943,7 @@ var REPORT_DATA = {
       "affected": "0.21.1〜0.28.1",
       "fixed": "0.28.2以上",
       "action": "Obotを修正版（0.28.2以上）へ更新",
-      "overview": "認可バイパス。認証済みユーザが自分をanonymousに改名することでMCPサーバのアクセスチェックを迂回し、対象MCPサーバのツール呼び出しが可能になるの不具合です。0.21.1〜0.28.1 が影響を受けます。修正版は 0.28.2以上 です。",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。認可バイパス。認証済みユーザが自分をanonymousに改名することでMCPサーバのアクセスチェックを迂回し、対象MCPサーバのツール呼び出しが可能になるの不具合です。0.21.1〜0.28.1 が影響を受けます。修正版は 0.28.2以上 です。",
       "url": "一次情報（NVD・GitHub）"
     },
     {
@@ -845,7 +952,7 @@ var REPORT_DATA = {
       "product": "ARTEX",
       "vendor": "ARTEX",
       "category": "AI攻撃枠組み",
-      "type": "IP固定（ピンニング）バイパス。記録用プロキシやツール別プロキシ経由のリクエストが、対象ゲートの承認済みアドレス検査を迂回できる。DNSリバインディング等で未承認アドレスへ到達される恐れ",
+      "type": "【続報】12/07から継続。12/08の新規情報なし。IP固定（ピンニング）バイパス。記録用プロキシやツール別プロキシ経由のリクエストが、対象ゲートの承認済みアドレス検査を迂回できる。DNSリバインディング等で未承認アドレスへ到達される恐れ",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -856,7 +963,7 @@ var REPORT_DATA = {
       "affected": "0.6.0〜0.6.x（0.7.0未満）",
       "fixed": "0.7.0以上",
       "action": "ARTEXを修正版（0.7.0以上）へ更新",
-      "overview": "IP固定（ピンニング）バイパス。記録用プロキシやツール別プロキシ経由のリクエストが、対象ゲートの承認済みアドレス検査を迂回できる。DNSリバインディング等で未承認アドレスへ到達される恐れの不具合です。0.6.0〜0.6.x（0.7.0未満） が影響を受けます。修正版は 0.7.0以上 です。",
+      "overview": "【続報】12/07から継続。12/08の新規情報なし。IP固定（ピンニング）バイパス。記録用プロキシやツール別プロキシ経由のリクエストが、対象ゲートの承認済みアドレス検査を迂回できる。DNSリバインディング等で未承認アドレスへ到達される恐れの不具合です。0.6.0〜0.6.x（0.7.0未満） が影響を受けます。修正版は 0.7.0以上 です。",
       "url": "一次情報（NVD・GitHub）"
     },
     {
@@ -865,7 +972,7 @@ var REPORT_DATA = {
       "product": "Synology MailPlus Server",
       "vendor": "Synology",
       "category": "メールサーバ",
-      "type": "【続報】12/06から継続。変化なし。リモートサービスの認可不備。未認証のリモート攻撃者が任意ファイルの読み書きとDoSが可能。同アドバイザリにCVE-2025-15660（9.6）・CVE-2026-13135（5.3）も併載",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。リモートサービスの認可不備。未認証のリモート攻撃者が任意ファイルの読み書きとDoSが可能。同アドバイザリにCVE-2025-15660（9.6）・CVE-2026-13135（5.3）も併載",
       "cvss": "10.0",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -876,7 +983,7 @@ var REPORT_DATA = {
       "affected": "4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1）",
       "fixed": "4.0.1-31663以上 / 4.0.1-21663以上",
       "action": "Synology MailPlus Serverを修正版（4.0.1-31663以上 / 4.0.1-21663以上）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。リモートサービスの認可不備。未認証のリモート攻撃者が任意ファイルの読み書きとDoSが可能。同アドバイザリにCVE-2025-15660（9.6）・CVE-2026-13135（5.3）も併載の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。リモートサービスの認可不備。未認証のリモート攻撃者が任意ファイルの読み書きとDoSが可能。同アドバイザリにCVE-2025-15660（9.6）・CVE-2026-13135（5.3）も併載の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。",
       "url": "SNS発見（Bluesky）→ベンダー公式で確認"
     },
     {
@@ -885,7 +992,7 @@ var REPORT_DATA = {
       "product": "WatchGuard Endpoint Security",
       "vendor": "WatchGuard",
       "category": "セキュリティ製品",
-      "type": "【続報】12/06から継続。変化なし。POP3プロトコルパーサのスタックベース・バッファオーバーフロー。細工したPOP3 RETRコマンドで未認証のリモート攻撃者が任意コード実行またはカーネルドライバのクラッシュが可能。関連するCVE-2026-138715（9.5）ほか計29件",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。POP3プロトコルパーサのスタックベース・バッファオーバーフロー。細工したPOP3 RETRコマンドで未認証のリモート攻撃者が任意コード実行またはカーネルドライバのクラッシュが可能。関連するCVE-2026-138715（9.5）ほか計29件",
       "cvss": "10.0 v4（9.0との記載もあり）",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -896,7 +1003,7 @@ var REPORT_DATA = {
       "affected": "8.00.26.00013未満",
       "fixed": "8.00.26.00013以上",
       "action": "WatchGuard Endpoint Securityを修正版（8.00.26.00013以上）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。POP3プロトコルパーサのスタックベース・バッファオーバーフロー。細工したPOP3 RETRコマンドで未認証のリモート攻撃者が任意コード実行またはカーネルドライバのクラッシュが可能。関連するCVE-2026-138715（9.5）ほか計29件の不具合です。8.00.26.00013未満 が影響を受けます。修正版は 8.00.26.00013以上 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。POP3プロトコルパーサのスタックベース・バッファオーバーフロー。細工したPOP3 RETRコマンドで未認証のリモート攻撃者が任意コード実行またはカーネルドライバのクラッシュが可能。関連するCVE-2026-138715（9.5）ほか計29件の不具合です。8.00.26.00013未満 が影響を受けます。修正版は 8.00.26.00013以上 です。",
       "url": "SNS発見（Bluesky）→ベンダー公式で確認"
     },
     {
@@ -905,7 +1012,7 @@ var REPORT_DATA = {
       "product": "Drupal Core",
       "vendor": "Drupal",
       "category": "CMS / Webアプリ",
-      "type": "【続報】インストーラの異常状態チェック不備。露出しているDrupalインストーラ経由で未認証のリモート攻撃者がサイトを乗っ取れる。KEV掲載（2026-11-27追加）。12/06から継続",
+      "type": "【続報】12/07・12/08の新規情報なし。インストーラの異常状態チェック不備。露出しているDrupalインストーラ経由で未認証のリモート攻撃者がサイトを乗っ取れる。KEV掲載（2026-11-27追加）。12/06から継続",
       "cvss": "9.8",
       "exploit": "悪用確認済み（CISA KEV）",
       "verify": "KEV掲載（2026-11-27追加）／期限 2026-11-30（到来）",
@@ -916,7 +1023,7 @@ var REPORT_DATA = {
       "affected": "10.6.0〜10.6.22／11.3.0〜11.3.22／11.4.0〜11.4.13",
       "fixed": "10.6.23 / 11.3.23 / 11.4.14",
       "action": "Drupal Coreを修正版（10.6.23 / 11.3.23 / 11.4.14）へ更新",
-      "overview": "【続報】インストーラの異常状態チェック不備。露出しているDrupalインストーラ経由で未認証のリモート攻撃者がサイトを乗っ取れる。KEV掲載（2026-11-27追加）。12/06から継続の不具合です。10.6.0〜10.6.22／11.3.0〜11.3.22／11.4.0〜11.4.13 が影響を受けます。修正版は 10.6.23 / 11.3.23 / 11.4.14 です。",
+      "overview": "【続報】12/07・12/08の新規情報なし。インストーラの異常状態チェック不備。露出しているDrupalインストーラ経由で未認証のリモート攻撃者がサイトを乗っ取れる。KEV掲載（2026-11-27追加）。12/06から継続の不具合です。10.6.0〜10.6.22／11.3.0〜11.3.22／11.4.0〜11.4.13 が影響を受けます。修正版は 10.6.23 / 11.3.23 / 11.4.14 です。",
       "url": "CISA KEV"
     },
     {
@@ -925,7 +1032,7 @@ var REPORT_DATA = {
       "product": "FireBox – WooCommerce Popup Builder",
       "vendor": "FirePlugins",
       "category": "CMS / WordPressプラグイン",
-      "type": "【続報】12/06から継続。変化なし。ショートコードのfallback_cb属性を介し任意のWordPress関数を呼び出せる。未認証の攻撃者が管理者アカウントを乗っ取れる",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。ショートコードのfallback_cb属性を介し任意のWordPress関数を呼び出せる。未認証の攻撃者が管理者アカウントを乗っ取れる",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -936,7 +1043,7 @@ var REPORT_DATA = {
       "affected": "3.1.17まで全バージョン（WordPressプラグイン）",
       "fixed": "3.1.18",
       "action": "FireBox – WooCommerce Popup Builderを修正版（3.1.18）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。ショートコードのfallback_cb属性を介し任意のWordPress関数を呼び出せる。未認証の攻撃者が管理者アカウントを乗っ取れるの不具合です。3.1.17まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 3.1.18 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。ショートコードのfallback_cb属性を介し任意のWordPress関数を呼び出せる。未認証の攻撃者が管理者アカウントを乗っ取れるの不具合です。3.1.17まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 3.1.18 です。",
       "url": "一次情報（NVD）"
     },
     {
@@ -945,7 +1052,7 @@ var REPORT_DATA = {
       "product": "Essential Widgets",
       "vendor": "Catch Themes",
       "category": "CMS / WordPressプラグイン",
-      "type": "【続報】12/06から継続。変化なし。タグクラウド用ショートコードのコールバック検証漏れ。未認証の攻撃者がwp_set_auth_cookieを呼び出し管理者の認証Cookieを発行させられる",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。タグクラウド用ショートコードのコールバック検証漏れ。未認証の攻撃者がwp_set_auth_cookieを呼び出し管理者の認証Cookieを発行させられる",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -956,7 +1063,7 @@ var REPORT_DATA = {
       "affected": "3.2.1まで全バージョン（WordPressプラグイン）",
       "fixed": "修正版未確認",
       "action": "Essential Widgetsを修正版（修正版未確認）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。タグクラウド用ショートコードのコールバック検証漏れ。未認証の攻撃者がwp_set_auth_cookieを呼び出し管理者の認証Cookieを発行させられるの不具合です。3.2.1まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 修正版未確認 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。タグクラウド用ショートコードのコールバック検証漏れ。未認証の攻撃者がwp_set_auth_cookieを呼び出し管理者の認証Cookieを発行させられるの不具合です。3.2.1まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 修正版未確認 です。",
       "url": "一次情報（NVD）"
     },
     {
@@ -965,7 +1072,7 @@ var REPORT_DATA = {
       "product": "Tenda AC5",
       "vendor": "Tenda",
       "category": "ネットワーク機器",
-      "type": "【続報】12/06から継続。変化なし。ucloudコンポーネントのスタックベース・バッファオーバーフロー。リモートから悪用可能",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。ucloudコンポーネントのスタックベース・バッファオーバーフロー。リモートから悪用可能",
       "cvss": "9.9",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -976,7 +1083,7 @@ var REPORT_DATA = {
       "affected": "03.03.14.11",
       "fixed": "修正版未確認",
       "action": "Tenda AC5を修正版（修正版未確認）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。ucloudコンポーネントのスタックベース・バッファオーバーフロー。リモートから悪用可能の不具合です。03.03.14.11 が影響を受けます。修正版は 修正版未確認 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。ucloudコンポーネントのスタックベース・バッファオーバーフロー。リモートから悪用可能の不具合です。03.03.14.11 が影響を受けます。修正版は 修正版未確認 です。",
       "url": "一次情報（NVD）"
     },
     {
@@ -985,7 +1092,7 @@ var REPORT_DATA = {
       "product": "TOTOLINK CA1200-PoE",
       "vendor": "TOTOLINK",
       "category": "ネットワーク機器",
-      "type": "【続報】12/06から継続。変化なし。認証バイパス（144988）・OSコマンドインジェクション（144990／144991／144993／144994）。いずれもリモートから悪用可能でエクスプロイト公開済み。対象ファームウェアは2019年ビルドで修正版の提供は未確認",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証バイパス（144988）・OSコマンドインジェクション（144990／144991／144993／144994）。いずれもリモートから悪用可能でエクスプロイト公開済み。対象ファームウェアは2019年ビルドで修正版の提供は未確認",
       "cvss": "10.0",
       "exploit": "悪用報告なし（エクスプロイト公開済み）",
       "verify": "KEV未掲載",
@@ -996,7 +1103,7 @@ var REPORT_DATA = {
       "affected": "5.9c.3994_B20190326",
       "fixed": "修正版未確認",
       "action": "TOTOLINK CA1200-PoEを修正版（修正版未確認）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。認証バイパス（144988）・OSコマンドインジェクション（144990／144991／144993／144994）。いずれもリモートから悪用可能でエクスプロイト公開済み。対象ファームウェアは2019年ビルドで修正版の提供は未確認の不具合です。5.9c.3994_B20190326 が影響を受けます。修正版は 修正版未確認 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証バイパス（144988）・OSコマンドインジェクション（144990／144991／144993／144994）。いずれもリモートから悪用可能でエクスプロイト公開済み。対象ファームウェアは2019年ビルドで修正版の提供は未確認の不具合です。5.9c.3994_B20190326 が影響を受けます。修正版は 修正版未確認 です。",
       "url": "一次情報（NVD）"
     },
     {
@@ -1005,7 +1112,7 @@ var REPORT_DATA = {
       "product": "Synology MailPlus Server",
       "vendor": "Synology",
       "category": "メールサーバ",
-      "type": "【続報】12/06から継続。変化なし。Redisの弱い乱数生成器。隣接攻撃者による任意ファイル読み書き・DoS。SA_26_11に併載（CVE-2026-13136と同時掲載）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。Redisの弱い乱数生成器。隣接攻撃者による任意ファイル読み書き・DoS。SA_26_11に併載（CVE-2026-13136と同時掲載）",
       "cvss": "9.6",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1016,7 +1123,7 @@ var REPORT_DATA = {
       "affected": "4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1）",
       "fixed": "4.0.1-31663以上 / 4.0.1-21663以上",
       "action": "Synology MailPlus Serverを修正版（4.0.1-31663以上 / 4.0.1-21663以上）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。Redisの弱い乱数生成器。隣接攻撃者による任意ファイル読み書き・DoS。SA_26_11に併載（CVE-2026-13136と同時掲載）の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。Redisの弱い乱数生成器。隣接攻撃者による任意ファイル読み書き・DoS。SA_26_11に併載（CVE-2026-13136と同時掲載）の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。",
       "url": "ベンダー公式（Synology SA-26:11）"
     },
     {
@@ -1025,18 +1132,18 @@ var REPORT_DATA = {
       "product": "Microsoft Azure API Management",
       "vendor": "Microsoft",
       "category": "クラウドサービス",
-      "type": "【続報】不適切な認可による権限昇格。12/05・12/06・12/07の新規情報なし。KEV対応期限は明日12/07",
+      "type": "【続報】不適切な認可による権限昇格。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過。未対応の場合は直ちに秘密情報のローテーションを",
       "cvss": "9.8",
       "exploit": "悪用確認済み（Microsoft）",
-      "verify": "KEV掲載（2026-12-04追加）／期限 本日 2026-12-07",
+      "verify": "KEV掲載（2026-12-04追加）／期限 2026-12-07（経過）",
       "kev": "KEV掲載",
       "deadline": "",
       "route": "一次情報で確認",
       "os": "Azure",
       "affected": "APIM Classic（Developer／Basic／Standard／Premium tier）",
       "fixed": "基盤側修正済み（11/19）＋秘密情報のローテーション",
-      "action": "悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）・Microsoft「Exploitation Detected」",
-      "overview": "【続報】KEV対応期限は本日12/07。12/05・12/06・12/07の新規情報なし。企業がAPIを公開・管理するクラウドサービス「Azure API Management」の旧来版（Classic）に、ログインなしで管理操作ができる欠陥。攻撃者は保存されていたAPIの秘密情報（Named Values、サブスクリプションキー、管理APIトークン等）を盗める。Microsoftは11/19に基盤側の修正を済ませたが、それまでに盗まれた秘密情報は今も有効なため、利用者側での秘密情報のローテーションが必須。",
+      "action": "Microsoft Azure API Managementを修正版（基盤側修正済み（11/19）＋秘密情報のローテーション）へ更新",
+      "overview": "【続報】不適切な認可による権限昇格。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過。未対応の場合は直ちに秘密情報のローテーションをの不具合です。APIM Classic（Developer／Basic／Standard／Premium tier） が影響を受けます。修正版は 基盤側修正済み（11/19）＋秘密情報のローテーション です。",
       "url": "CISA KEV"
     },
     {
@@ -1045,18 +1152,18 @@ var REPORT_DATA = {
       "product": "Ping Identity PingIDM",
       "vendor": "Ping Identity",
       "category": "ID管理サーバ",
-      "type": "【続報】不適切な権限割り当て→スクリプト実行。12/05・12/06・12/07の新規情報なし。KEV対応期限は明日12/07",
+      "type": "【続報】不適切な権限割り当て→スクリプト実行。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過",
       "cvss": "9.3 v4（NVD 9.9 v3）",
       "exploit": "悪用確認済み（CISA KEV）",
-      "verify": "KEV掲載（2026-12-04追加）／期限 本日 2026-12-07",
+      "verify": "KEV掲載（2026-12-04追加）／期限 2026-12-07（経過）",
       "kev": "KEV掲載",
       "deadline": "",
       "route": "一次情報で確認",
       "os": "OS非依存 / 未確認",
       "affected": "7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1",
       "fixed": "8.1.2／8.0.3／7.5.4＋構成変更",
-      "action": "悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）",
-      "overview": "【続報】KEV対応期限は本日12/07。12/05・12/06・12/07の新規情報なし。社員のIDや権限を一元管理するサーバ製品PingIDMで、一般権限のアカウントでもサーバ上で任意のスクリプトを実行できたり（80325）、本来見られない項目にアクセスできたり（80326）して、ID管理システム全体を乗っ取られる恐れ。「誰が何に入れるか」を決める要のため影響が大きい。",
+      "action": "Ping Identity PingIDMを修正版（8.1.2／8.0.3／7.5.4＋構成変更）へ更新",
+      "overview": "【続報】不適切な権限割り当て→スクリプト実行。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過の不具合です。7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1 が影響を受けます。修正版は 8.1.2／8.0.3／7.5.4＋構成変更 です。",
       "url": "CISA KEV"
     },
     {
@@ -1065,10 +1172,10 @@ var REPORT_DATA = {
       "product": "Ping Identity PingIDM",
       "vendor": "Ping Identity",
       "category": "ID管理サーバ",
-      "type": "【続報】管理オブジェクトの権限の不適切な保持。12/05・12/06・12/07の新規情報なし。KEV対応期限は明日12/07",
+      "type": "【続報】管理オブジェクトの権限の不適切な保持。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過",
       "cvss": "9.3 v4（NVD 8.8 v3）",
       "exploit": "悪用確認済み（CISA KEV）",
-      "verify": "KEV掲載（2026-12-04追加）／期限 本日 2026-12-07",
+      "verify": "KEV掲載（2026-12-04追加）／期限 2026-12-07（経過）",
       "kev": "KEV掲載",
       "deadline": "",
       "route": "一次情報で確認",
@@ -1076,7 +1183,7 @@ var REPORT_DATA = {
       "affected": "7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1",
       "fixed": "8.1.2／8.0.3／7.5.4＋構成変更",
       "action": "Ping Identity PingIDMを修正版（8.1.2／8.0.3／7.5.4＋構成変更）へ更新",
-      "overview": "【続報】管理オブジェクトの権限の不適切な保持。12/05・12/06・12/07の新規情報なし。KEV対応期限は明日12/07の不具合です。7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1 が影響を受けます。修正版は 8.1.2／8.0.3／7.5.4＋構成変更 です。",
+      "overview": "【続報】管理オブジェクトの権限の不適切な保持。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過の不具合です。7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1 が影響を受けます。修正版は 8.1.2／8.0.3／7.5.4＋構成変更 です。",
       "url": "CISA KEV"
     },
     {
@@ -1085,7 +1192,7 @@ var REPORT_DATA = {
       "product": "HPE Networking Central On-Premises",
       "vendor": "HPE",
       "category": "ネットワーク管理",
-      "type": "【続報】ハードコードされた認証情報（ほか20件：CVE-2026-137286 10.0、137287 9.9、137288 9.9、137289 9.8、137290 9.6、137291〜137296 9.0〜9.3、137297〜137304・95799 は6.1〜8.3）。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】ハードコードされた認証情報（ほか20件：CVE-2026-137286 10.0、137287 9.9、137288 9.9、137289 9.8、137290 9.6、137291〜137296 9.0〜9.3、137297〜137304・95799 は6.1〜8.3）。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "10.0",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1096,7 +1203,7 @@ var REPORT_DATA = {
       "affected": "COP 2.5.8.0〜2.5.8.12",
       "fixed": "2.5.8.13以降",
       "action": "HPE Networking Central On-Premisesを修正版（2.5.8.13以降）へ更新",
-      "overview": "【続報】ハードコードされた認証情報（ほか20件：CVE-2026-137286 10.0、137287 9.9、137288 9.9、137289 9.8、137290 9.6、137291〜137296 9.0〜9.3、137297〜137304・95799 は6.1〜8.3）。12/05・12/06・12/07の新規情報なしの不具合です。COP 2.5.8.0〜2.5.8.12 が影響を受けます。修正版は 2.5.8.13以降 です。",
+      "overview": "【続報】ハードコードされた認証情報（ほか20件：CVE-2026-137286 10.0、137287 9.9、137288 9.9、137289 9.8、137290 9.6、137291〜137296 9.0〜9.3、137297〜137304・95799 は6.1〜8.3）。12/05・12/06・12/07・12/08の新規情報なしの不具合です。COP 2.5.8.0〜2.5.8.12 が影響を受けます。修正版は 2.5.8.13以降 です。",
       "url": "ベンダー公式（HPE HPESBNW05189）"
     },
     {
@@ -1105,7 +1212,7 @@ var REPORT_DATA = {
       "product": "Mitel MiCollab／MiVoice Business SVI",
       "vendor": "Mitel",
       "category": "コミュニケーション",
-      "type": "【続報】新規欠陥（CVE未採番）— Webシェル設置。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】新規欠陥（CVE未採番）— Webシェル設置。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "未確認（MitelはCriticalと評価）",
       "exploit": "悪用確認済み（Mitel公式）",
       "verify": "関連CVE-2026-133311のKEV期限 2026-12-09",
@@ -1116,7 +1223,7 @@ var REPORT_DATA = {
       "affected": "10.3（10.3.0.18）以前",
       "fixed": "修正版なし（開発中）— hardeningスクリプト KB000129466",
       "action": "Mitel MiCollab／MiVoice Business SVIを修正版（修正版なし（開発中）— hardeningスクリプト KB000129466）へ更新",
-      "overview": "【続報】新規欠陥（CVE未採番）— Webシェル設置。12/05・12/06・12/07の新規情報なしの不具合です。10.3（10.3.0.18）以前 が影響を受けます。修正版は 修正版なし（開発中）— hardeningスクリプト KB000129466 です。",
+      "overview": "【続報】新規欠陥（CVE未採番）— Webシェル設置。12/05・12/06・12/07・12/08の新規情報なしの不具合です。10.3（10.3.0.18）以前 が影響を受けます。修正版は 修正版なし（開発中）— hardeningスクリプト KB000129466 です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1125,7 +1232,7 @@ var REPORT_DATA = {
       "product": "Linuxカーネル Netfilter",
       "vendor": "Linux",
       "category": "OS",
-      "type": "【続報】数値変換の誤りによるconntrackの誤分類。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】数値変換の誤りによるconntrackの誤分類。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "9.1 v3（Ubuntuは6.9と評価）",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1136,7 +1243,7 @@ var REPORT_DATA = {
       "affected": "2.6.15以降の脆弱なカーネル全般",
       "fixed": "5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1",
       "action": "Linuxカーネル Netfilterを修正版（5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1）へ更新",
-      "overview": "【続報】数値変換の誤りによるconntrackの誤分類。12/05・12/06・12/07の新規情報なしの不具合です。2.6.15以降の脆弱なカーネル全般 が影響を受けます。修正版は 5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1 です。",
+      "overview": "【続報】数値変換の誤りによるconntrackの誤分類。12/05・12/06・12/07・12/08の新規情報なしの不具合です。2.6.15以降の脆弱なカーネル全般 が影響を受けます。修正版は 5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1 です。",
       "url": "一次情報（Red Hatアドバイザリ）"
     },
     {
@@ -1145,7 +1252,7 @@ var REPORT_DATA = {
       "product": "Zoho ManageEngine Applications Manager",
       "vendor": "Zoho",
       "category": "IT監視",
-      "type": "【続報】12/06から継続。変化なし。認証の欠如による管理ソケット経由RCE",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証の欠如による管理ソケット経由RCE",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1156,7 +1263,7 @@ var REPORT_DATA = {
       "affected": "ビルド182800以前",
       "fixed": "182900以降、または182006〜182009",
       "action": "Zoho ManageEngine Applications Managerを修正版（182900以降、または182006〜182009）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。認証の欠如による管理ソケット経由RCEの不具合です。ビルド182800以前 が影響を受けます。修正版は 182900以降、または182006〜182009 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証の欠如による管理ソケット経由RCEの不具合です。ビルド182800以前 が影響を受けます。修正版は 182900以降、または182006〜182009 です。",
       "url": "一次情報（ManageEngine公式・NVD）"
     },
     {
@@ -1165,7 +1272,7 @@ var REPORT_DATA = {
       "product": "IBM i Advanced Job Scheduler",
       "vendor": "IBM",
       "category": "OS",
-      "type": "【続報】12/06から継続。変化なし。認証の欠如による無認証リモートコマンド実行",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証の欠如による無認証リモートコマンド実行",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1176,7 +1283,7 @@ var REPORT_DATA = {
       "affected": "IBM i 7.3／7.4／7.5／7.6",
       "fixed": "IBM修正プログラムを適用（版番号は未確認）",
       "action": "IBM i Advanced Job Schedulerを修正版（IBM修正プログラムを適用（版番号は未確認））へ更新",
-      "overview": "【続報】12/06から継続。変化なし。認証の欠如による無認証リモートコマンド実行の不具合です。IBM i 7.3／7.4／7.5／7.6 が影響を受けます。修正版は IBM修正プログラムを適用（版番号は未確認） です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証の欠如による無認証リモートコマンド実行の不具合です。IBM i 7.3／7.4／7.5／7.6 が影響を受けます。修正版は IBM修正プログラムを適用（版番号は未確認） です。",
       "url": "一次情報（IBM PSIRT）"
     },
     {
@@ -1185,7 +1292,7 @@ var REPORT_DATA = {
       "product": "OpenEMR",
       "vendor": "OpenEMR",
       "category": "医療系Webアプリ",
-      "type": "【続報】12/06から継続。変化なし。SQLインジェクション（ほか7件）。12/05報道で1,000件超の攻撃を観測（認証情報窃取・Webシェル設置との報道。AI生成記事の可能性あり）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。SQLインジェクション（ほか7件）。12/05報道で1,000件超の攻撃を観測（認証情報窃取・Webシェル設置との報道。AI生成記事の可能性あり）",
       "cvss": "9.4",
       "exploit": "攻撃の観測あり（VulnCheckハニーポットで1,053件との二次報道。一次情報は未確認）",
       "verify": "KEV未掲載",
@@ -1196,7 +1303,7 @@ var REPORT_DATA = {
       "affected": "8.5.0未満",
       "fixed": "8.5.0",
       "action": "OpenEMRを修正版（8.5.0）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。SQLインジェクション（ほか7件）。12/05報道で1,000件超の攻撃を観測（認証情報窃取・Webシェル設置との報道。AI生成記事の可能性あり）の不具合です。8.5.0未満 が影響を受けます。修正版は 8.5.0 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。SQLインジェクション（ほか7件）。12/05報道で1,000件超の攻撃を観測（認証情報窃取・Webシェル設置との報道。AI生成記事の可能性あり）の不具合です。8.5.0未満 が影響を受けます。修正版は 8.5.0 です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1205,7 +1312,7 @@ var REPORT_DATA = {
       "product": "CODESYS Control",
       "vendor": "CODESYS",
       "category": "OT／制御",
-      "type": "【続報】12/06から継続。変化なし。範囲外書き込みによる無認証RCE（PLC2Shell）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。範囲外書き込みによる無認証RCE（PLC2Shell）",
       "cvss": "9.8 v3（v4 9.3）",
       "exploit": "悪用報告なし（PoC公開の二次情報あり）",
       "verify": "KEV未掲載",
@@ -1216,7 +1323,7 @@ var REPORT_DATA = {
       "affected": "3.0.0.0〜3.5.22.50未満（Windows系）／3.5.0.0〜4.24.0.0未満（Linux／組込み系）",
       "fixed": "3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供）",
       "action": "CODESYS Controlを修正版（3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供））へ更新",
-      "overview": "【続報】12/06から継続。変化なし。範囲外書き込みによる無認証RCE（PLC2Shell）の不具合です。3.0.0.0〜3.5.22.50未満（Windows系）／3.5.0.0〜4.24.0.0未満（Linux／組込み系） が影響を受けます。修正版は 3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供） です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。範囲外書き込みによる無認証RCE（PLC2Shell）の不具合です。3.0.0.0〜3.5.22.50未満（Windows系）／3.5.0.0〜4.24.0.0未満（Linux／組込み系） が影響を受けます。修正版は 3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供） です。",
       "url": "ベンダー公式（CODESYS Advisory 2026-17）"
     },
     {
@@ -1225,7 +1332,7 @@ var REPORT_DATA = {
       "product": "Android",
       "vendor": "Google",
       "category": "OS",
-      "type": "【続報】12/06から継続。変化なし。MPEG-2再生のRCE（12月速報85件のうち注目2件の1件）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。MPEG-2再生のRCE（12月速報85件のうち注目2件の1件）",
       "cvss": "9.8",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1236,7 +1343,7 @@ var REPORT_DATA = {
       "affected": "2026-12-01以前のパッチ",
       "fixed": "2026-12-01以降のパッチ（12月速報）",
       "action": "Androidを修正版（2026-12-01以降のパッチ（12月速報））へ更新",
-      "overview": "【続報】12/06から継続。変化なし。MPEG-2再生のRCE（12月速報85件のうち注目2件の1件）の不具合です。2026-12-01以前のパッチ が影響を受けます。修正版は 2026-12-01以降のパッチ（12月速報） です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。MPEG-2再生のRCE（12月速報85件のうち注目2件の1件）の不具合です。2026-12-01以前のパッチ が影響を受けます。修正版は 2026-12-01以降のパッチ（12月速報） です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1245,9 +1352,9 @@ var REPORT_DATA = {
       "product": "Synology Central Management System",
       "vendor": "Synology",
       "category": "NAS",
-      "type": "【続報】SQLインジェクション（ほか7件：CVE-2026-19214／19215／19216 各9.9、CVE-2026-13660 9.6、CVE-2026-16549 8.8、CVE-2026-19689 8.7、CVE-2026-19690 8.2）。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】SQLインジェクション（ほか7件：CVE-2026-19214／19215／19216 各9.9、CVE-2026-13660 9.6、CVE-2026-16549 8.8、CVE-2026-19689 8.7、CVE-2026-19690 8.2）。12/08にSynology公式アドバイザリ SA-26:24 を確認し、修正版（CMS 3.2.1-1259等）を確定。現実度を「技術情報のみ」に確定。悪用報告・PoCなし",
       "cvss": "9.9",
-      "exploit": "未確認",
+      "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
       "kev": "",
       "deadline": "",
@@ -1256,7 +1363,7 @@ var REPORT_DATA = {
       "affected": "3.2.1-1259未満（DSM 7.2／7.3／7.4）／3.1.2-1025未満（DSM 7.1）／2.1.5-0744未満（DSM 6.2）",
       "fixed": "3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744",
       "action": "Synology Central Management Systemを修正版（3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744）へ更新",
-      "overview": "【続報】SQLインジェクション（ほか7件：CVE-2026-19214／19215／19216 各9.9、CVE-2026-13660 9.6、CVE-2026-16549 8.8、CVE-2026-19689 8.7、CVE-2026-19690 8.2）。12/05・12/06・12/07の新規情報なしの不具合です。3.2.1-1259未満（DSM 7.2／7.3／7.4）／3.1.2-1025未満（DSM 7.1）／2.1.5-0744未満（DSM 6.2） が影響を受けます。修正版は 3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744 です。",
+      "overview": "【続報】SQLインジェクション（ほか7件：CVE-2026-19214／19215／19216 各9.9、CVE-2026-13660 9.6、CVE-2026-16549 8.8、CVE-2026-19689 8.7、CVE-2026-19690 8.2）。12/08にSynology公式アドバイザリ SA-26:24 を確認し、修正版（CMS 3.2.1-1259等）を確定。現実度を「技術情報のみ」に確定。悪用報告・PoCなしの不具合です。3.2.1-1259未満（DSM 7.2／7.3／7.4）／3.1.2-1025未満（DSM 7.1）／2.1.5-0744未満（DSM 6.2） が影響を受けます。修正版は 3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744 です。",
       "url": "ベンダー公式（Synology SA-26:24）"
     },
     {
@@ -1265,7 +1372,7 @@ var REPORT_DATA = {
       "product": "Movable Type",
       "vendor": "シックス・アパート",
       "category": "CMS / Webアプリ",
-      "type": "【続報】OSコマンドインジェクション。12/01からの継続。12/05・12/06・12/07の新規情報なし。攻撃の観測は継続している",
+      "type": "【続報】OSコマンドインジェクション。12/01からの継続。12/05・12/06・12/07・12/08の新規情報なし。攻撃の観測は継続している",
       "cvss": "9.8",
       "exploit": "観測済み（開発元）",
       "verify": "JPCERT-AT-2026-0036",
@@ -1276,7 +1383,7 @@ var REPORT_DATA = {
       "affected": "9.3.1以前／9.0.11以前／8.8.7以前／2.19以前",
       "fixed": "9.3.2 / 9.0.12 / 8.8.8 / 2.20",
       "action": "Movable Typeを修正版（9.3.2 / 9.0.12 / 8.8.8 / 2.20）へ更新",
-      "overview": "【続報】OSコマンドインジェクション。12/01からの継続。12/05・12/06・12/07の新規情報なし。攻撃の観測は継続しているの不具合です。9.3.1以前／9.0.11以前／8.8.7以前／2.19以前 が影響を受けます。修正版は 9.3.2 / 9.0.12 / 8.8.8 / 2.20 です。",
+      "overview": "【続報】OSコマンドインジェクション。12/01からの継続。12/05・12/06・12/07・12/08の新規情報なし。攻撃の観測は継続しているの不具合です。9.3.1以前／9.0.11以前／8.8.7以前／2.19以前 が影響を受けます。修正版は 9.3.2 / 9.0.12 / 8.8.8 / 2.20 です。",
       "url": "一次情報（JPCERT/CC・IPA・JVN）"
     },
     {
@@ -1285,7 +1392,7 @@ var REPORT_DATA = {
       "product": "WP Rocket",
       "vendor": "WP Media",
       "category": "CMS / WordPressプラグイン",
-      "type": "【続報】認証不要のリモートコード実行。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】認証不要のリモートコード実行。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "9.8",
       "exploit": "悪用確認済み（Patchstack）",
       "verify": "KEV未掲載",
@@ -1296,7 +1403,7 @@ var REPORT_DATA = {
       "affected": "3.15〜3.24.1",
       "fixed": "3.24.2",
       "action": "WP Rocketを修正版（3.24.2）へ更新",
-      "overview": "【続報】認証不要のリモートコード実行。12/05・12/06・12/07の新規情報なしの不具合です。3.15〜3.24.1 が影響を受けます。修正版は 3.24.2 です。",
+      "overview": "【続報】認証不要のリモートコード実行。12/05・12/06・12/07・12/08の新規情報なしの不具合です。3.15〜3.24.1 が影響を受けます。修正版は 3.24.2 です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1305,7 +1412,7 @@ var REPORT_DATA = {
       "product": "Veeam Service Provider Console",
       "vendor": "Veeam",
       "category": "バックアップ",
-      "type": "【続報】12/06から継続。変化なし。認可の欠如（なりすまし）。The Hacker Newsが12/05に実環境での悪用を確認と報道（カナダCyber Centreが12/02に助言を更新し悪用を明記）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。認可の欠如（なりすまし）。The Hacker Newsが12/05に実環境での悪用を確認と報道（カナダCyber Centreが12/02に助言を更新し悪用を明記）",
       "cvss": "9.5",
       "exploit": "実環境での悪用を確認との報道（The Hacker News 12/05）",
       "verify": "KEV未掲載",
@@ -1316,7 +1423,7 @@ var REPORT_DATA = {
       "affected": "9.3未満",
       "fixed": "9.3.0.35057",
       "action": "Veeam Service Provider Consoleを修正版（9.3.0.35057）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。認可の欠如（なりすまし）。The Hacker Newsが12/05に実環境での悪用を確認と報道（カナダCyber Centreが12/02に助言を更新し悪用を明記）の不具合です。9.3未満 が影響を受けます。修正版は 9.3.0.35057 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。認可の欠如（なりすまし）。The Hacker Newsが12/05に実環境での悪用を確認と報道（カナダCyber Centreが12/02に助言を更新し悪用を明記）の不具合です。9.3未満 が影響を受けます。修正版は 9.3.0.35057 です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1325,7 +1432,7 @@ var REPORT_DATA = {
       "product": "vBulletin",
       "vendor": "vBulletin Solutions",
       "category": "CMS / フォーラム",
-      "type": "【続報】12/06から継続。変化なし。PHPオブジェクトインジェクション→RCE。研究者の詳細分析・PoC公開が12/04に報道",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。PHPオブジェクトインジェクション→RCE。研究者の詳細分析・PoC公開が12/04に報道",
       "cvss": "9.8（9.3との記載もあり）",
       "exploit": "PoC公開済み・悪用未確認",
       "verify": "KEV未掲載",
@@ -1336,7 +1443,7 @@ var REPORT_DATA = {
       "affected": "Patch Level 1未満",
       "fixed": "Patch Level 1（2026-11-19公開）",
       "action": "vBulletinを修正版（Patch Level 1（2026-11-19公開））へ更新",
-      "overview": "【続報】12/06から継続。変化なし。PHPオブジェクトインジェクション→RCE。研究者の詳細分析・PoC公開が12/04に報道の不具合です。Patch Level 1未満 が影響を受けます。修正版は Patch Level 1（2026-11-19公開） です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。PHPオブジェクトインジェクション→RCE。研究者の詳細分析・PoC公開が12/04に報道の不具合です。Patch Level 1未満 が影響を受けます。修正版は Patch Level 1（2026-11-19公開） です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1345,7 +1452,7 @@ var REPORT_DATA = {
       "product": "JetBrains TeamCity",
       "vendor": "JetBrains",
       "category": "開発基盤",
-      "type": "【続報】12/06から継続。変化なし。認証バイパス。watchTowrが12/03にハニーポットで悪用試行を観測、カナダCyber Centreが12/04に助言を更新し悪用報告を明記（JetBrains自体は悪用の確認なし）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証バイパス。watchTowrが12/03にハニーポットで悪用試行を観測、カナダCyber Centreが12/04に助言を更新し悪用報告を明記（JetBrains自体は悪用の確認なし）",
       "cvss": "9.1",
       "exploit": "悪用試行を確認（ハニーポット観測。成功した侵害の報告は未確認）",
       "verify": "KEV未掲載",
@@ -1356,7 +1463,7 @@ var REPORT_DATA = {
       "affected": "全オンプレミス版",
       "fixed": "2026.1.7 / 2026.2.3 / 2026.3",
       "action": "JetBrains TeamCityを修正版（2026.1.7 / 2026.2.3 / 2026.3）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。認証バイパス。watchTowrが12/03にハニーポットで悪用試行を観測、カナダCyber Centreが12/04に助言を更新し悪用報告を明記（JetBrains自体は悪用の確認なし）の不具合です。全オンプレミス版 が影響を受けます。修正版は 2026.1.7 / 2026.2.3 / 2026.3 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。認証バイパス。watchTowrが12/03にハニーポットで悪用試行を観測、カナダCyber Centreが12/04に助言を更新し悪用報告を明記（JetBrains自体は悪用の確認なし）の不具合です。全オンプレミス版 が影響を受けます。修正版は 2026.1.7 / 2026.2.3 / 2026.3 です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1365,7 +1472,7 @@ var REPORT_DATA = {
       "product": "Rejetto HTTP File Server (HFS)",
       "vendor": "Rejetto",
       "category": "ファイル共有",
-      "type": "【続報】弱い乱数生成器の使用。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】弱い乱数生成器の使用。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "9.3",
       "exploit": "悪用確認済み",
       "verify": "KEV掲載（2026-11-30追加）／期限 2026-12-03（到来）",
@@ -1376,7 +1483,7 @@ var REPORT_DATA = {
       "affected": "未確認",
       "fixed": "未確認",
       "action": "Rejetto HTTP File Server (HFS)を修正版（未確認）へ更新",
-      "overview": "【続報】弱い乱数生成器の使用。12/05・12/06・12/07の新規情報なしの不具合です。未確認 が影響を受けます。修正版は 未確認 です。",
+      "overview": "【続報】弱い乱数生成器の使用。12/05・12/06・12/07・12/08の新規情報なしの不具合です。未確認 が影響を受けます。修正版は 未確認 です。",
       "url": "CISA KEV"
     },
     {
@@ -1385,7 +1492,7 @@ var REPORT_DATA = {
       "product": "Synology DSM／BeeStation OS",
       "vendor": "Synology",
       "category": "NAS",
-      "type": "【続報】12/06から継続。変化なし。引数区切り文字の不備。韓国等で侵害報告ありとの二次報道（管理者アカウントの不正作成・ログ削除）。一次情報での確認は未実施",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。引数区切り文字の不備。韓国等で侵害報告ありとの二次報道（管理者アカウントの不正作成・ログ削除）。一次情報での確認は未実施",
       "cvss": "9.8",
       "exploit": "未確認（二次情報として侵害報告あり）",
       "verify": "KEV未掲載",
@@ -1396,7 +1503,7 @@ var REPORT_DATA = {
       "affected": "未確認",
       "fixed": "未確認",
       "action": "Synology DSM／BeeStation OSを修正版（未確認）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。引数区切り文字の不備。韓国等で侵害報告ありとの二次報道（管理者アカウントの不正作成・ログ削除）。一次情報での確認は未実施の不具合です。未確認 が影響を受けます。修正版は 未確認 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。引数区切り文字の不備。韓国等で侵害報告ありとの二次報道（管理者アカウントの不正作成・ログ削除）。一次情報での確認は未実施の不具合です。未確認 が影響を受けます。修正版は 未確認 です。",
       "url": "ベンダー公式（Synology PSIRT SA-26:21）"
     },
     {
@@ -1405,7 +1512,7 @@ var REPORT_DATA = {
       "product": "N-able N-central",
       "vendor": "N-able",
       "category": "IT管理",
-      "type": "【続報】12/06から継続。変化なし。Legacy APIのApache Axisの脆弱性を起点にroot権限奪取（4EverAble2Shell）。2026-11-12〜12-02にMoneroマイニング目的の悪用が報道された",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。Legacy APIのApache Axisの脆弱性を起点にroot権限奪取（4EverAble2Shell）。2026-11-12〜12-02にMoneroマイニング目的の悪用が報道された",
       "cvss": "9.8",
       "exploit": "実地悪用を確認済み（マイニング目的の悪用を報道）",
       "verify": "KEV掲載（2026-11-18追加）",
@@ -1416,7 +1523,7 @@ var REPORT_DATA = {
       "affected": "2026.4 Hotfix 3以前",
       "fixed": "2026.4 Hotfix 4",
       "action": "N-able N-centralを修正版（2026.4 Hotfix 4）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。Legacy APIのApache Axisの脆弱性を起点にroot権限奪取（4EverAble2Shell）。2026-11-12〜12-02にMoneroマイニング目的の悪用が報道されたの不具合です。2026.4 Hotfix 3以前 が影響を受けます。修正版は 2026.4 Hotfix 4 です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。Legacy APIのApache Axisの脆弱性を起点にroot権限奪取（4EverAble2Shell）。2026-11-12〜12-02にMoneroマイニング目的の悪用が報道されたの不具合です。2026.4 Hotfix 3以前 が影響を受けます。修正版は 2026.4 Hotfix 4 です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1425,7 +1532,7 @@ var REPORT_DATA = {
       "product": "Zimbra Collaboration Suite",
       "vendor": "Zimbra",
       "category": "グループウェア",
-      "type": "【続報】12/06から継続。変化なし。Classic Schedulerの格納型XSS（ほか8件。CVE-2026-137843 8.1は委任機能バイパスで他人のメールボックスへ永続アクセス）",
+      "type": "【続報】12/06から継続。12/07・12/08の新規情報なし。Classic Schedulerの格納型XSS（ほか8件。CVE-2026-137843 8.1は委任機能バイパスで他人のメールボックスへ永続アクセス）",
       "cvss": "9.3",
       "exploit": "悪用報告なし",
       "verify": "KEV未掲載",
@@ -1436,7 +1543,7 @@ var REPORT_DATA = {
       "affected": "10.1.0〜10.1.21",
       "fixed": "10.1.22（NGINX修正分のみ）— 5件は修正版なし",
       "action": "Zimbra Collaboration Suiteを修正版（10.1.22（NGINX修正分のみ）— 5件は修正版なし）へ更新",
-      "overview": "【続報】12/06から継続。変化なし。Classic Schedulerの格納型XSS（ほか8件。CVE-2026-137843 8.1は委任機能バイパスで他人のメールボックスへ永続アクセス）の不具合です。10.1.0〜10.1.21 が影響を受けます。修正版は 10.1.22（NGINX修正分のみ）— 5件は修正版なし です。",
+      "overview": "【続報】12/06から継続。12/07・12/08の新規情報なし。Classic Schedulerの格納型XSS（ほか8件。CVE-2026-137843 8.1は委任機能バイパスで他人のメールボックスへ永続アクセス）の不具合です。10.1.0〜10.1.21 が影響を受けます。修正版は 10.1.22（NGINX修正分のみ）— 5件は修正版なし です。",
       "url": "その他（二次情報）"
     },
     {
@@ -1445,7 +1552,7 @@ var REPORT_DATA = {
       "product": "Acronis Backup plugin for cPanel & WHM",
       "vendor": "Acronis",
       "category": "バックアップ",
-      "type": "【続報】不適切な認可。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】不適切な認可。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "7.5",
       "exploit": "限定的・標的型の悪用を確認（開発元）",
       "verify": "KEV掲載（2026-12-03追加）／期限 2026-12-17",
@@ -1456,7 +1563,7 @@ var REPORT_DATA = {
       "affected": "1.9.3.1031未満ほか",
       "fixed": "1.9.3.1031（1.9.3 HF4）",
       "action": "Acronis Backup plugin for cPanel & WHMを修正版（1.9.3.1031（1.9.3 HF4））へ更新",
-      "overview": "【続報】不適切な認可。12/05・12/06・12/07の新規情報なしの不具合です。1.9.3.1031未満ほか が影響を受けます。修正版は 1.9.3.1031（1.9.3 HF4） です。",
+      "overview": "【続報】不適切な認可。12/05・12/06・12/07・12/08の新規情報なしの不具合です。1.9.3.1031未満ほか が影響を受けます。修正版は 1.9.3.1031（1.9.3 HF4） です。",
       "url": "CISA KEV"
     },
     {
@@ -1465,7 +1572,7 @@ var REPORT_DATA = {
       "product": "TYPO3 CMS",
       "vendor": "TYPO3",
       "category": "CMS / Webアプリ",
-      "type": "【続報】情報漏えい。12/05・12/06・12/07の新規情報なし",
+      "type": "【続報】情報漏えい。12/05・12/06・12/07・12/08の新規情報なし",
       "cvss": "6.3",
       "exploit": "悪用確認済み（TYPO3が公表）",
       "verify": "KEV掲載（2026-11-30追加）／期限 2026-12-14",
@@ -1476,11 +1583,29 @@ var REPORT_DATA = {
       "affected": "未確認",
       "fixed": "未確認",
       "action": "TYPO3 CMSを修正版（未確認）へ更新",
-      "overview": "【続報】情報漏えい。12/05・12/06・12/07の新規情報なしの不具合です。未確認 が影響を受けます。修正版は 未確認 です。",
+      "overview": "【続報】情報漏えい。12/05・12/06・12/07・12/08の新規情報なしの不具合です。未確認 が影響を受けます。修正版は 未確認 です。",
       "url": "CISA KEV"
     }
   ],
   "actions": [
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "Exchange Server SE の緊急緩和策（EEMS／EOMT、CVE-2026-42897用と同一）が適用されているか確認。OWA利用者へ不審メールへの注意喚起（Exchange管理者）",
+      "owner": "情シス / メール基盤担当 ・ 対象: Exchange Server SE利用環境"
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "Azure APIM秘密情報のローテーション。KEV対応期限 2026-12-07を経過（クラウド管理者）",
+      "owner": ""
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "PingIDMを8.1.2／8.0.3／7.5.4へ更新＋構成変更。KEV対応期限 2026-12-07を経過（ID基盤担当）",
+      "owner": "情シス / ID基盤担当 ・ 対象: PingIDM利用環境"
+    },
     {
       "deadline": "今日中",
       "today": true,
@@ -1496,19 +1621,13 @@ var REPORT_DATA = {
     {
       "deadline": "今日中",
       "today": true,
-      "text": "Azure APIM秘密情報のローテーション。KEV対応期限 本日12/07（クラウド管理者）",
-      "owner": ""
+      "text": "Edimax BR-6288ACL／Tenda AC5・AC8の利用確認と外部公開の遮断・隔離（ネットワーク管理者）",
+      "owner": "情シス / ネットワーク管理者 ・ 対象: Edimax／Tenda利用環境"
     },
     {
       "deadline": "今日中",
       "today": true,
-      "text": "PingIDMを8.1.2／8.0.3／7.5.4へ更新＋構成変更。KEV対応期限 本日12/07（ID基盤担当）",
-      "owner": "情シス / ID基盤担当 ・ 対象: PingIDM利用環境"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "Memphis／NebulaGraph／Obot／ARTEXの利用確認と修正版へ更新、MemphisはROOT_PASSWORD設定（サーバ管理者）",
+      "text": "Synology CMSを修正版へ更新（SA-26:24）。Memphis／NebulaGraph／Obot／ARTEXの利用確認と修正版へ更新、MemphisはROOT_PASSWORD設定（サーバ管理者）",
       "owner": "情シス / サーバ管理者 ・ 対象: Memphis／NebulaGraph／Obot／ARTEX利用環境"
     },
     {
@@ -1518,10 +1637,22 @@ var REPORT_DATA = {
       "owner": "情シス / メール基盤担当 ・ 対象: MailPlus Server利用環境"
     },
     {
-      "deadline": "2026-12-08",
+      "deadline": "2026-12-09",
       "today": false,
-      "text": "Microsoft 12月Patch Tuesday（明日実施）の内容を確認（情シス）",
+      "text": "Microsoft 12月Patch Tuesday（本日深夜・日本時間12/09 03:00頃に公開）の内容を確認（情シス）",
       "owner": "情シス ・ 対象: Windows／Microsoft製品利用環境"
+    },
+    {
+      "deadline": "2026-12-09まで",
+      "today": false,
+      "text": "Mitel関連 CVE-2026-133311 のKEV対応目安（CISAの対応目安 2026-12-09）を確認（情シス）",
+      "owner": "情シス ・ 対象: Mitel利用環境"
+    },
+    {
+      "deadline": "2026-12-10まで",
+      "today": false,
+      "text": "Exchange CVE-2026-145693 のKEV対応目安（CISAの対応目安 2026-12-10。恒久修正版の公開を待って更新）（Exchange管理者）",
+      "owner": "情シス / メール基盤担当 ・ 対象: Exchange Server SE利用環境"
     },
     {
       "deadline": "2026-12-14まで",
@@ -1538,14 +1669,14 @@ var REPORT_DATA = {
     {
       "deadline": "継続",
       "today": false,
-      "text": "Chrome P-256期限対応：自社サイトの証明書チェーンを確認し、CA・ホスティング事業者に移行計画を確認（期限 2027-03-15、残り98日）（サイト保守）",
+      "text": "Chrome P-256期限対応：自社サイトの証明書チェーンを確認し、CA・ホスティング事業者に移行計画を確認（期限 2027-03-15、残り97日）（サイト保守）",
       "owner": "情シス / サイト保守 ・ 対象: 自社サイト・証明書管理"
     },
     {
       "deadline": "継続",
       "today": false,
-      "text": "国内漏えい該当確認、パスワード変更・便乗詐欺警戒。バリューHR・クルーズ・大阪ガス利用者は該当確認（全社 / 情シス）",
-      "owner": "全社 / 情シス ・ 対象: バリューHR・クルーズ・大阪ガス関係者"
+      "text": "国内漏えい該当確認、パスワード変更・便乗詐欺警戒。西武HD・北國銀行・わらべ館利用者は該当確認（全社 / 情シス）",
+      "owner": "全社 / 情シス ・ 対象: 西武HD・北國銀行・わらべ館関係者"
     }
   ],
   "incidents": [
@@ -1554,7 +1685,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "183,886件（顧客97,572件＋従業員86,314件）",
       "method": "第三者による不正アクセス（12/02に異常を検知、アクセス経路遮断・認証情報変更を実施）",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。氏名、生年月日、住所、電話番号、メールアドレス、口座情報、鍵を管理する情報など",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。氏名、生年月日、住所、電話番号、メールアドレス、口座情報、鍵を管理する情報など",
       "note": "家事代行 ・ 報道で確認",
       "url": "",
       "ask": "「ベアーズ」について、自社で気をつけることは？"
@@ -1564,7 +1695,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "延べ約1,100万人分の漏えいの可能性（顧客・取引先 約1,063万人、採用応募者 約36万人、従業員等 約7万7,000人）",
       "method": "ランサムウェア攻撃（9/26未明。国際ハッカー集団「Qilin」によるものとされる報道あり）。11/24に個人情報保護委員会へ確報を提出",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。氏名、住所、電話番号、メールアドレス、マイナンバー、パスポート、クレジットカード番号、本人確認書類など。漏えいが確認された分もあり（賃貸契約者約150人、採用応募者約160人、従業員等約12,000人）",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。氏名、住所、電話番号、メールアドレス、マイナンバー、パスポート、クレジットカード番号、本人確認書類など。漏えいが確認された分もあり（賃貸契約者約150人、採用応募者約160人、従業員等約12,000人）",
       "note": "鉄道／ホテル／百貨店 ・ 報道で確認",
       "url": "",
       "ask": "「京王電鉄」について、自社で気をつけることは？"
@@ -1574,7 +1705,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "152,924会員（退会済み含む）",
       "method": "外部事業者が開発したソフトウェアの脆弱性を第三者が悪用。2026-11-25〜26にデータベース内の情報が外部へ漏えい",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。メールアドレス152,909人、生年月日3,054人、資産額・評価損益等3,912人、外部データ連携サービスの金融機関管理番号48,867件（33,853人分）、資産目標5,858人、保有ポイント2,144人、ニックネーム318人",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。メールアドレス152,909人、生年月日3,054人、資産額・評価損益等3,912人、外部データ連携サービスの金融機関管理番号48,867件（33,853人分）、資産目標5,858人、保有ポイント2,144人、ニックネーム318人",
       "note": "金融情報メディア ・ 報道で確認（一次情報は未確認）",
       "url": "",
       "ask": "「ミンカブ・ジ・インフォノイド」について、自社で気をつけることは？"
@@ -1584,7 +1715,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "取引先3,324社",
       "method": "ZOZOTOWN開発環境のシステム脆弱性を悪用した不正アクセス（検知は10/21）。攻撃者は管理用ページから本番環境クラウドサービスの認証情報も取得し本番環境データベースにもアクセス",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。取引先3,324社分（会社名／屋号、住所、電話番号、FAX、支払条件）。うち1,506社は振込先口座情報も含む。取引先向け管理画面のユーザー最大約28,000人の氏名、従業員（退職者・派遣・業務委託含む）最大約38,000人の氏名・社員番号の漏えいのおそれ",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。取引先3,324社分（会社名／屋号、住所、電話番号、FAX、支払条件）。うち1,506社は振込先口座情報も含む。取引先向け管理画面のユーザー最大約28,000人の氏名、従業員（退職者・派遣・業務委託含む）最大約38,000人の氏名・社員番号の漏えいのおそれ",
       "note": "ファッションEC ・ 報道で確認",
       "url": "",
       "ask": "「ZOZO」について、自社で気をつけることは？"
@@ -1594,7 +1725,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "件数不明（過去の記録が遡りきれず特定できないと同社説明）",
       "method": "不正アクセスではなく設定不備。外部の広告効果測定サービスへ不要な情報を誤送信。社内自主点検で判明",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。iPhone／iPad版「Yahoo!メール」のウィジェット経由で開いた受信メールの件名・メッセージID・送信者表示名／メールアドレス・受信者のYahoo! JAPAN ID等（2021年2月〜2026年10月）。9アプリでログイン維持用トークン（Yahoo! JAPAN ID、ニックネーム、メールアドレス、電話番号等を含む）が外部送信（最長2019年10月〜2026年10月、約7年間）",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。iPhone／iPad版「Yahoo!メール」のウィジェット経由で開いた受信メールの件名・メッセージID・送信者表示名／メールアドレス・受信者のYahoo! JAPAN ID等（2021年2月〜2026年10月）。9アプリでログイン維持用トークン（Yahoo! JAPAN ID、ニックネーム、メールアドレス、電話番号等を含む）が外部送信（最長2019年10月〜2026年10月、約7年間）",
       "note": "インターネットサービス ・ 報道で確認",
       "url": "",
       "ask": "「LINEヤフー」について、自社で気をつけることは？"
@@ -1604,7 +1735,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "約72,000人分",
       "method": "受託事業者の社員が取引先を名乗る偽の投稿のURLからログインし認証情報が盗まれるフィッシングにより、業務用チャットサービスへ第三者が不正アクセス。11月中旬発生",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。2022年以降の寄付者の氏名・住所・電話番号・メールアドレス・生年月日などが約19時間にわたり第三者に閲覧できる状態に",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。2022年以降の寄付者の氏名・住所・電話番号・メールアドレス・生年月日などが約19時間にわたり第三者に閲覧できる状態に",
       "note": "自治体 ・ 報道で確認",
       "url": "",
       "ask": "「熊本市ふるさと納税」について、自社で気をつけることは？"
@@ -1614,7 +1745,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "会員情報 最大38,510名＋配送先情報117,170件（延べ件数）",
       "method": "ECサイトの一部システムの脆弱性を悪用した不正アクセス（2026-11-28〜30。11/30に検知しサーバーの外部接続を遮断）。メール送信機能も悪用され約32,700件の不審な通知メールが正規アドレスから送信された",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。氏名、メールアドレス、住所、電話番号",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。氏名、メールアドレス、住所、電話番号",
       "note": "自動車用品販売 ・ 報道で確認",
       "url": "",
       "ask": "「オートバックスセブン」について、自社で気をつけることは？"
@@ -1624,7 +1755,7 @@ var REPORT_DATA = {
       "date": "2026-12-05 公表",
       "count": "累計 約179万件",
       "method": "不正アクセス（12月1日未明に映画情報サイトへの不正アクセスを検知）。12/05に新たな漏えい可能性を追加公表",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。12/02公表分（氏名・メールアドレス・電話番号・住所など、最大91,364件）に加え、会員サービス「109シネマズ シネマポイント」の会員情報（氏名、住所、電話番号、ログインID・パスワードなど）約170万件が新たに漏えいした可能性が高いと判明",
+      "impact": "【続報】12/07報道で8日・9日の全館休館（全国19カ所）を追加公表。12/02公表分（氏名・メールアドレス・電話番号・住所など、最大91,364件）に加え、会員サービス「109シネマズ シネマポイント」の会員情報（氏名、住所、電話番号、ログインID・パスワードなど）約170万件が新たに漏えいした可能性が高いと判明",
       "note": "映画興行 ・ 報道で確認",
       "url": "",
       "ask": "「109シネマズ」について、自社で気をつけることは？"
@@ -1634,7 +1765,7 @@ var REPORT_DATA = {
       "date": "2026-12-05 公表",
       "count": "件数更新なし",
       "method": "ステージング環境の外部事業者提供APIへの不正アクセス（第3報で原因を公表済み）。12/05に被害補償の検討と調査チーム設置を発表",
-      "impact": "【続報】12/06から継続。12/06・12/07の新規情報なし。件数更新なし（第1報：最大約1,570万口座分の漏えい可能性／第2報：氏名・住所等を含む個人情報 約441万件）。顧客資産に被害が出た場合の補償を検討、みずほFG・外部専門家による調査チームを設置",
+      "impact": "【続報】12/06から継続。12/06・12/07・12/08の新規情報なし。件数更新なし（第1報：最大約1,570万口座分の漏えい可能性／第2報：氏名・住所等を含む個人情報 約441万件）。顧客資産に被害が出た場合の補償を検討、みずほFG・外部専門家による調査チームを設置",
       "note": "証券 ・ 報道で確認",
       "url": "",
       "ask": "「楽天証券」について、自社で気をつけることは？"
@@ -1644,7 +1775,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "128,926名",
       "method": "管理者版の一部機能の脆弱性を悪用した不正アクセス（11/21に検知・遮断。11/25第一報は漏えいの可能性）",
-      "impact": "氏名、性別、生年月日、住所、電話番号、メールアドレス、保険証記号・番号、従業員番号、健診の受診予定日・医療機関名・コース名など",
+      "impact": "【続報】12/07から継続。12/07・12/08の新規情報なし。氏名、性別、生年月日、住所、電話番号、メールアドレス、保険証記号・番号、従業員番号、健診の受診予定日・医療機関名・コース名など",
       "note": "健康管理サービス ・ 報道で確認（一次情報は未確認）",
       "url": "",
       "ask": "「バリューHR」について、自社で気をつけることは？"
@@ -1654,7 +1785,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "約4,000件（旅券番号含む。EC約150件、役職員約1,000件は別）",
       "method": "業務用クラウドサーバーへの不正アクセス（11/23〜26）。12/03の点検で不審なアカウントを発見",
-      "impact": "ホテル宿泊客等の氏名、生年月日、性別、国籍、旅券番号等。EC事業の業務委託先の銀行口座情報等、役職員の氏名・給与振込情報等も",
+      "impact": "【続報】12/07から継続。12/07・12/08の新規情報なし。ホテル宿泊客等の氏名、生年月日、性別、国籍、旅券番号等。EC事業の業務委託先の銀行口座情報等、役職員の氏名・給与振込情報等も",
       "note": "ホテル／EC ・ 報道で確認（一次情報は未確認）",
       "url": "",
       "ask": "「クルーズ」について、自社で気をつけることは？"
@@ -1664,7 +1795,7 @@ var REPORT_DATA = {
       "date": "2026-12-04 公表",
       "count": "件数不明（漏えいの有無は調査中）",
       "method": "12/03にシステムへの不正アクセスを検知。外部アクセスを遮断し「マイ大阪ガス」など9サービスを停止",
-      "impact": "顧客情報の漏えいの有無を含め調査中。マイ大阪ガスの登録件数は約179万件、法人向け会員サービスは約2.9万件",
+      "impact": "【続報】12/07から継続。12/07・12/08の新規情報なし。顧客情報の漏えいの有無を含め調査中。マイ大阪ガスの登録件数は約179万件、法人向け会員サービスは約2.9万件",
       "note": "エネルギー ・ 報道で確認",
       "url": "",
       "ask": "「大阪ガス」について、自社で気をつけることは？"
@@ -1674,10 +1805,40 @@ var REPORT_DATA = {
       "date": "2026-12-06 公表",
       "count": "件数更新なし",
       "method": "【続報】12/05の第3報（被害補償の検討・調査チーム設置）から継続。12/06報道で記者会見の未開催や顧客対応への批判、顧客離れの動きが報じられた",
-      "impact": "漏えいした個人情報 約441万件、ログインID 約1,198万口座（いずれも既報の件数。12/06の件数更新なし）",
+      "impact": "【続報】12/07から継続。12/07・12/08の新規情報なし。漏えいした個人情報 約441万件、ログインID 約1,198万口座（いずれも既報の件数。12/06の件数更新なし）",
       "note": "証券 ・ 報道で確認",
       "url": "",
       "ask": "「楽天証券」について、自社で気をつけることは？"
+    },
+    {
+      "title": "西武ホールディングス（SEIBU PRINCE CLUB）",
+      "date": "2026-12-07 公表",
+      "count": "約286万人分",
+      "method": "会員サイトへの不正アクセス（12/04に確認。11/19〜12/01に情報が外部へ流出）",
+      "impact": "氏名、生年月日、メールアドレス、住所、電話番号、交通系ICカード「PASMO」の識別ID番号 約36万件",
+      "note": "鉄道／ホテル／レジャー ・ 報道で確認（一次情報は未確認）",
+      "url": "",
+      "ask": "「西武ホールディングス」について、自社で気をつけることは？"
+    },
+    {
+      "title": "北國銀行（来店予約システム、続報）",
+      "date": "2026-12-07 公表",
+      "count": "延べ12,935人分（12/03公表の10,368人分から2,567人分増加）",
+      "method": "来店予約システムへの不正アクセス（12/03公表）。12/07に漏えい件数の増加を公表",
+      "impact": "氏名、住所など。10/21〜2027/02/28を来店日とする予約客。一部に口座番号を含む",
+      "note": "銀行 ・ 報道で確認（一次情報は未確認）",
+      "url": "",
+      "ask": "「北國銀行」について、自社で気をつけることは？"
+    },
+    {
+      "title": "わらべ館（鳥取市）",
+      "date": "2026-12-07 公表",
+      "count": "178人分",
+      "method": "利用していた電子チケット販売サービスへの不正アクセス",
+      "impact": "電子チケット購入者の氏名・メールアドレス",
+      "note": "博物館 ・ 報道で確認（一次情報は未確認）",
+      "url": "",
+      "ask": "「わらべ館」について、自社で気をつけることは？"
     }
   ],
   "incidentsNote": "本日分 9件（新規 7件・続報 2件）。京王電鉄は漏えいの可能性を含む約1,100万人分。KARTE連鎖に加えベアーズ・ミンカブ・ZOZO・LINEヤフー・熊本市・オートバックスが新規",
@@ -1686,7 +1847,7 @@ var REPORT_DATA = {
       "name": "Synology",
       "status": "更新あり（12/03付・継続）",
       "hasUpdate": true,
-      "body": "SA_26_11（CVE-2026-13136 CVSS 10.0、ほかCVE-2025-15660 9.6／CVE-2026-13135 5.3）。MailPlus Serverの認可不備で未認証の攻撃者が任意ファイルの読み書きとDoSが可能。12-05日報未掲載のため今号で新規掲載。CMS（SA-26:24）・DSM（SA-26:21）は継続注意12/06・12/07の新規更新なし。。修正版へ更新",
+      "body": "SA_26_11（CVE-2026-13136 CVSS 10.0、ほかCVE-2025-15660 9.6／CVE-2026-13135 5.3）。MailPlus Serverの認可不備で未認証の攻撃者が任意ファイルの読み書きとDoSが可能。12-05日報未掲載のため今号で新規掲載。CMS（SA-26:24）・DSM（SA-26:21）は継続注意12/06・12/07の新規更新なし。CMS（SA-26:24）の修正版は3.2.1-1259等。12/08の新規更新なし。。修正版へ更新",
       "meta": "Tier Tier 1 ・ X引用: 確認なし",
       "url": "",
       "ask": "「Synology」の今日の更新について教えて"
@@ -1699,6 +1860,15 @@ var REPORT_DATA = {
       "meta": "Tier Tier 1 ・ X引用: 確認なし",
       "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2226",
       "ask": "「F5」の今日の更新について教えて"
+    },
+    {
+      "name": "Microsoft",
+      "status": "更新あり（12/06付・継続）",
+      "hasUpdate": true,
+      "body": "2026-12-06にExchange Server SEのゼロデイCVE-2026-145693（CVSS 9.3、悪用確認済み）を公表。恒久修正版は未提供で緊急緩和策（EEMS／EOMT）を案内。12/07にCISA KEVへ追加（CISAの対応目安 2026-12-10）。12月Patch Tuesdayは本日深夜（日本時間12/09 03:00頃）に公開予定。。12/08の月例に注意",
+      "meta": "Tier Tier 1 ・ X引用: 確認なし",
+      "url": "",
+      "ask": "「Microsoft」の今日の更新について教えて"
     },
     {
       "name": "Google",
@@ -1734,7 +1904,7 @@ var REPORT_DATA = {
       "date": "2026-12-01",
       "dedup": "→ 既出→脆弱性マスター CVE-2026-125615 参照",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
-      "body": "【続報】12/01から継続。12/06・12/07の新規更新なし。Movable TypeのOSコマンドインジェクション（CVE-2026-125615、CVSS v3 9.8、深刻度「緊急」）についてIPAが注意喚起。攻撃が既に確認されている。",
+      "body": "【続報】12/01から継続。12/06・12/07・12/08の新規更新なし。Movable TypeのOSコマンドインジェクション（CVE-2026-125615、CVSS v3 9.8、深刻度「緊急」）についてIPAが注意喚起。攻撃が既に確認されている。",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
       "ask": "「Movable TypeにおけるOSコマンドインジェクション」について、要点を教えて"
     },
@@ -1743,7 +1913,7 @@ var REPORT_DATA = {
       "date": "2026-12-01",
       "dedup": "→ 既出（12/01分・変化なし）",
       "title": "SCS評価制度：基本規程（SCS-100）等の更新（2026年12月1日）",
-      "body": "【続報】12/01から継続。12/06・12/07の新規更新なし。SCS評価制度の基本規程（SCS-100）を更新。3.2「★4の登録に係る手続」と6.5「支払うべき費用」を修正し再公開。同時に自己評価等ガイド・別紙アセスメントシート・第三者評価ガイドも更新（軽微な修正）。問い合わせフォームを設置。",
+      "body": "【続報】12/01から継続。12/06・12/07・12/08の新規更新なし。SCS評価制度の基本規程（SCS-100）を更新。3.2「★4の登録に係る手続」と6.5「支払うべき費用」を修正し再公開。同時に自己評価等ガイド・別紙アセスメントシート・第三者評価ガイドも更新（軽微な修正）。問い合わせフォームを設置。",
       "url": "https://www.ipa.go.jp/security/scs/regulation.html",
       "ask": "「SCS評価制度：基本規程等の更新」について、要点を教えて"
     },
@@ -1755,56 +1925,91 @@ var REPORT_DATA = {
       "body": "【続報】12/01から継続。変化なし。「制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）」の募集を開始。開催期間は2026-12-01〜2027-03-31、オンライン、定員400名程度、参加費無料。",
       "url": "https://www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html",
       "ask": "「制御システムのセキュリティリスク分析ガイド オンラインセミナ」について、要点を教えて"
+    },
+    {
+      "category": "JVN",
+      "date": "2026-12-07",
+      "dedup": "→ 新規",
+      "title": "会計帳簿・収支報告書等作成ソフトウェアにおけるクロスサイトスクリプティングの脆弱性（JVN#63837644）",
+      "body": "JVNで12/07 14:00に掲載。対象バージョン・CVE番号・CVSSは未確認。詳細はJVNを参照。",
+      "url": "https://jvn.jp/",
+      "ask": "「会計帳簿・収支報告書等作成ソフトウェアにおけるクロスサイトス」について、要点を教えて"
+    },
+    {
+      "category": "JVN",
+      "date": "2026-12-07",
+      "dedup": "→ 新規（対象外・参考）",
+      "title": "セイコーエプソン製インクジェットプリンタにおけるNULLポインタ参照の脆弱性（JVNVU#97751833）",
+      "body": "JVNで12/07 13:00に掲載。OA・映像カテゴリのため日報の対象外。参考のみ。",
+      "url": "https://jvn.jp/",
+      "ask": "「セイコーエプソン製インクジェットプリンタにおけるNULLポイ」について、要点を教えて"
+    },
+    {
+      "category": "JVN",
+      "date": "2026-12-04",
+      "dedup": "→ 新規",
+      "title": "TP-Link Deco BE68におけるOSコマンドインジェクションの脆弱性",
+      "body": "JVNで12/04 11:00に掲載。12-07日報への掲載漏れのため今号で掲載。CVE番号・CVSS・修正版は未確認。",
+      "url": "https://jvn.jp/",
+      "ask": "「TP-Link Deco BE68におけるOSコマンドインジ」について、要点を教えて"
     }
   ],
   "social": {
-    "note": "Instagram の検索は承認済みクエリ4件で検索のみ実施（投稿はしません）。X は API 未接続のため、X引用は二次情報のみを確認しています。海外動向は2026-12-07 ダッシュボード収集分です。",
+    "note": "Instagram の検索は承認済みクエリ4件で検索のみ実施（投稿はしません）。X は API 未接続のため、X引用は二次情報のみを確認しています。海外動向は2026-12-08 ダッシュボード収集分です。",
     "overseasLabel": "海外動向: ",
-    "overseas": "LiteLLM CVSS 10.0（2026-12-06公表）（CVE-2026-145672、Enterprise版プロキシに未認証のファイル読み取り。/proc/self/environからマスターキーと各プロバイダのAPIキーが漏れる恐れ。修正版は2026-10-27公開済み（1.103.10／1.104.8／1.105.6／1.106.5以上）。）／ pnpm CVSS 10.0（2026-12-06公表）（CVE-2026-145650、悪意ある依存関係が細工したバージョン文字列でストア外へ書き込み。enable-global-virtual-store有効時にgitフック等を上書きされコード実行される恐れ。修正版 12.10.0。）／ Memphis／NebulaGraph／Obot／ARTEX（2026-12-06公表）（CVE-2026-145825／145810／145654／145659、いずれもCVSS 9.6〜9.8。Memphisは既定ルートパスワード、NebulaGraphは認証なしの管理RPC、Obotは認可バイパス、ARTEXはIP固定バイパス。修正版あり（Memphis・NebulaGraphは要確認）。）／ CISA KEV追加（2026-12-06〜07）（—、新規追加なし。カタログ版は2026.12.04のまま（1814件）。最新追加は12-04の3件（Azure APIM・PingIDM×2）。）／ KEV対応期限は本日（Azure APIM・PingIDM）（CVE-2026-139934／80325／80326、CISAの対応目安 2026-12-07が当日。Azure APIMは秘密情報のローテーション、PingIDMは更新＋構成変更が必須。期限は米連邦機関向けの目安で、日本の組織への拘束力はない。）／ CISA 11/30注意喚起：エージェント型攻撃枠組み（—、ARTEX・Cairn・PentAGIなどAI駆動の攻撃枠組みが連邦機関等への侵入で使われていると注意喚起。侵入の高速化・大量化が指摘されている。）／ TeamCity 悪用試行（続報）（CVE-2026-136858、【続報】12/06報道で公開から約1日で悪用が始まったとの指摘。watchTowrのハニーポット観測（12/03）、カナダCyber Centreの助言更新（12/04）は既報。JetBrains自体は悪用の確認なし。）／ OpenEMR 攻撃観測（続報）（CVE-2026-124469等、【続報】VulnCheckのハニーポットで1,053件の攻撃を観測したとの二次報道（12/06）。KEV未掲載。一次情報での裏付けは未確認。）／ Veeam／N-able（続報）（CVE-2026-58072／58073／90436、【続報】12/06・12/07の新規情報なし。VeeamはTHN報道のみ（KEV未掲載）、N-ableはKEV掲載済みでマイニング目的の悪用が報じられている。）／ 海外漏えい：NRG Energy／Woolworths／DoorDash／Acquia（—、NRG Energyが8-Kで顧客データの窃取を報告（12/04）。豪Woolworthsは約1,400万件の顧客データベースへの不正アクセスを公表。DoorDashはAIを悪用した侵入で利用者情報にアクセスされたと公表。Acquiaは認証情報の再発行を利用者に要請。）／ 英国：公共部門のランサムウェア支払い禁止へ（—、英政府が12/03、公共部門と重要インフラ事業者によるランサムウェアの支払い禁止を発表。病院・自治体・学校・発電所・交通機関などが対象。）／ Check Point 管理サーバへの侵入報道（続報）（—、【続報】7月に修正済みの欠陥を使い、Check Pointファイアウォールを管理するサーバへ侵入する攻撃が続いているとの報道（12/07）。対象の欠陥のCVEは報道からは未確認。）／ Microsoft 12月Patch Tuesday（明日）（—、2026-12-08実施予定。12-06・12-07時点で新規のMicrosoftセキュリティ更新は確認できず。）",
+    "overseas": "Microsoft Exchange ゼロデイ（CVE-2026-145693）（CVE-2026-145693、Exchange Server SEのOWA XSS。細工したメールを開くだけで任意のJavaScriptが実行される。Microsoftが12/06に公表し悪用を確認。恒久修正版は未提供で緊急緩和策を案内。12/07にCISA KEVへ追加（CISAの対応目安 2026-12-10）。）／ Edimax／Tenda 新規Critical（2026-12-07公表）（CVE-2026-145767 ほか／144940／145883、Edimax BR-6288ACLはCVSS 10.0が4件で検証コード公開済み。Tenda AC5に新たな欠陥（CVE-2026-144940、9.9）、Tenda AC8も9.9。いずれも修正版は未確認。）／ CISA KEV追加（2026-12-07）（CVE-2026-145693、Exchange Server SEのゼロデイをKEVへ追加。カタログ版は2026.12.07（1815件）。CISAの対応目安 2026-12-10。）／ KEV対応期限を経過（Azure APIM・PingIDM）（CVE-2026-139934／80325／80326、CISAの対応目安 2026-12-07を経過。Azure APIMは秘密情報のローテーション、PingIDMは更新＋構成変更が必須。期限は米連邦機関向けの目安で、日本の組織への拘束力はない。）／ Microsoft 12月Patch Tuesday（本日深夜公開予定）（—、2026-12-08 10:00 PT（日本時間12/09 03:00頃）に公開予定。12-08 06:30 JST時点で未公開のため本号では未確認。12月は月例以外のプレビュー更新なし。）／ Check Point 管理サーバ侵入 GT13（続報・詳細判明）（CVE-2026-16232／61500、【続報】GreyNoiseの11/23公表を12/07に詳細報道。7月修正済みのSmartConsole認証バイパス（CVE-2026-16232）を使い、22組織・24台の管理サーバへ侵入。Rejetto HFS（CVE-2026-61500、KEV掲載）を中継に利用。攻撃者はファイアウォールDB・内部CAを窃取。7月ホットフィックス未適用の管理サーバは直ちに確認を。）／ LiteLLM CVSS 10.0（2026-12-06公表）（CVE-2026-145672、Enterprise版プロキシに未認証のファイル読み取り。/proc/self/environからマスターキーと各プロバイダのAPIキーが漏れる恐れ。修正版は2026-10-27公開済み（1.103.10／1.104.8／1.105.6／1.106.5以上）。）／ pnpm CVSS 10.0（2026-12-06公表）（CVE-2026-145650、悪意ある依存関係が細工したバージョン文字列でストア外へ書き込み。enable-global-virtual-store有効時にgitフック等を上書きされコード実行される恐れ。修正版 12.10.0。）／ Memphis／NebulaGraph／Obot／ARTEX（2026-12-06公表）（CVE-2026-145825／145810／145654／145659、いずれもCVSS 9.6〜9.8。Memphisは既定ルートパスワード、NebulaGraphは認証なしの管理RPC、Obotは認可バイパス、ARTEXはIP固定バイパス。修正版あり（Memphis・NebulaGraphは要確認）。）／ CISA 11/30注意喚起：エージェント型攻撃枠組み（—、ARTEX・Cairn・PentAGIなどAI駆動の攻撃枠組みが連邦機関等への侵入で使われていると注意喚起。侵入の高速化・大量化が指摘されている。）／ TeamCity 悪用試行（続報）（CVE-2026-136858、【続報】12/06報道で公開から約1日で悪用が始まったとの指摘。watchTowrのハニーポット観測（12/03）、カナダCyber Centreの助言更新（12/04）は既報。JetBrains自体は悪用の確認なし。）／ OpenEMR 攻撃観測（続報）（CVE-2026-124469等、【続報】VulnCheckのハニーポットで1,053件の攻撃を観測したとの二次報道（12/06）。KEV未掲載。一次情報での裏付けは未確認。）／ Veeam／N-able（続報）（CVE-2026-58072／58073／90436、【続報】12/06・12/07の新規情報なし。VeeamはTHN報道のみ（KEV未掲載）、N-ableはKEV掲載済みでマイニング目的の悪用が報じられている。）／ 海外漏えい：NRG Energy／Woolworths／DoorDash／Acquia（—、NRG Energyが8-Kで顧客データの窃取を報告（12/04）。豪Woolworthsは約1,400万件の顧客データベースへの不正アクセスを公表。DoorDashはAIを悪用した侵入で利用者情報にアクセスされたと公表。Acquiaは認証情報の再発行を利用者に要請。）／ 英国：公共部門のランサムウェア支払い禁止へ（—、英政府が12/03、公共部門と重要インフラ事業者によるランサムウェアの支払い禁止を発表。病院・自治体・学校・発電所・交通機関などが対象。）",
     "searchLabel": "本日の検索状況: ",
-    "searchStatus": "Instagram ソーシャルサーチで3件検出（検証状態はいずれも「SNS投稿・未確認」）。X は未接続、X引用は 本日確認できず。TeamCity・OpenEMRの二次報道はX投稿の引用を含まない（X引用・二次情報）",
+    "searchStatus": "Instagram ソーシャルサーチで3件検出（検証状態はいずれも「SNS投稿・未確認」）。X は未接続、X引用は 本日確認できず。Exchangeゼロデイ・Edimax等の二次記事はX投稿の引用を含まない（X引用・二次情報）",
     "items": [
       {
-        "title": "@deepsky_jp（2026-12-06）",
+        "title": "@jpalanco（2026-12-07）",
         "status": "Instagram",
-        "body": "Threads。LiteLLM Enterprise版プロキシの未認証ファイル読み取り（CVSS 10.0）を図解で紹介。マスターキー・APIキー漏えいの恐れ、修正版 1.103.10／1.104.8／1.105.6／1.106.5以上へ更新を呼びかけ。検証状態：SNS投稿・未確認",
-        "url": "https://www.threads.com/@deepsky_jp/post/Dgmk0jUjlvU"
+        "body": "Threads。Microsoft Exchange Teamブログ「Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693」のスクリーンショットを共有。悪用確認・緩和策の案内を紹介。検証状態：SNS投稿・未確認",
+        "url": "https://www.threads.com/@jpalanco/post/DgpGDlACUjz"
       },
       {
-        "title": "@shift_digest（2026-12-06）",
+        "title": "@funbirdllc（2026-12-07）",
         "status": "Instagram",
-        "body": "Threads。CVE-2026-145672（CVSS 10.0）の未認証ファイル読み取りを注意喚起。コールバック引数でファイルパスを制御され、環境変数のマスターキー等が漏れる仕組みを説明。検証状態：SNS投稿・未確認",
-        "url": "https://www.threads.com/@shift_digest/post/Dgl5Oz3G8MM"
+        "body": "Threads。12/06のMicrosoft公表を報告。CVE-2026-145693（CVSS 9.3）はExchange Server SEのOWAに影響し、既に悪用されていると紹介。検証状態：SNS投稿・未確認",
+        "url": "https://www.threads.com/@funbirdllc/post/Dgp0VwSm4Wk"
       },
       {
-        "title": "@shift_digest（2026-12-06）",
+        "title": "@qoretech（2026-12-07）",
         "status": "Instagram",
-        "body": "Threads。LiteLLM（未認証ファイル読み取り）、pnpm（パストラバーサル）、TOTOLINK（コマンドインジェクション）の3件を紹介。いずれもKEV未掲載・悪用未確認で高優先と評価。検証状態：SNS投稿・未確認",
-        "url": "https://www.threads.com/@shift_digest/post/DgmF3MPG31g"
+        "body": "Threads。MicrosoftがCVE-2026-145693の緩和策を再適用したとの技術ニュースを共有。詳細は外部記事へ誘導。検証状態：SNS投稿・未確認",
+        "url": "https://www.threads.com/@qoretech/post/DgqWv1oHzYz"
       }
     ]
   },
-  "notes": "※ 漏えい件数合計は本日掲載の国内事案13件のうち件数公表分8件の合計 約13,280,246件（ベアーズ 183,886件＋ミンカブ 152,924件＋京王電鉄 約1,100万件（漏えいの可能性）＋熊本市 72,000件＋オートバックス 38,510件＋109シネマズ追加 約170万件＋バリューHR 128,926件＋クルーズ 約4,000件。ZOZOは取引先社数のため、LINEヤフー・大阪ガスは件数不明のため、楽天証券は件数更新なしのため合計に含めない）。KEV関連8件はAzure APIM・PingIDM×2（12/04新規）・Drupal（11/27追加）・Acronis・Rejetto HFS・TYPO3・N-able。期限対応：Chrome P-256期限 2027-03-15（残り98日、次回節目 2026-12-15）。現実度バッジは2026-12-07〜12-13の試行運用。",
+  "notes": "※ 漏えい件数合計は本日掲載の国内事案16件のうち件数公表分11件の合計 約16,153,359件（ベアーズ 183,886件＋ミンカブ 152,924件＋京王電鉄 約1,100万件（漏えいの可能性）＋熊本市 72,000件＋オートバックス 38,510件＋109シネマズ追加 約170万件＋バリューHR 128,926件＋クルーズ 約4,000件＋西武HD 約286万件＋北國銀行 12,935件＋わらべ館 178件。ZOZOは取引先社数のため、LINEヤフー・大阪ガスは件数不明のため、楽天証券は件数更新なしのため合計に含めない）。KEV関連9件はExchange（12/07追加）・Azure APIM・PingIDM×2・Drupal・Acronis・Rejetto HFS・TYPO3・N-able。期限対応：Chrome P-256期限 2027-03-15（残り97日、次回節目 2026-12-15）。現実度バッジは2026-12-07〜12-13の試行運用。2026-12-08分から段階3・4と「未確認」の項目に確認範囲を併記。",
   "sources": [
+    {
+      "label": "Microsoft Exchange Server SE OWA XSS ゼロデイ（CVE-2026-145693）",
+      "url": "Exchange Emergency Mitigation Service（EEMS）でCVE-2026-42897用の緩和策を再適用（2026年6月以降の更新が入ったSEでは自動）。EEMSが使えない環境はExchange On-premises Mitigation Tool（EOMT）で手動適用。恒久修正版の公開を待って更新。検証：一次情報で確認（CISAアラート・MSRC・Exchange Teamブログ）"
+    },
     {
       "label": "LiteLLM Enterprise版プロキシ 未認証ファイル読み取り（CVE-2026-145672）",
       "url": "Enterprise版プロキシを1.103.10／1.104.8／1.105.6／1.106.5以上へ更新し、マスターキーと各プロバイダのAPIキーを再発行。検証：一次情報で確認（GitHubアドバイザリ・NVD）"
     },
     {
-      "label": "Azure API Management 権限昇格（CVE-2026-139934）",
-      "url": "秘密情報のローテーション、Service Health通知MZK9-GH0の確認。対象外：APIM v2全tier、Classic Consumption tier。検証：一次情報で確認（CISAアラート・MSRC）"
-    },
-    {
-      "label": "PingIDM スクリプト実行・権限昇格（CVE-2026-80325）",
-      "url": "8.1.2／8.0.3／7.5.4へ更新。アップグレードだけでは不十分で構成変更も必須。7.4／7.3系は修正版がなく7.5.4以降へ移行。検証：一次情報で確認（CISAアラート＋CVEレコード。Ping公式アドバイザリ原文は要ログインのため未確認）"
+      "label": "Edimax BR-6288ACL 未認証リモートコード実行（CVE-2026-145767）",
+      "url": "該当ルーターの利用を確認し、管理画面の外部公開を遮断・隔離。修正版の公開を待つ。検証：一次情報で確認（NVD・GitHub）"
     },
     {
       "label": "pnpm パストラバーサル（CVE-2026-145650）",
       "url": "pnpmを12.10.0以上へ更新。enable-global-virtual-storeを利用している環境は特に確認。検証：一次情報で確認（GitHubアドバイザリ・NVD）"
     },
     {
-      "label": "Memphis 既定ルートパスワード（CVE-2026-145825）",
-      "url": "ROOT_PASSWORDを設定し、1.4.4より新しい修正版の有無を確認。管理APIの外部公開を遮断。検証：一次情報で確認（NVD・GitHub）"
+      "label": "Tenda AC5／AC8 未認証リモートコード実行（CVE-2026-144940）",
+      "url": "該当ルーターの利用を確認し、管理画面の外部公開を遮断・隔離。修正版の公開を待つ。検証：一次情報で確認（NVD）"
+    },
+    {
+      "label": "Microsoft Exchange Server Subscription Edition（CVE-2026-145693）",
+      "url": "CISA KEV"
+    },
+    {
+      "label": "Edimax BR-6288ACL（CVE-2026-145767 ほか3件）",
+      "url": "一次情報（NVD）"
     },
     {
       "label": "BerriAI LiteLLM（CVE-2026-145672）",
@@ -1813,14 +2018,6 @@ var REPORT_DATA = {
     {
       "label": "Synology MailPlus Server（CVE-2026-13136）",
       "url": "SNS発見（Bluesky）→ベンダー公式で確認"
-    },
-    {
-      "label": "Drupal Core（CVE-2026-136716）",
-      "url": "CISA KEV"
-    },
-    {
-      "label": "FireBox – WooCommerce Popup Builder（CVE-2026-142640）",
-      "url": "一次情報（NVD）"
     },
     {
       "label": "Synology MailPlus Server（CVE-2025-15660）",
@@ -1885,6 +2082,10 @@ var REPORT_DATA = {
     {
       "label": "制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）募集開始",
       "url": "https://www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html"
+    },
+    {
+      "label": "会計帳簿・収支報告書等作成ソフトウェアにおけるクロスサイトスクリプティングの脆弱性（JVN#63837644）",
+      "url": "https://jvn.jp/"
     }
   ],
   "qaRules": [
@@ -1898,10 +2099,21 @@ var REPORT_DATA = {
         "top5",
         "TOP5"
       ],
-      "answer": "今日一番危ないのは LiteLLM Enterprise版プロキシ 未認証ファイル読み取り（CVE-2026-145672 ・ CVSS 10.0 (v3) ・ 悪用報告なし（2026-12-07時点）。KEV未掲載）だよ。AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。まずやることは 技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなしだよ。",
+      "answer": "今日一番危ないのは Microsoft Exchange Server SE OWA XSS ゼロデイ（CVE-2026-145693 ・ CVSS 9.3 (v3) ・ 悪用確認済み（Microsoftが「Exploitation Detected」。KEV追加 2026-12-07、CISAの対応目安 2026-12-10））だよ。オンプレミスのExchange Server Subscription Edition（SE）のWebメール「Outlook on the web（OWA）」に、細工したメールを開くだけで任意のJavaScriptが実行される欠陥。攻撃者にアカウントは不要で、被害者のOWAセッションでメールの読み取り・送信ができる。Microsoftが12/06に公表し、悪用の確認を明言。恒久の修正版は未提供。Exchange Onlineは対象外。2016／2019はサポート終了のため修正版は提供されない。まずやることは 悪用確認済み／根拠：CISA KEV掲載（2026-12-07追加）・Microsoft「Exploitation Detected」だよ。",
       "grounds": [
         "TOP5 #1",
-        "LiteLLM Enterprise版プロキシ 未認証ファイル読み取り"
+        "Microsoft Exchange Server SE OWA XSS ゼロデイ"
+      ]
+    },
+    {
+      "keys": [
+        "Microsoft Exchange Server SE OWA XSS ゼロデイ",
+        "CVE-2026-145693"
+      ],
+      "answer": "オンプレミスのExchange Server Subscription Edition（SE）のWebメール「Outlook on the web（OWA）」に、細工したメールを開くだけで任意のJavaScriptが実行される欠陥。攻撃者にアカウントは不要で、被害者のOWAセッションでメールの読み取り・送信ができる。Microsoftが12/06に公表し、悪用の確認を明言。恒久の修正版は未提供。Exchange Onlineは対象外。2016／2019はサポート終了のため修正版は提供されない。対策は 悪用確認済み／根拠：CISA KEV掲載（2026-12-07追加）・Microsoft「Exploitation Detected」だよ。",
+      "grounds": [
+        "TOP5 #1",
+        "Microsoft Exchange Server SE OWA XSS ゼロデイ"
       ]
     },
     {
@@ -1909,32 +2121,21 @@ var REPORT_DATA = {
         "LiteLLM Enterprise版プロキシ 未認証ファイル読み取り",
         "CVE-2026-145672"
       ],
-      "answer": "AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。対策は 技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなしだよ。",
+      "answer": "【続報】12/07から継続。12/08の新規情報なし。AIサービスへの入口を1つにまとめるゲートウェイ「LiteLLM」のEnterprise版プロキシに、ログインなしでサーバ上のファイルを読み、攻撃者の指定したURLへ送れる欠陥。/proc/self/environを読まれるとマスターキー（LITELLM_MASTER_KEY）や各LLMプロバイダのAPIキーが漏れ、プロキシの管理権限ごと奪われる恐れ。修正版は2026-10-27に公開済みだが、CVE採番は12-06。対策は 技術情報のみ（攻撃コードなし）／根拠：GHSA-w4c7-34wj-hqm8・NVD。公開PoC・KEVなし（範囲：ベンダー公式・NVD・KEV）だよ。",
       "grounds": [
-        "TOP5 #1",
+        "TOP5 #2",
         "LiteLLM Enterprise版プロキシ 未認証ファイル読み取り"
       ]
     },
     {
       "keys": [
-        "Azure API Management 権限昇格",
-        "CVE-2026-139934"
+        "Edimax BR-6288ACL 未認証リモートコード実行",
+        "CVE-2026-145767"
       ],
-      "answer": "【続報】KEV対応期限は本日12/07。12/05・12/06・12/07の新規情報なし。企業がAPIを公開・管理するクラウドサービス「Azure API Management」の旧来版（Classic）に、ログインなしで管理操作ができる欠陥。攻撃者は保存されていたAPIの秘密情報（Named Values、サブスクリプションキー、管理APIトークン等）を盗める。Microsoftは11/19に基盤側の修正を済ませたが、それまでに盗まれた秘密情報は今も有効なため、利用者側での秘密情報のローテーションが必須。対策は 悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）・Microsoft「Exploitation Detected」だよ。",
-      "grounds": [
-        "TOP5 #2",
-        "Azure API Management 権限昇格"
-      ]
-    },
-    {
-      "keys": [
-        "PingIDM スクリプト実行・権限昇格",
-        "CVE-2026-80325"
-      ],
-      "answer": "【続報】KEV対応期限は本日12/07。12/05・12/06・12/07の新規情報なし。社員のIDや権限を一元管理するサーバ製品PingIDMで、一般権限のアカウントでもサーバ上で任意のスクリプトを実行できたり（80325）、本来見られない項目にアクセスできたり（80326）して、ID管理システム全体を乗っ取られる恐れ。「誰が何に入れるか」を決める要のため影響が大きい。対策は 悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）だよ。",
+      "answer": "家庭・小規模オフィス向けルーター「Edimax BR-6288ACL」（ファームウェア1.12）のWeb管理画面に、ログインなしでOSコマンドを実行できる欠陥が4件。/goform/formAcceptなどの細工した引数でリモートから任意コマンドが実行される。検証コードがGitHubで公開済み。悪用の確認はなし。修正版は未確認。対策は 攻撃コード公開（悪用未確認）／根拠：NVDにPoC公開ありと記載・GitHubに検証コードあり。KEV未掲載・悪用未確認だよ。",
       "grounds": [
         "TOP5 #3",
-        "PingIDM スクリプト実行・権限昇格"
+        "Edimax BR-6288ACL 未認証リモートコード実行"
       ]
     },
     {
@@ -1942,7 +2143,7 @@ var REPORT_DATA = {
         "pnpm パストラバーサル",
         "CVE-2026-145650"
       ],
-      "answer": "開発現場で広く使われるパッケージマネージャ「pnpm」12.0.0〜12.9.xに、悪意ある依存関係が細工したバージョン文字列でストア外へファイルを書き込める欠陥。enable-global-virtual-store有効時、gitフックなどのファイルを上書きされ、コード実行される恐れ。対策は 技術情報のみ（攻撃コードなし）／根拠：GHSA-jg5c-8mvg-5wph・NVD。公開PoC・KEVなしだよ。",
+      "answer": "【続報】12/07から継続。12/08の新規情報なし。開発現場で広く使われるパッケージマネージャ「pnpm」12.0.0〜12.9.xに、悪意ある依存関係が細工したバージョン文字列でストア外へファイルを書き込める欠陥。enable-global-virtual-store有効時、gitフックなどのファイルを上書きされ、コード実行される恐れ。対策は 技術情報のみ（攻撃コードなし）／根拠：GHSA-jg5c-8mvg-5wph・NVD。公開PoC・KEVなし（範囲：ベンダー公式・NVD・KEV）だよ。",
       "grounds": [
         "TOP5 #4",
         "pnpm パストラバーサル"
@@ -1950,13 +2151,13 @@ var REPORT_DATA = {
     },
     {
       "keys": [
-        "Memphis 既定ルートパスワード",
-        "CVE-2026-145825"
+        "Tenda AC5／AC8 未認証リモートコード実行",
+        "CVE-2026-144940"
       ],
-      "answer": "メッセージ配信の仲立ちをするミドルウェア「Memphis」1.4.4までに、ROOT_PASSWORDを設定していないと既定のルートパスワードが有効になる欠陥。ログインなしで管理者として入り、ユーザ・テナント・配信データを操作される恐れ。対策は 技術情報のみ（攻撃コードなし）／根拠：GitHub公開ソースに既定パスワードの記載あり。公開の攻撃コード・KEVなしだよ。",
+      "answer": "家庭向けルーター「Tenda AC5」（03.03.14.11）・「Tenda AC8」（02.03.01.90）のWeb管理画面に、ログインなしでリモートから悪用できるバッファオーバーフローの欠陥。AC5は12/02公表のCVE-2026-144937（ucloud）とは別の欠陥。修正版は未確認。悪用・PoCの報告なし。対策は 技術情報のみ（攻撃コードなし）／根拠：NVD。公開PoC・KEVなし（範囲：NVD・KEV）だよ。",
       "grounds": [
         "TOP5 #5",
-        "Memphis 既定ルートパスワード"
+        "Tenda AC5／AC8 未認証リモートコード実行"
       ]
     },
     {
@@ -1966,7 +2167,7 @@ var REPORT_DATA = {
         "対応期限",
         "けーぶ"
       ],
-      "answer": "KEVに載っているのは CVE-2026-136716（悪用確認済み／根拠：CISA KEV掲載（2026-11-27追加））、CVE-2026-139934（悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）・Microsoft「Exploitation Detected」）、CVE-2026-80325（悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加））、CVE-2026-80326（悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加））、CVE-2026-61500（悪用確認済み／根拠：CISA KEV掲載（2026-11-30追加））、CVE-2026-90436（悪用確認済み／根拠：CISA KEV掲載（2026-11-18追加）・マイニング目的の悪用報道）、CVE-2026-87887（悪用確認済み／根拠：CISA KEV掲載（2026-12-03追加）・開発元が限定的・標的型の悪用を確認）、CVE-2026-125160（悪用確認済み／根拠：CISA KEV掲載（2026-11-30追加）・TYPO3が悪用を公表） だよ。期限が近いものから片付けよう。",
+      "answer": "KEVに載っているのは CVE-2026-145693（悪用確認済み／根拠：CISA KEV掲載（2026-12-07追加）・Microsoft「Exploitation Detected」）、CVE-2026-136716（悪用確認済み／根拠：CISA KEV掲載（2026-11-27追加））、CVE-2026-139934（悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加）・Microsoft「Exploitation Detected」）、CVE-2026-80325（悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加））、CVE-2026-80326（悪用確認済み／根拠：CISA KEV掲載（2026-12-04追加））、CVE-2026-61500（悪用確認済み／根拠：CISA KEV掲載（2026-11-30追加））、CVE-2026-90436（悪用確認済み／根拠：CISA KEV掲載（2026-11-18追加）・マイニング目的の悪用報道）、CVE-2026-87887（悪用確認済み／根拠：CISA KEV掲載（2026-12-03追加）・開発元が限定的・標的型の悪用を確認）、CVE-2026-125160（悪用確認済み／根拠：CISA KEV掲載（2026-11-30追加）・TYPO3が悪用を公表） だよ。期限が近いものから片付けよう。",
       "grounds": [
         "CISA KEV"
       ]
@@ -1978,7 +2179,7 @@ var REPORT_DATA = {
         "国内",
         "事案"
       ],
-      "answer": "国内では 京王電鉄（京王グループ47社）（延べ約1,100万人分の漏えいの可能性（顧客・取引先 約1,063万人、採用応募者 約36万人、従業員等 約7万7,000人））など 13件の事案が公表されているよ。漏えい合計は 約1,328万件 だよ。",
+      "answer": "国内では 京王電鉄（京王グループ47社）（延べ約1,100万人分の漏えいの可能性（顧客・取引先 約1,063万人、採用応募者 約36万人、従業員等 約7万7,000人））など 16件の事案が公表されているよ。漏えい合計は 約1,615万件 だよ。",
       "grounds": [
         "国内事案"
       ]
@@ -1987,7 +2188,7 @@ var REPORT_DATA = {
       "keys": [
         "Synology"
       ],
-      "answer": "Synologyの今日の更新は SA_26_11（CVE-2026-13136 CVSS 10.0、ほかCVE-2025-15660 9.6／CVE-2026-13135 5.3）。MailPlus Serverの認可不備で未認証の攻撃者が任意ファイルの読み書きとDoSが可能。12-05日報未掲載のため今号で新規掲載。CMS（SA-26:24）・DSM（SA-26:21）は継続注意12/06・12/07の新規更新なし。。修正版へ更新 だよ。",
+      "answer": "Synologyの今日の更新は SA_26_11（CVE-2026-13136 CVSS 10.0、ほかCVE-2025-15660 9.6／CVE-2026-13135 5.3）。MailPlus Serverの認可不備で未認証の攻撃者が任意ファイルの読み書きとDoSが可能。12-05日報未掲載のため今号で新規掲載。CMS（SA-26:24）・DSM（SA-26:21）は継続注意12/06・12/07の新規更新なし。CMS（SA-26:24）の修正版は3.2.1-1259等。12/08の新規更新なし。。修正版へ更新 だよ。",
       "grounds": [
         "Synology"
       ]
@@ -1999,6 +2200,15 @@ var REPORT_DATA = {
       "answer": "F5の今日の更新は GovCERT.HK警報（2026-12-05）：K000164455 CVE-2026-27135（nghttp2、CVSS 7.5）、K000164461 CVE-2026-19662（BIND、CVSS 5.9、修正版なし）、K000164439 CVE-2025-5994（Unbound、CVSS 3.7）。11月分BIG-IP CVSS 9.8群は継続注意12/06・12/07の新規更新なし。。対象版は更新、BINDは緩和策を実施 だよ。",
       "grounds": [
         "F5"
+      ]
+    },
+    {
+      "keys": [
+        "Microsoft"
+      ],
+      "answer": "Microsoftの今日の更新は 2026-12-06にExchange Server SEのゼロデイCVE-2026-145693（CVSS 9.3、悪用確認済み）を公表。恒久修正版は未提供で緊急緩和策（EEMS／EOMT）を案内。12/07にCISA KEVへ追加（CISAの対応目安 2026-12-10）。12月Patch Tuesdayは本日深夜（日本時間12/09 03:00頃）に公開予定。。12/08の月例に注意 だよ。",
+      "grounds": [
+        "Microsoft"
       ]
     },
     {
@@ -2021,10 +2231,43 @@ var REPORT_DATA = {
     },
     {
       "keys": [
+        "Edimax BR-6288ACL",
+        "CVE-2026-145767 ほか3件"
+      ],
+      "answer": "Edimax BR-6288ACL未認証のOSコマンドインジェクション（145767 formAccept、145769、145771 wlgetHiddenSSID、145858 mp）。リモートから任意コマンド実行が可能で検証コードが公開済みの不具合です。1.12 が影響を受けます。修正版は 修正版未確認 です。だよ。対策は Edimax BR-6288ACLを修正版（修正版未確認）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-145767 ほか3件",
+        "Edimax BR-6288ACL"
+      ]
+    },
+    {
+      "keys": [
+        "Tenda AC8",
+        "CVE-2026-145883"
+      ],
+      "answer": "Tenda AC8バッファオーバーフロー。リモートから悪用可能の不具合です。02.03.01.90_multi が影響を受けます。修正版は 修正版未確認 です。だよ。対策は Tenda AC8を修正版（修正版未確認）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-145883",
+        "Tenda AC8"
+      ]
+    },
+    {
+      "keys": [
+        "Memphis",
+        "CVE-2026-145825"
+      ],
+      "answer": "Memphis【続報】12/07から継続。12/08の新規情報なし。ハードコードされた既定のルートパスワード。ROOT_PASSWORD未設定時、既知のパスワードで管理APIにログインでき、管理者としてユーザ・テナント・配信データを操作されるの不具合です。1.4.4まで（ROOT_PASSWORD未設定時） が影響を受けます。修正版は 修正版は未確認（ROOT_PASSWORDの設定が必須） です。だよ。対策は Memphisを修正版（修正版は未確認（ROOT_PASSWORDの設定が必須））へ更新だよ。",
+      "grounds": [
+        "CVE-2026-145825",
+        "Memphis"
+      ]
+    },
+    {
+      "keys": [
         "NebulaGraph",
         "CVE-2026-145810"
       ],
-      "answer": "NebulaGraphmetad Thrift MetaServiceの認証欠如。ネットワークから到達できるmetadポート経由で、未認証の攻撃者がユーザ・ロール管理RPCを呼び出せる。パスワードハッシュの列挙、アカウント作成、GODロールの付与、パスワードリセットで全グラフ空間を乗っ取られる恐れの不具合です。3.8.0まで（metad Thrift MetaService） が影響を受けます。修正版は 修正版は未確認 です。だよ。対策は NebulaGraphを修正版（修正版は未確認）へ更新だよ。",
+      "answer": "NebulaGraph【続報】12/07から継続。12/08の新規情報なし。metad Thrift MetaServiceの認証欠如。ネットワークから到達できるmetadポート経由で、未認証の攻撃者がユーザ・ロール管理RPCを呼び出せる。パスワードハッシュの列挙、アカウント作成、GODロールの付与、パスワードリセットで全グラフ空間を乗っ取られる恐れの不具合です。3.8.0まで（metad Thrift MetaService） が影響を受けます。修正版は 修正版は未確認 です。だよ。対策は NebulaGraphを修正版（修正版は未確認）へ更新だよ。",
       "grounds": [
         "CVE-2026-145810",
         "NebulaGraph"
@@ -2035,7 +2278,7 @@ var REPORT_DATA = {
         "Obot",
         "CVE-2026-145654"
       ],
-      "answer": "Obot認可バイパス。認証済みユーザが自分をanonymousに改名することでMCPサーバのアクセスチェックを迂回し、対象MCPサーバのツール呼び出しが可能になるの不具合です。0.21.1〜0.28.1 が影響を受けます。修正版は 0.28.2以上 です。だよ。対策は Obotを修正版（0.28.2以上）へ更新だよ。",
+      "answer": "Obot【続報】12/07から継続。12/08の新規情報なし。認可バイパス。認証済みユーザが自分をanonymousに改名することでMCPサーバのアクセスチェックを迂回し、対象MCPサーバのツール呼び出しが可能になるの不具合です。0.21.1〜0.28.1 が影響を受けます。修正版は 0.28.2以上 です。だよ。対策は Obotを修正版（0.28.2以上）へ更新だよ。",
       "grounds": [
         "CVE-2026-145654",
         "Obot"
@@ -2046,7 +2289,7 @@ var REPORT_DATA = {
         "ARTEX",
         "CVE-2026-145659"
       ],
-      "answer": "ARTEXIP固定（ピンニング）バイパス。記録用プロキシやツール別プロキシ経由のリクエストが、対象ゲートの承認済みアドレス検査を迂回できる。DNSリバインディング等で未承認アドレスへ到達される恐れの不具合です。0.6.0〜0.6.x（0.7.0未満） が影響を受けます。修正版は 0.7.0以上 です。だよ。対策は ARTEXを修正版（0.7.0以上）へ更新だよ。",
+      "answer": "ARTEX【続報】12/07から継続。12/08の新規情報なし。IP固定（ピンニング）バイパス。記録用プロキシやツール別プロキシ経由のリクエストが、対象ゲートの承認済みアドレス検査を迂回できる。DNSリバインディング等で未承認アドレスへ到達される恐れの不具合です。0.6.0〜0.6.x（0.7.0未満） が影響を受けます。修正版は 0.7.0以上 です。だよ。対策は ARTEXを修正版（0.7.0以上）へ更新だよ。",
       "grounds": [
         "CVE-2026-145659",
         "ARTEX"
@@ -2057,7 +2300,7 @@ var REPORT_DATA = {
         "Synology MailPlus Server",
         "CVE-2026-13136"
       ],
-      "answer": "Synology MailPlus Server【続報】12/06から継続。変化なし。リモートサービスの認可不備。未認証のリモート攻撃者が任意ファイルの読み書きとDoSが可能。同アドバイザリにCVE-2025-15660（9.6）・CVE-2026-13135（5.3）も併載の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。だよ。対策は Synology MailPlus Serverを修正版（4.0.1-31663以上 / 4.0.1-21663以上）へ更新だよ。",
+      "answer": "Synology MailPlus Server【続報】12/06から継続。12/07・12/08の新規情報なし。リモートサービスの認可不備。未認証のリモート攻撃者が任意ファイルの読み書きとDoSが可能。同アドバイザリにCVE-2025-15660（9.6）・CVE-2026-13135（5.3）も併載の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。だよ。対策は Synology MailPlus Serverを修正版（4.0.1-31663以上 / 4.0.1-21663以上）へ更新だよ。",
       "grounds": [
         "CVE-2026-13136",
         "Synology MailPlus Server"
@@ -2068,7 +2311,7 @@ var REPORT_DATA = {
         "WatchGuard Endpoint Security",
         "CVE-2026-138716"
       ],
-      "answer": "WatchGuard Endpoint Security【続報】12/06から継続。変化なし。POP3プロトコルパーサのスタックベース・バッファオーバーフロー。細工したPOP3 RETRコマンドで未認証のリモート攻撃者が任意コード実行またはカーネルドライバのクラッシュが可能。関連するCVE-2026-138715（9.5）ほか計29件の不具合です。8.00.26.00013未満 が影響を受けます。修正版は 8.00.26.00013以上 です。だよ。対策は WatchGuard Endpoint Securityを修正版（8.00.26.00013以上）へ更新だよ。",
+      "answer": "WatchGuard Endpoint Security【続報】12/06から継続。12/07・12/08の新規情報なし。POP3プロトコルパーサのスタックベース・バッファオーバーフロー。細工したPOP3 RETRコマンドで未認証のリモート攻撃者が任意コード実行またはカーネルドライバのクラッシュが可能。関連するCVE-2026-138715（9.5）ほか計29件の不具合です。8.00.26.00013未満 が影響を受けます。修正版は 8.00.26.00013以上 です。だよ。対策は WatchGuard Endpoint Securityを修正版（8.00.26.00013以上）へ更新だよ。",
       "grounds": [
         "CVE-2026-138716",
         "WatchGuard Endpoint Security"
@@ -2079,7 +2322,7 @@ var REPORT_DATA = {
         "Drupal Core",
         "CVE-2026-136716"
       ],
-      "answer": "Drupal Core【続報】インストーラの異常状態チェック不備。露出しているDrupalインストーラ経由で未認証のリモート攻撃者がサイトを乗っ取れる。KEV掲載（2026-11-27追加）。12/06から継続の不具合です。10.6.0〜10.6.22／11.3.0〜11.3.22／11.4.0〜11.4.13 が影響を受けます。修正版は 10.6.23 / 11.3.23 / 11.4.14 です。だよ。対策は Drupal Coreを修正版（10.6.23 / 11.3.23 / 11.4.14）へ更新だよ。",
+      "answer": "Drupal Core【続報】12/07・12/08の新規情報なし。インストーラの異常状態チェック不備。露出しているDrupalインストーラ経由で未認証のリモート攻撃者がサイトを乗っ取れる。KEV掲載（2026-11-27追加）。12/06から継続の不具合です。10.6.0〜10.6.22／11.3.0〜11.3.22／11.4.0〜11.4.13 が影響を受けます。修正版は 10.6.23 / 11.3.23 / 11.4.14 です。だよ。対策は Drupal Coreを修正版（10.6.23 / 11.3.23 / 11.4.14）へ更新だよ。",
       "grounds": [
         "CVE-2026-136716",
         "Drupal Core"
@@ -2090,7 +2333,7 @@ var REPORT_DATA = {
         "FireBox – WooCommerce Popup Builder",
         "CVE-2026-142640"
       ],
-      "answer": "FireBox – WooCommerce Popup Builder【続報】12/06から継続。変化なし。ショートコードのfallback_cb属性を介し任意のWordPress関数を呼び出せる。未認証の攻撃者が管理者アカウントを乗っ取れるの不具合です。3.1.17まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 3.1.18 です。だよ。対策は FireBox – WooCommerce Popup Builderを修正版（3.1.18）へ更新だよ。",
+      "answer": "FireBox – WooCommerce Popup Builder【続報】12/06から継続。12/07・12/08の新規情報なし。ショートコードのfallback_cb属性を介し任意のWordPress関数を呼び出せる。未認証の攻撃者が管理者アカウントを乗っ取れるの不具合です。3.1.17まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 3.1.18 です。だよ。対策は FireBox – WooCommerce Popup Builderを修正版（3.1.18）へ更新だよ。",
       "grounds": [
         "CVE-2026-142640",
         "FireBox – WooCommerce Popup Builder"
@@ -2101,7 +2344,7 @@ var REPORT_DATA = {
         "Essential Widgets",
         "CVE-2026-142685"
       ],
-      "answer": "Essential Widgets【続報】12/06から継続。変化なし。タグクラウド用ショートコードのコールバック検証漏れ。未認証の攻撃者がwp_set_auth_cookieを呼び出し管理者の認証Cookieを発行させられるの不具合です。3.2.1まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 修正版未確認 です。だよ。対策は Essential Widgetsを修正版（修正版未確認）へ更新だよ。",
+      "answer": "Essential Widgets【続報】12/06から継続。12/07・12/08の新規情報なし。タグクラウド用ショートコードのコールバック検証漏れ。未認証の攻撃者がwp_set_auth_cookieを呼び出し管理者の認証Cookieを発行させられるの不具合です。3.2.1まで全バージョン（WordPressプラグイン） が影響を受けます。修正版は 修正版未確認 です。だよ。対策は Essential Widgetsを修正版（修正版未確認）へ更新だよ。",
       "grounds": [
         "CVE-2026-142685",
         "Essential Widgets"
@@ -2112,7 +2355,7 @@ var REPORT_DATA = {
         "Tenda AC5",
         "CVE-2026-144937"
       ],
-      "answer": "Tenda AC5【続報】12/06から継続。変化なし。ucloudコンポーネントのスタックベース・バッファオーバーフロー。リモートから悪用可能の不具合です。03.03.14.11 が影響を受けます。修正版は 修正版未確認 です。だよ。対策は Tenda AC5を修正版（修正版未確認）へ更新だよ。",
+      "answer": "Tenda AC5【続報】12/06から継続。12/07・12/08の新規情報なし。ucloudコンポーネントのスタックベース・バッファオーバーフロー。リモートから悪用可能の不具合です。03.03.14.11 が影響を受けます。修正版は 修正版未確認 です。だよ。対策は Tenda AC5を修正版（修正版未確認）へ更新だよ。",
       "grounds": [
         "CVE-2026-144937",
         "Tenda AC5"
@@ -2123,7 +2366,7 @@ var REPORT_DATA = {
         "TOTOLINK CA1200-PoE",
         "CVE-2026-144988 ほか4件"
       ],
-      "answer": "TOTOLINK CA1200-PoE【続報】12/06から継続。変化なし。認証バイパス（144988）・OSコマンドインジェクション（144990／144991／144993／144994）。いずれもリモートから悪用可能でエクスプロイト公開済み。対象ファームウェアは2019年ビルドで修正版の提供は未確認の不具合です。5.9c.3994_B20190326 が影響を受けます。修正版は 修正版未確認 です。だよ。対策は TOTOLINK CA1200-PoEを修正版（修正版未確認）へ更新だよ。",
+      "answer": "TOTOLINK CA1200-PoE【続報】12/06から継続。12/07・12/08の新規情報なし。認証バイパス（144988）・OSコマンドインジェクション（144990／144991／144993／144994）。いずれもリモートから悪用可能でエクスプロイト公開済み。対象ファームウェアは2019年ビルドで修正版の提供は未確認の不具合です。5.9c.3994_B20190326 が影響を受けます。修正版は 修正版未確認 です。だよ。対策は TOTOLINK CA1200-PoEを修正版（修正版未確認）へ更新だよ。",
       "grounds": [
         "CVE-2026-144988 ほか4件",
         "TOTOLINK CA1200-PoE"
@@ -2134,7 +2377,7 @@ var REPORT_DATA = {
         "Synology MailPlus Server",
         "CVE-2025-15660"
       ],
-      "answer": "Synology MailPlus Server【続報】12/06から継続。変化なし。Redisの弱い乱数生成器。隣接攻撃者による任意ファイル読み書き・DoS。SA_26_11に併載（CVE-2026-13136と同時掲載）の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。だよ。対策は Synology MailPlus Serverを修正版（4.0.1-31663以上 / 4.0.1-21663以上）へ更新だよ。",
+      "answer": "Synology MailPlus Server【続報】12/06から継続。12/07・12/08の新規情報なし。Redisの弱い乱数生成器。隣接攻撃者による任意ファイル読み書き・DoS。SA_26_11に併載（CVE-2026-13136と同時掲載）の不具合です。4.0.1-31663未満（DSM 7.3）／4.0.1-21663未満（DSM 7.2.2／7.2.1） が影響を受けます。修正版は 4.0.1-31663以上 / 4.0.1-21663以上 です。だよ。対策は Synology MailPlus Serverを修正版（4.0.1-31663以上 / 4.0.1-21663以上）へ更新だよ。",
       "grounds": [
         "CVE-2025-15660",
         "Synology MailPlus Server"
@@ -2142,10 +2385,32 @@ var REPORT_DATA = {
     },
     {
       "keys": [
+        "Microsoft Azure API Management",
+        "CVE-2026-139934"
+      ],
+      "answer": "Microsoft Azure API Management【続報】不適切な認可による権限昇格。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過。未対応の場合は直ちに秘密情報のローテーションをの不具合です。APIM Classic（Developer／Basic／Standard／Premium tier） が影響を受けます。修正版は 基盤側修正済み（11/19）＋秘密情報のローテーション です。だよ。対策は Microsoft Azure API Managementを修正版（基盤側修正済み（11/19）＋秘密情報のローテーション）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-139934",
+        "Microsoft Azure API Management"
+      ]
+    },
+    {
+      "keys": [
+        "Ping Identity PingIDM",
+        "CVE-2026-80325"
+      ],
+      "answer": "Ping Identity PingIDM【続報】不適切な権限割り当て→スクリプト実行。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過の不具合です。7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1 が影響を受けます。修正版は 8.1.2／8.0.3／7.5.4＋構成変更 です。だよ。対策は Ping Identity PingIDMを修正版（8.1.2／8.0.3／7.5.4＋構成変更）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-80325",
+        "Ping Identity PingIDM"
+      ]
+    },
+    {
+      "keys": [
         "Ping Identity PingIDM",
         "CVE-2026-80326"
       ],
-      "answer": "Ping Identity PingIDM【続報】管理オブジェクトの権限の不適切な保持。12/05・12/06・12/07の新規情報なし。KEV対応期限は明日12/07の不具合です。7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1 が影響を受けます。修正版は 8.1.2／8.0.3／7.5.4＋構成変更 です。だよ。対策は Ping Identity PingIDMを修正版（8.1.2／8.0.3／7.5.4＋構成変更）へ更新だよ。",
+      "answer": "Ping Identity PingIDM【続報】管理オブジェクトの権限の不適切な保持。12/05・12/06・12/07・12/08の新規情報なし。KEV対応期限 2026-12-07を経過の不具合です。7.3.0〜7.3.3、7.4.0〜7.4.3、7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1 が影響を受けます。修正版は 8.1.2／8.0.3／7.5.4＋構成変更 です。だよ。対策は Ping Identity PingIDMを修正版（8.1.2／8.0.3／7.5.4＋構成変更）へ更新だよ。",
       "grounds": [
         "CVE-2026-80326",
         "Ping Identity PingIDM"
@@ -2156,7 +2421,7 @@ var REPORT_DATA = {
         "HPE Networking Central On-Premises",
         "CVE-2026-137285"
       ],
-      "answer": "HPE Networking Central On-Premises【続報】ハードコードされた認証情報（ほか20件：CVE-2026-137286 10.0、137287 9.9、137288 9.9、137289 9.8、137290 9.6、137291〜137296 9.0〜9.3、137297〜137304・95799 は6.1〜8.3）。12/05・12/06・12/07の新規情報なしの不具合です。COP 2.5.8.0〜2.5.8.12 が影響を受けます。修正版は 2.5.8.13以降 です。だよ。対策は HPE Networking Central On-Premisesを修正版（2.5.8.13以降）へ更新だよ。",
+      "answer": "HPE Networking Central On-Premises【続報】ハードコードされた認証情報（ほか20件：CVE-2026-137286 10.0、137287 9.9、137288 9.9、137289 9.8、137290 9.6、137291〜137296 9.0〜9.3、137297〜137304・95799 は6.1〜8.3）。12/05・12/06・12/07・12/08の新規情報なしの不具合です。COP 2.5.8.0〜2.5.8.12 が影響を受けます。修正版は 2.5.8.13以降 です。だよ。対策は HPE Networking Central On-Premisesを修正版（2.5.8.13以降）へ更新だよ。",
       "grounds": [
         "CVE-2026-137285",
         "HPE Networking Central On-Premises"
@@ -2167,7 +2432,7 @@ var REPORT_DATA = {
         "Mitel MiCollab／MiVoice Business SVI",
         "MISA-2026-0015"
       ],
-      "answer": "Mitel MiCollab／MiVoice Business SVI【続報】新規欠陥（CVE未採番）— Webシェル設置。12/05・12/06・12/07の新規情報なしの不具合です。10.3（10.3.0.18）以前 が影響を受けます。修正版は 修正版なし（開発中）— hardeningスクリプト KB000129466 です。だよ。対策は Mitel MiCollab／MiVoice Business SVIを修正版（修正版なし（開発中）— hardeningスクリプト KB000129466）へ更新だよ。",
+      "answer": "Mitel MiCollab／MiVoice Business SVI【続報】新規欠陥（CVE未採番）— Webシェル設置。12/05・12/06・12/07・12/08の新規情報なしの不具合です。10.3（10.3.0.18）以前 が影響を受けます。修正版は 修正版なし（開発中）— hardeningスクリプト KB000129466 です。だよ。対策は Mitel MiCollab／MiVoice Business SVIを修正版（修正版なし（開発中）— hardeningスクリプト KB000129466）へ更新だよ。",
       "grounds": [
         "MISA-2026-0015",
         "Mitel MiCollab／MiVoice Business SVI"
@@ -2178,7 +2443,7 @@ var REPORT_DATA = {
         "Linuxカーネル Netfilter",
         "CVE-2026-139281"
       ],
-      "answer": "Linuxカーネル Netfilter【続報】数値変換の誤りによるconntrackの誤分類。12/05・12/06・12/07の新規情報なしの不具合です。2.6.15以降の脆弱なカーネル全般 が影響を受けます。修正版は 5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1 です。だよ。対策は Linuxカーネル Netfilterを修正版（5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1）へ更新だよ。",
+      "answer": "Linuxカーネル Netfilter【続報】数値変換の誤りによるconntrackの誤分類。12/05・12/06・12/07・12/08の新規情報なしの不具合です。2.6.15以降の脆弱なカーネル全般 が影響を受けます。修正版は 5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1 です。だよ。対策は Linuxカーネル Netfilterを修正版（5.10.275／5.15.226／6.1.193／6.6.163／6.12.119／6.18.65／7.3.6／7.4-rc1）へ更新だよ。",
       "grounds": [
         "CVE-2026-139281",
         "Linuxカーネル Netfilter"
@@ -2189,7 +2454,7 @@ var REPORT_DATA = {
         "Zoho ManageEngine Applications Manager",
         "CVE-2026-121827"
       ],
-      "answer": "Zoho ManageEngine Applications Manager【続報】12/06から継続。変化なし。認証の欠如による管理ソケット経由RCEの不具合です。ビルド182800以前 が影響を受けます。修正版は 182900以降、または182006〜182009 です。だよ。対策は Zoho ManageEngine Applications Managerを修正版（182900以降、または182006〜182009）へ更新だよ。",
+      "answer": "Zoho ManageEngine Applications Manager【続報】12/06から継続。12/07・12/08の新規情報なし。認証の欠如による管理ソケット経由RCEの不具合です。ビルド182800以前 が影響を受けます。修正版は 182900以降、または182006〜182009 です。だよ。対策は Zoho ManageEngine Applications Managerを修正版（182900以降、または182006〜182009）へ更新だよ。",
       "grounds": [
         "CVE-2026-121827",
         "Zoho ManageEngine Applications Manager"
@@ -2200,7 +2465,7 @@ var REPORT_DATA = {
         "IBM i Advanced Job Scheduler",
         "CVE-2026-108183"
       ],
-      "answer": "IBM i Advanced Job Scheduler【続報】12/06から継続。変化なし。認証の欠如による無認証リモートコマンド実行の不具合です。IBM i 7.3／7.4／7.5／7.6 が影響を受けます。修正版は IBM修正プログラムを適用（版番号は未確認） です。だよ。対策は IBM i Advanced Job Schedulerを修正版（IBM修正プログラムを適用（版番号は未確認））へ更新だよ。",
+      "answer": "IBM i Advanced Job Scheduler【続報】12/06から継続。12/07・12/08の新規情報なし。認証の欠如による無認証リモートコマンド実行の不具合です。IBM i 7.3／7.4／7.5／7.6 が影響を受けます。修正版は IBM修正プログラムを適用（版番号は未確認） です。だよ。対策は IBM i Advanced Job Schedulerを修正版（IBM修正プログラムを適用（版番号は未確認））へ更新だよ。",
       "grounds": [
         "CVE-2026-108183",
         "IBM i Advanced Job Scheduler"
@@ -2211,7 +2476,7 @@ var REPORT_DATA = {
         "OpenEMR",
         "CVE-2026-124469"
       ],
-      "answer": "OpenEMR【続報】12/06から継続。変化なし。SQLインジェクション（ほか7件）。12/05報道で1,000件超の攻撃を観測（認証情報窃取・Webシェル設置との報道。AI生成記事の可能性あり）の不具合です。8.5.0未満 が影響を受けます。修正版は 8.5.0 です。だよ。対策は OpenEMRを修正版（8.5.0）へ更新だよ。",
+      "answer": "OpenEMR【続報】12/06から継続。12/07・12/08の新規情報なし。SQLインジェクション（ほか7件）。12/05報道で1,000件超の攻撃を観測（認証情報窃取・Webシェル設置との報道。AI生成記事の可能性あり）の不具合です。8.5.0未満 が影響を受けます。修正版は 8.5.0 です。だよ。対策は OpenEMRを修正版（8.5.0）へ更新だよ。",
       "grounds": [
         "CVE-2026-124469",
         "OpenEMR"
@@ -2222,7 +2487,7 @@ var REPORT_DATA = {
         "CODESYS Control",
         "CVE-2026-127148"
       ],
-      "answer": "CODESYS Control【続報】12/06から継続。変化なし。範囲外書き込みによる無認証RCE（PLC2Shell）の不具合です。3.0.0.0〜3.5.22.50未満（Windows系）／3.5.0.0〜4.24.0.0未満（Linux／組込み系） が影響を受けます。修正版は 3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供） です。だよ。対策は CODESYS Controlを修正版（3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供））へ更新だよ。",
+      "answer": "CODESYS Control【続報】12/06から継続。12/07・12/08の新規情報なし。範囲外書き込みによる無認証RCE（PLC2Shell）の不具合です。3.0.0.0〜3.5.22.50未満（Windows系）／3.5.0.0〜4.24.0.0未満（Linux／組込み系） が影響を受けます。修正版は 3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供） です。だよ。対策は CODESYS Controlを修正版（3.5.22.50 / 4.24.0.0（2026年12月中予定・未提供））へ更新だよ。",
       "grounds": [
         "CVE-2026-127148",
         "CODESYS Control"
@@ -2233,7 +2498,7 @@ var REPORT_DATA = {
         "Android",
         "CVE-2026-59024"
       ],
-      "answer": "Android【続報】12/06から継続。変化なし。MPEG-2再生のRCE（12月速報85件のうち注目2件の1件）の不具合です。2026-12-01以前のパッチ が影響を受けます。修正版は 2026-12-01以降のパッチ（12月速報） です。だよ。対策は Androidを修正版（2026-12-01以降のパッチ（12月速報））へ更新だよ。",
+      "answer": "Android【続報】12/06から継続。12/07・12/08の新規情報なし。MPEG-2再生のRCE（12月速報85件のうち注目2件の1件）の不具合です。2026-12-01以前のパッチ が影響を受けます。修正版は 2026-12-01以降のパッチ（12月速報） です。だよ。対策は Androidを修正版（2026-12-01以降のパッチ（12月速報））へ更新だよ。",
       "grounds": [
         "CVE-2026-59024",
         "Android"
@@ -2244,7 +2509,7 @@ var REPORT_DATA = {
         "Synology Central Management System",
         "CVE-2026-18919"
       ],
-      "answer": "Synology Central Management System【続報】SQLインジェクション（ほか7件：CVE-2026-19214／19215／19216 各9.9、CVE-2026-13660 9.6、CVE-2026-16549 8.8、CVE-2026-19689 8.7、CVE-2026-19690 8.2）。12/05・12/06・12/07の新規情報なしの不具合です。3.2.1-1259未満（DSM 7.2／7.3／7.4）／3.1.2-1025未満（DSM 7.1）／2.1.5-0744未満（DSM 6.2） が影響を受けます。修正版は 3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744 です。だよ。対策は Synology Central Management Systemを修正版（3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744）へ更新だよ。",
+      "answer": "Synology Central Management System【続報】SQLインジェクション（ほか7件：CVE-2026-19214／19215／19216 各9.9、CVE-2026-13660 9.6、CVE-2026-16549 8.8、CVE-2026-19689 8.7、CVE-2026-19690 8.2）。12/08にSynology公式アドバイザリ SA-26:24 を確認し、修正版（CMS 3.2.1-1259等）を確定。現実度を「技術情報のみ」に確定。悪用報告・PoCなしの不具合です。3.2.1-1259未満（DSM 7.2／7.3／7.4）／3.1.2-1025未満（DSM 7.1）／2.1.5-0744未満（DSM 6.2） が影響を受けます。修正版は 3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744 です。だよ。対策は Synology Central Management Systemを修正版（3.2.1-1259 / 3.1.2-1025 / 2.1.5-0744）へ更新だよ。",
       "grounds": [
         "CVE-2026-18919",
         "Synology Central Management System"
@@ -2255,7 +2520,7 @@ var REPORT_DATA = {
         "Movable Type",
         "CVE-2026-125615"
       ],
-      "answer": "Movable Type【続報】OSコマンドインジェクション。12/01からの継続。12/05・12/06・12/07の新規情報なし。攻撃の観測は継続しているの不具合です。9.3.1以前／9.0.11以前／8.8.7以前／2.19以前 が影響を受けます。修正版は 9.3.2 / 9.0.12 / 8.8.8 / 2.20 です。だよ。対策は Movable Typeを修正版（9.3.2 / 9.0.12 / 8.8.8 / 2.20）へ更新だよ。",
+      "answer": "Movable Type【続報】OSコマンドインジェクション。12/01からの継続。12/05・12/06・12/07・12/08の新規情報なし。攻撃の観測は継続しているの不具合です。9.3.1以前／9.0.11以前／8.8.7以前／2.19以前 が影響を受けます。修正版は 9.3.2 / 9.0.12 / 8.8.8 / 2.20 です。だよ。対策は Movable Typeを修正版（9.3.2 / 9.0.12 / 8.8.8 / 2.20）へ更新だよ。",
       "grounds": [
         "CVE-2026-125615",
         "Movable Type"
@@ -2266,7 +2531,7 @@ var REPORT_DATA = {
         "WP Rocket",
         "CVE-2026-125812"
       ],
-      "answer": "WP Rocket【続報】認証不要のリモートコード実行。12/05・12/06・12/07の新規情報なしの不具合です。3.15〜3.24.1 が影響を受けます。修正版は 3.24.2 です。だよ。対策は WP Rocketを修正版（3.24.2）へ更新だよ。",
+      "answer": "WP Rocket【続報】認証不要のリモートコード実行。12/05・12/06・12/07・12/08の新規情報なしの不具合です。3.15〜3.24.1 が影響を受けます。修正版は 3.24.2 です。だよ。対策は WP Rocketを修正版（3.24.2）へ更新だよ。",
       "grounds": [
         "CVE-2026-125812",
         "WP Rocket"
@@ -2277,7 +2542,7 @@ var REPORT_DATA = {
         "Veeam Service Provider Console",
         "CVE-2026-58073"
       ],
-      "answer": "Veeam Service Provider Console【続報】12/06から継続。変化なし。認可の欠如（なりすまし）。The Hacker Newsが12/05に実環境での悪用を確認と報道（カナダCyber Centreが12/02に助言を更新し悪用を明記）の不具合です。9.3未満 が影響を受けます。修正版は 9.3.0.35057 です。だよ。対策は Veeam Service Provider Consoleを修正版（9.3.0.35057）へ更新だよ。",
+      "answer": "Veeam Service Provider Console【続報】12/06から継続。12/07・12/08の新規情報なし。認可の欠如（なりすまし）。The Hacker Newsが12/05に実環境での悪用を確認と報道（カナダCyber Centreが12/02に助言を更新し悪用を明記）の不具合です。9.3未満 が影響を受けます。修正版は 9.3.0.35057 です。だよ。対策は Veeam Service Provider Consoleを修正版（9.3.0.35057）へ更新だよ。",
       "grounds": [
         "CVE-2026-58073",
         "Veeam Service Provider Console"
@@ -2288,7 +2553,7 @@ var REPORT_DATA = {
         "vBulletin",
         "CVE-2026-137330"
       ],
-      "answer": "vBulletin【続報】12/06から継続。変化なし。PHPオブジェクトインジェクション→RCE。研究者の詳細分析・PoC公開が12/04に報道の不具合です。Patch Level 1未満 が影響を受けます。修正版は Patch Level 1（2026-11-19公開） です。だよ。対策は vBulletinを修正版（Patch Level 1（2026-11-19公開））へ更新だよ。",
+      "answer": "vBulletin【続報】12/06から継続。12/07・12/08の新規情報なし。PHPオブジェクトインジェクション→RCE。研究者の詳細分析・PoC公開が12/04に報道の不具合です。Patch Level 1未満 が影響を受けます。修正版は Patch Level 1（2026-11-19公開） です。だよ。対策は vBulletinを修正版（Patch Level 1（2026-11-19公開））へ更新だよ。",
       "grounds": [
         "CVE-2026-137330",
         "vBulletin"
@@ -2299,7 +2564,7 @@ var REPORT_DATA = {
         "JetBrains TeamCity",
         "CVE-2026-136858"
       ],
-      "answer": "JetBrains TeamCity【続報】12/06から継続。変化なし。認証バイパス。watchTowrが12/03にハニーポットで悪用試行を観測、カナダCyber Centreが12/04に助言を更新し悪用報告を明記（JetBrains自体は悪用の確認なし）の不具合です。全オンプレミス版 が影響を受けます。修正版は 2026.1.7 / 2026.2.3 / 2026.3 です。だよ。対策は JetBrains TeamCityを修正版（2026.1.7 / 2026.2.3 / 2026.3）へ更新だよ。",
+      "answer": "JetBrains TeamCity【続報】12/06から継続。12/07・12/08の新規情報なし。認証バイパス。watchTowrが12/03にハニーポットで悪用試行を観測、カナダCyber Centreが12/04に助言を更新し悪用報告を明記（JetBrains自体は悪用の確認なし）の不具合です。全オンプレミス版 が影響を受けます。修正版は 2026.1.7 / 2026.2.3 / 2026.3 です。だよ。対策は JetBrains TeamCityを修正版（2026.1.7 / 2026.2.3 / 2026.3）へ更新だよ。",
       "grounds": [
         "CVE-2026-136858",
         "JetBrains TeamCity"
@@ -2310,7 +2575,7 @@ var REPORT_DATA = {
         "Rejetto HTTP File Server (HFS)",
         "CVE-2026-61500"
       ],
-      "answer": "Rejetto HTTP File Server (HFS)【続報】弱い乱数生成器の使用。12/05・12/06・12/07の新規情報なしの不具合です。未確認 が影響を受けます。修正版は 未確認 です。だよ。対策は Rejetto HTTP File Server (HFS)を修正版（未確認）へ更新だよ。",
+      "answer": "Rejetto HTTP File Server (HFS)【続報】弱い乱数生成器の使用。12/05・12/06・12/07・12/08の新規情報なしの不具合です。未確認 が影響を受けます。修正版は 未確認 です。だよ。対策は Rejetto HTTP File Server (HFS)を修正版（未確認）へ更新だよ。",
       "grounds": [
         "CVE-2026-61500",
         "Rejetto HTTP File Server (HFS)"
@@ -2321,7 +2586,7 @@ var REPORT_DATA = {
         "Synology DSM／BeeStation OS",
         "CVE-2026-120382"
       ],
-      "answer": "Synology DSM／BeeStation OS【続報】12/06から継続。変化なし。引数区切り文字の不備。韓国等で侵害報告ありとの二次報道（管理者アカウントの不正作成・ログ削除）。一次情報での確認は未実施の不具合です。未確認 が影響を受けます。修正版は 未確認 です。だよ。対策は Synology DSM／BeeStation OSを修正版（未確認）へ更新だよ。",
+      "answer": "Synology DSM／BeeStation OS【続報】12/06から継続。12/07・12/08の新規情報なし。引数区切り文字の不備。韓国等で侵害報告ありとの二次報道（管理者アカウントの不正作成・ログ削除）。一次情報での確認は未実施の不具合です。未確認 が影響を受けます。修正版は 未確認 です。だよ。対策は Synology DSM／BeeStation OSを修正版（未確認）へ更新だよ。",
       "grounds": [
         "CVE-2026-120382",
         "Synology DSM／BeeStation OS"
@@ -2332,7 +2597,7 @@ var REPORT_DATA = {
         "N-able N-central",
         "CVE-2026-90436"
       ],
-      "answer": "N-able N-central【続報】12/06から継続。変化なし。Legacy APIのApache Axisの脆弱性を起点にroot権限奪取（4EverAble2Shell）。2026-11-12〜12-02にMoneroマイニング目的の悪用が報道されたの不具合です。2026.4 Hotfix 3以前 が影響を受けます。修正版は 2026.4 Hotfix 4 です。だよ。対策は N-able N-centralを修正版（2026.4 Hotfix 4）へ更新だよ。",
+      "answer": "N-able N-central【続報】12/06から継続。12/07・12/08の新規情報なし。Legacy APIのApache Axisの脆弱性を起点にroot権限奪取（4EverAble2Shell）。2026-11-12〜12-02にMoneroマイニング目的の悪用が報道されたの不具合です。2026.4 Hotfix 3以前 が影響を受けます。修正版は 2026.4 Hotfix 4 です。だよ。対策は N-able N-centralを修正版（2026.4 Hotfix 4）へ更新だよ。",
       "grounds": [
         "CVE-2026-90436",
         "N-able N-central"
@@ -2343,7 +2608,7 @@ var REPORT_DATA = {
         "Zimbra Collaboration Suite",
         "CVE-2026-93648"
       ],
-      "answer": "Zimbra Collaboration Suite【続報】12/06から継続。変化なし。Classic Schedulerの格納型XSS（ほか8件。CVE-2026-137843 8.1は委任機能バイパスで他人のメールボックスへ永続アクセス）の不具合です。10.1.0〜10.1.21 が影響を受けます。修正版は 10.1.22（NGINX修正分のみ）— 5件は修正版なし です。だよ。対策は Zimbra Collaboration Suiteを修正版（10.1.22（NGINX修正分のみ）— 5件は修正版なし）へ更新だよ。",
+      "answer": "Zimbra Collaboration Suite【続報】12/06から継続。12/07・12/08の新規情報なし。Classic Schedulerの格納型XSS（ほか8件。CVE-2026-137843 8.1は委任機能バイパスで他人のメールボックスへ永続アクセス）の不具合です。10.1.0〜10.1.21 が影響を受けます。修正版は 10.1.22（NGINX修正分のみ）— 5件は修正版なし です。だよ。対策は Zimbra Collaboration Suiteを修正版（10.1.22（NGINX修正分のみ）— 5件は修正版なし）へ更新だよ。",
       "grounds": [
         "CVE-2026-93648",
         "Zimbra Collaboration Suite"
@@ -2354,7 +2619,7 @@ var REPORT_DATA = {
         "Acronis Backup plugin for cPanel & WHM",
         "CVE-2026-87887"
       ],
-      "answer": "Acronis Backup plugin for cPanel & WHM【続報】不適切な認可。12/05・12/06・12/07の新規情報なしの不具合です。1.9.3.1031未満ほか が影響を受けます。修正版は 1.9.3.1031（1.9.3 HF4） です。だよ。対策は Acronis Backup plugin for cPanel & WHMを修正版（1.9.3.1031（1.9.3 HF4））へ更新だよ。",
+      "answer": "Acronis Backup plugin for cPanel & WHM【続報】不適切な認可。12/05・12/06・12/07・12/08の新規情報なしの不具合です。1.9.3.1031未満ほか が影響を受けます。修正版は 1.9.3.1031（1.9.3 HF4） です。だよ。対策は Acronis Backup plugin for cPanel & WHMを修正版（1.9.3.1031（1.9.3 HF4））へ更新だよ。",
       "grounds": [
         "CVE-2026-87887",
         "Acronis Backup plugin for cPanel & WHM"
@@ -2366,7 +2631,7 @@ var REPORT_DATA = {
         "予報",
         "嵐"
       ],
-      "answer": "今日のサイバー天気は「嵐」だよ。緊急 34 ・ 高 2 ・ KEV 8。国内は 13件、漏えいは 約1,328万件 だよ。",
+      "answer": "今日のサイバー天気は「嵐」だよ。緊急 38 ・ 高 2 ・ KEV 9。国内は 16件、漏えいは 約1,615万件 だよ。",
       "grounds": [
         "今日のサイバー天気",
         "本日の指標"
@@ -2378,7 +2643,7 @@ var REPORT_DATA = {
         "やること",
         "アクション"
       ],
-      "answer": "今日やることは LiteLLM Enterprise版プロキシを修正版へ更新＋マスターキー・APIキー再発行（AI基盤担当）、pnpmを12.10.0以上へ更新（開発基盤担当）、Azure APIM秘密情報のローテーション。KEV対応期限 本日12/07（クラウド管理者） だよ。",
+      "answer": "今日やることは Exchange Server SE の緊急緩和策（EEMS／EOMT、CVE-2026-42897用と同一）が適用されているか確認。OWA利用者へ不審メールへの注意喚起（Exchange管理者）、Azure APIM秘密情報のローテーション。KEV対応期限 2026-12-07を経過（クラウド管理者）、PingIDMを8.1.2／8.0.3／7.5.4へ更新＋構成変更。KEV対応期限 2026-12-07を経過（ID基盤担当） だよ。",
       "grounds": [
         "実施すべき対策",
         "本日のアクション"
@@ -2390,7 +2655,7 @@ var REPORT_DATA = {
         "IPA",
         "scs"
       ],
-      "answer": "IPAの今日の掲載は 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）、SCS評価制度：基本規程（SCS-100）等の更新（2026年12月1日）、制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）募集開始 だよ。",
+      "answer": "IPAの今日の掲載は 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）、SCS評価制度：基本規程（SCS-100）等の更新（2026年12月1日）、制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）募集開始、会計帳簿・収支報告書等作成ソフトウェアにおけるクロスサイトスクリプティングの脆弱性（JVN#63837644）、セイコーエプソン製インクジェットプリンタにおけるNULLポインタ参照の脆弱性（JVNVU#97751833）、TP-Link Deco BE68におけるOSコマンドインジェクションの脆弱性 だよ。",
       "grounds": [
         "IPA・SCS評価制度"
       ]
@@ -2409,7 +2674,7 @@ var REPORT_DATA = {
   ],
   "qaExamples": [
     "今日一番危ないのはどれ？まず何をすべき？",
-    "LiteLLM Enterprise版プロキシ 未認証ファイル読み取りの脆弱性はどんな内容？",
+    "Microsoft Exchange Server SE OWA XSS ゼロデイの脆弱性はどんな内容？",
     "KEVの期限が近いものはある？"
   ]
 };
