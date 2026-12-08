@@ -326,6 +326,23 @@
       footer.disclaimer h2 { font-size: .875rem; font-weight: 900; color: var(--dim); margin: 0; }
       footer.disclaimer p { margin-top: .25rem; font-size: .75rem; line-height: 1.8; color: var(--dim); }
 
+      /* ---------- SYSTEM OVERVIEW（S.A.R.A.） ---------- */
+      .system-overview { margin-top: 2.5rem; background: #1f2a44; color: #eef1f6; border-radius: 12px; padding: 1.25rem 1.25rem 1rem; }
+      .system-overview .so-label { font-size: .6875rem; font-weight: 700; letter-spacing: .18em; color: #9fb2d8; margin: 0; }
+      .system-overview h2 { font-size: 1rem; font-weight: 900; margin: .375rem 0 0; line-height: 1.6; }
+      .system-overview .so-purpose { margin-top: .5rem; font-size: .8125rem; line-height: 1.8; }
+      .system-overview .so-meta { margin-top: .75rem; font-size: .75rem; line-height: 1.9; color: #c6d2e8; }
+      .system-overview details.sara-details { margin-top: .875rem; border-top: 1px solid rgba(255,255,255,.22); padding-top: .75rem; }
+      .system-overview details.sara-details summary { cursor: pointer; font-size: .8125rem; font-weight: 700; color: #fff; list-style: none; }
+      .system-overview details.sara-details summary::-webkit-details-marker { display: none; }
+      .system-overview details.sara-details summary::after { content: "（タップで開く）"; font-weight: 400; font-size: .75rem; color: #9fb2d8; margin-left: .5rem; }
+      .system-overview details.sara-details[open ] summary::after { content: "（タップで閉じる）"; }
+      .system-overview .sara-full { margin-top: .75rem; font-size: .8125rem; font-weight: 700; }
+      .system-overview .sara-desc { margin-top: .375rem; font-size: .8125rem; line-height: 1.8; }
+      .system-overview dl.sara-breakdown { margin: .75rem 0 .25rem; }
+      .system-overview dl.sara-breakdown dt { font-size: .8125rem; font-weight: 900; margin-top: .625rem; }
+      .system-overview dl.sara-breakdown dd { margin: .125rem 0 0; font-size: .8125rem; line-height: 1.7; color: #dbe4f3; }
+
       /* ---------- フローティング ↑ ---------- */
       .fab {
         position: fixed; right: 1rem; bottom: calc(1.25rem + env(safe-area-inset-bottom)); z-index: 50;
@@ -480,6 +497,27 @@
         <p class="social-note">Bluesky / X の投稿に基づく未検証の二次情報です。事実確認は一次情報で行ってください。（試験運用: 2026-12-05〜12-11）</p>
         <ul class="mini-list" id="sns-trial-list"></ul>
         <p class="card empty-box" id="sns-trial-empty" hidden>本日は独自の発見はありませんでした</p>
+      </section>
+
+      <!-- SYSTEM OVERVIEW（S.A.R.A.） -->
+      <section class="system-overview" aria-label="システム概要">
+        <p class="so-label">SYSTEM OVERVIEW</p>
+        <h2>脆弱性情報支援システム S.A.R.A.：Security Analysis &amp; Reporting Assistant</h2>
+        <p class="so-purpose">S.A.R.A. は、日々公開される脆弱性・セキュリティ情報を整理し、IT担当者の対応判断の材料として届けるシステムです。</p>
+        <p class="so-meta">運用：サイバー日報ダッシュボード運用プロジェクト<br>対象：公開セキュリティ情報の収集・分析・日報化</p>
+        <details class="sara-details">
+          <summary>S.A.R.A.について</summary>
+          <p class="sara-full">S.A.R.A. — Security Analysis &amp; Reporting Assistant</p>
+          <p class="sara-desc">S.A.R.A.（Security Analysis &amp; Reporting Assistant）は、公開されているセキュリティ情報を収集・分析し、日報として読み手に届けるためのAIアシスタント機能です。日々公表される脆弱性情報・インシデント報道・公的機関やベンダーの注意喚起を整理し、「何が対象か」「悪用されると何が起きるか」を平易な言葉で提示します。掲載内容は公開情報に基づくものであり、データの範囲外の事項については「未確認」と明示します。</p>
+          <dl class="sara-breakdown">
+            <dt>Security</dt>
+            <dd>セキュリティ情報全般を対象とする</dd>
+            <dt>Analysis</dt>
+            <dd>公開情報を収集・分析し、その日の要点を整理する</dd>
+            <dt>Reporting Assistant</dt>
+            <dd>日報として整理して読み手へ届け、対応判断の材料の提示を支援する（専門用語は平易な言葉に置き換え、出典へ案内する。対応判断そのものは行わない）</dd>
+          </dl>
+        </details>
       </section>
 
       <!-- 免責事項 -->
