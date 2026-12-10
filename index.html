@@ -251,8 +251,8 @@
       .vuln-cve { font-size: .875rem; font-weight: 700; word-break: break-all; }
       .vuln-product { margin-top: .125rem; font-size: .875rem; }
       .vuln-type { margin-top: .125rem; font-size: .75rem; color: var(--dim); }
-      .vuln-cvss { flex-shrink: 0; text-align: right; }
-      .vuln-cvss .num { font-size: 1.125rem; font-weight: 700; line-height: 1; }
+      .vuln-cvss { flex-shrink: 0; max-width: 40%; text-align: right; }
+      .vuln-cvss .num { font-size: 1.125rem; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
       .vuln-cvss .cap { margin-top: .25rem; font-size: 11px; color: var(--dim); }
       .vuln-tags { margin-top: .5rem; display: flex; flex-wrap: wrap; gap: .375rem; padding-bottom: .25rem; }
       .tag { border-radius: 6px; background: var(--surface-alt); padding: .125rem .375rem; font-size: 11px; color: var(--text); }
@@ -4079,9 +4079,9 @@ document.getElementById("bubble-news-ask").addEventListener("click", function ()
 
     </script>
     <script>
-// 版スタンプ: inject.py が 2026-12-10T20:13:29+09:00 を生成時刻(ISO)に置換して埋め込む
+// 版スタンプ: inject.py が 2026-12-10T21:13:46+09:00 を生成時刻(ISO)に置換して埋め込む
 (function(){
-  var stamp = "2026-12-10T20:13:29+09:00";
+  var stamp = "2026-12-10T21:13:46+09:00";
   if (stamp.indexOf("@@") === 0) return; // 未置換なら何もしない
   var el = document.getElementById("build-stamp");
   if (el) el.textContent = "版：" + stamp.replace("T"," ").slice(0,16);
