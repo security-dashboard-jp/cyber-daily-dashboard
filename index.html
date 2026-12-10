@@ -523,6 +523,7 @@
       <footer class="disclaimer" aria-label="免責事項">
         <h2></h2>
         <p>本レポートは、公開情報（公的機関・ベンダーの公表資料、報道、SNS上の公開情報等）に基づく情報提供を目的としたものであり、正確性・完全性を保証するものではありません。「本日のアクション」は一般的な推奨事項であり、実際の対応要否・優先順位は、各組織のシステム構成・業務影響を踏まえてご判断ください。対応の実施にあたっては、必ず一次情報（出典リンク先）をご確認ください。「未確認」と記載した項目は、当日時点で確認が取れていない情報です。</p>
+        <p id="build-stamp"></p>
       </footer>
     </main>
 
@@ -4076,6 +4077,27 @@ document.getElementById("bubble-news-ask").addEventListener("click", function ()
   });
 })();
 
+    </script>
+    <script>
+// 版スタンプ: inject.py が 2026-12-10T20:13:29+09:00 を生成時刻(ISO)に置換して埋め込む
+(function(){
+  var stamp = "2026-12-10T20:13:29+09:00";
+  if (stamp.indexOf("@@") === 0) return; // 未置換なら何もしない
+  var el = document.getElementById("build-stamp");
+  if (el) el.textContent = "版：" + stamp.replace("T"," ").slice(0,16);
+  // HEADだけ(no-store)で最新版の更新時刻を確認。本文1.1MBは落とさない
+  fetch(location.pathname, {method:"HEAD", cache:"no-store"}).then(function(r){
+    var lm = r.headers.get("last-modified");
+    if (!lm) return;
+    if (new Date(lm).getTime() > new Date(stamp).getTime() + 1800000) {
+      var b = document.createElement("button");
+      b.textContent = "新しい版があります。タップで更新";
+      b.style.cssText = "position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;z-index:99;padding:.6rem 1rem;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)";
+      b.onclick = function(){ location.replace(location.pathname + "?v=" + Date.now()); };
+      document.body.appendChild(b);
+    }
+  }).catch(function(){ /* 確認できない時は静かに諦める */ });
+})();
     </script>
   </body>
 </html>
