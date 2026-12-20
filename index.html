@@ -376,6 +376,16 @@
         padding: .125rem .5rem; font-size: .75rem; font-weight: 900; line-height: 1.4; white-space: nowrap;
       }
       .burger-badge:empty { display: none; }
+      /* 日報音声ボタン（ハンバーガーの右隣＝カレンダーの下） */
+      .audio-btn {
+        flex-shrink: 0; width: 2.25rem; height: 2.25rem; min-height: 2.25rem;
+        padding: 0; box-sizing: border-box; line-height: 1;
+        border: 1px solid var(--border); background: var(--surface);
+        color: var(--text); border-radius: var(--radius);
+        font-size: 1rem; cursor: pointer; font-family: inherit;
+        box-shadow: 0 0 0 1px var(--grid), 0 2px 10px rgba(0,0,0,.18);
+      }
+      .audio-btn:disabled { opacity: .45; cursor: default; box-shadow: none; }
       @media (max-width: 400px) {
         .sara-sub { font-size: .75rem; letter-spacing: .01em; }
         .date-select { padding: 0 .5rem; font-size: .8125rem; }
@@ -516,6 +526,7 @@
             <span class="period" id="report-period"></span>
           </div>
           <button type="button" id="burger-btn" class="burger-btn" aria-expanded="false" aria-controls="drawer" aria-label="項目メニューを開く"><span id="burger-icon">☰</span><span class="burger-badge" id="burger-badge"></span></button>
+          <button type="button" id="audio-btn" class="audio-btn" disabled aria-label="この日の音声はありません" title="今日の要点を聞く">🔇</button>
         </div>
         <div class="date-cal-pop" id="date-cal-pop" role="dialog" aria-modal="false"
              aria-label="カレンダーで日付を指定" hidden>
@@ -14993,7 +15004,7 @@ var REPORT_DATA_BY_DATE = {
         "label": "2026/12/20"
       }
     ],
-    "period": "対象期間: 主に 2026-12-18〜2026-12-20 公表分"
+    "period": "対象期間: 主に 2026-12-19〜12-20"
   },
   "snsTrial": {
     "date": "2026-12-20",
@@ -15114,11 +15125,11 @@ var REPORT_DATA_BY_DATE = {
     {
       "icon": "building",
       "bg": "#363f72",
-      "badge": "7",
+      "badge": "6",
       "label": "ベンダー",
-      "sub": "7件更新",
+      "sub": "6件更新",
       "target": "vendor",
-      "ariaLabel": "ベンダー（7件更新）へ移動する"
+      "ariaLabel": "ベンダー（6件更新）へ移動する"
     },
     {
       "icon": "landmark",
@@ -16292,7 +16303,10 @@ function cardLinks() {
   });
   sel.value = DATE_NAV_CURRENT;
   sel.addEventListener("change", function () { dateNavGo(sel.value); });
-  document.getElementById("report-period").textContent = REPORT_DATA.meta.period;
+  var periodText = REPORT_DATA.meta.period || "";
+  var pm = periodText.match(/(\d{4}-\d{2}-\d{2})〜(?:\d{4}-)?(\d{2}-\d{2})/);
+  if (pm) periodText = "対象期間: 主に " + pm[1] + "〜" + pm[2];
+  document.getElementById("report-period").textContent = periodText;
   document.getElementById("head-date").textContent = REPORT_DATA.meta.dateLabel;
   document.getElementById("x-status").textContent = REPORT_DATA.xStatus;
 })();
@@ -16409,6 +16423,77 @@ document.addEventListener("keydown", function (e) {
 (function renderBurgerBadge() {
   var t = REPORT_DATA.tiles.filter(function (x) { return x.sev === "緊急"; })[0];
   if (t && t.badge != null) document.getElementById("burger-badge").textContent = "緊急 " + t.badge;
+})();
+
+/* ============ 日報音声（audio/YYYY-MM-DD.mp3） ============ */
+(function setupDailyAudio() {
+  var btn = document.getElementById("audio-btn");
+  if (!btn) return;
+  var src = "audio/" + DATE_NAV_CURRENT + ".mp3";
+  var audio = new Audio();
+  audio.preload = "none";
+  var ready = false;
+  function setState(icon, label, enabled) {
+    btn.textContent = icon;
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
+    btn.disabled = !enabled;
+  }
+  function markMissing() {
+    ready = false;
+    setState("🔇", "この日の音声はありません", false);
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "none";
+  }
+  function markReady() {
+    ready = true;
+    setState("🔊", "今日の要点を聞く", true);
+  }
+  function setupMediaSession() {
+    if (!("mediaSession" in navigator)) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: "サイバーセキュリティ日報 " + DATE_NAV_CURRENT.replace(/-/g, "/") + " 音声",
+        artist: "SARA",
+        album: "脆弱性情報調査支援システム S.A.R.A."
+      });
+      navigator.mediaSession.setActionHandler("play", function () { audio.play(); });
+      navigator.mediaSession.setActionHandler("pause", function () { audio.pause(); });
+    } catch (e) { /* 対応端末のみ。失敗しても再生自体は続ける */ }
+  }
+  audio.addEventListener("play", function () {
+    setState("⏸", "一時停止", true);
+    setupMediaSession();
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing";
+  });
+  audio.addEventListener("pause", function () {
+    if (!audio.ended) setState("🔊", "今日の要点を聞く", true);
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused";
+  });
+  audio.addEventListener("ended", function () {
+    setState("🔊", "今日の要点を聞く", true);
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "none";
+  });
+  audio.addEventListener("error", markMissing);
+  btn.addEventListener("click", function () {
+    if (!ready) return;
+    if (audio.paused) {
+      if (!audio.src) audio.src = src;
+      var pr = audio.play();
+      if (pr && pr.catch) pr.catch(markMissing);
+    } else {
+      audio.pause();
+    }
+  });
+  if (location.protocol === "file:") {
+    /* ローカルファイル表示では HEAD 確認が使えないため、再生時のエラーで判定する */
+    markReady();
+  } else if (window.fetch) {
+    fetch(src, { method: "HEAD" }).then(function (r) {
+      if (r.ok) markReady(); else markMissing();
+    }).catch(markMissing);
+  } else {
+    markReady();
+  }
 })();
 
 (function renderStatChips() {
@@ -16949,9 +17034,9 @@ document.getElementById("bubble-news-ask").addEventListener("click", function ()
 
     </script>
     <script>
-// 版スタンプ: inject.py が 2026-12-20T06:41:19+09:00 を生成時刻(ISO)に置換して埋め込む
+// 版スタンプ: inject.py が 2026-12-20T17:33:33+09:00 を生成時刻(ISO)に置換して埋め込む
 (function(){
-  var stamp = "2026-12-20T06:41:19+09:00";
+  var stamp = "2026-12-20T17:33:33+09:00";
   if (stamp.indexOf("@@") === 0) return; // 未置換なら何もしない
   var el = document.getElementById("build-stamp");
   if (el) el.textContent = "版：" + stamp.replace("T"," ").slice(0,16);
