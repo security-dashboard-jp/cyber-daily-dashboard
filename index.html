@@ -730,1116 +730,6 @@
     <script>
       /*REPORT_DATA_START*/
 var REPORT_DATA_BY_DATE = {
-"2026-12-19": {
-  "meta": {
-    "dateValue": "2026-12-19",
-    "dateLabel": "2026/12/19",
-    "dateOptions": [
-      {
-        "value": "2026-12-19",
-        "label": "2026/12/19"
-      }
-    ],
-    "period": "対象期間: 主に 2026-12-17〜2026-12-19 公表分"
-  },
-  "snsTrial": {
-    "date": "2026-12-19",
-    "findings": [
-      {
-        "source": "Bluesky",
-        "author": "情報の灯台 (@johonotodai.bsky.social)",
-        "posted_at": "2026-12-17",
-        "url": "https://bsky.app/profile/johonotodai.bsky.social/post/3n4u34g2ru623",
-        "summary": "Windows 11の12月更新KB5135566がエラー0x800f081fで入らない問題について、Microsoftが状態を「緩和」に更新し、Windows Updateによる自動修復が始まった。直らない端末は「今すぐ再インストール」で直せる、という二次記事へのリンク投稿。",
-        "angle": "前日の「回復か再インストールか」の分岐から進み、自動修復が始まったという状態変化。管理者としては手作業の切り分け前に自動修復の到達を待つ／確認するという段取りの変化になる。未検証の二次情報。",
-        "uniqueness": "既出"
-      },
-      {
-        "source": "Bluesky",
-        "author": "Suriq - Always on Watch (@suriq.io)",
-        "posted_at": "2026-12-18",
-        "url": "https://bsky.app/profile/suriq.io/post/3n4vuqohmwk26",
-        "summary": "FortiWebの認証回避CVE-2026-142383（CVSS 9.8）が悪用され、攻撃者がパスワードなしで管理者になり自前の管理者アカウントを仕込んでいる。アップグレードしてもそのアカウントは消えないため、8.0.6／7.6.10／7.4.14／7.2.13への更新後に全管理者の監査が要る、という投稿。",
-        "angle": "修正版番号と「更新では仕込まれたアカウントは消えない」という残存リスクを1投稿で照合できる形。既出の悪用報道の続報で、新しい実測情報は無い。",
-        "uniqueness": "既出"
-      },
-      {
-        "source": "Bluesky",
-        "author": "Bluesky投稿（個人アカウント・未検証）",
-        "posted_at": "2026-12-14",
-        "url": "https://bsky.app/profile/rahika.bsky.social/post/3n4nhnjdwvk27",
-        "summary": "セコムトラストの件で、IT・社内システム担当の現場が今やっている対応は、自社や顧客サービスが導入している全ての電子証明書の発行元を確認し、セコムトラスト経由だったら再発行と入れ替えを行うことだ、という投稿。",
-        "angle": "現場・管理者の生の声。既出の期限対応でも、作業の実像が「対象証明書の入れ替え」ではなく「全証明書の発行元棚卸しから始まる」ことを端的に示す。失効期限当日の振り返り材料になる。",
-        "uniqueness": "既出"
-      },
-      {
-        "source": "Bluesky",
-        "author": "smtpedia (@smtpedia.bsky.social)",
-        "posted_at": "2026-12-16",
-        "url": "https://bsky.app/profile/smtpedia.bsky.social/post/3n4sifkaksi2x",
-        "summary": "セコムが予測可能なシリアル番号を理由に、12月19日にTLS証明書141,218件とS/MIME証明書1,961件を失効させる。JPRSとNII UPKIも含まれる、という二次記事へのリンク投稿。",
-        "angle": "「約14万件」という総数で報じられがちな対象を、TLSとS/MIMEの内訳で示す点。S/MIME側はWebサーバー以外の配備先確認が要るという切り分け材料になる。",
-        "uniqueness": "既出"
-      },
-      {
-        "source": "Bluesky",
-        "author": "気になるITニュース (@news-it.bsky.social)",
-        "posted_at": "2026-12-10",
-        "url": "https://bsky.app/profile/news-it.bsky.social/post/3n4blipw77o2g",
-        "summary": "Microsoftが12月7日（米国時間）、2027年に予定しているWindows Updateの証明書入れ替えに向け、Windowsを最新の状態に保つよう改めて呼びかけた。長期間更新していないPCは2027年半ばからWindows Updateを利用できなくなる可能性がある、という二次記事へのリンク投稿。",
-        "angle": "Chrome P-256期限とは別の証明書期限対応。更新を止めている端末ほど将来の更新経路自体を失うという、棚卸し対象の拾い方を示す。既出の報道の転載。",
-        "uniqueness": "既出"
-      }
-    ]
-  },
-  "tiles": [
-    {
-      "icon": "flame",
-      "bg": "var(--critical)",
-      "badge": "5",
-      "label": "TOP5",
-      "sub": "重要アラート",
-      "target": "top5",
-      "ariaLabel": "TOP5（重要アラート）へ移動する"
-    },
-    {
-      "icon": "radar",
-      "bg": "var(--critical)",
-      "badge": "6",
-      "label": "脆弱性",
-      "sub": "緊急 6件",
-      "target": "vulnerabilities",
-      "ariaLabel": "脆弱性（緊急 6件）へ移動する",
-      "sev": "緊急"
-    },
-    {
-      "icon": "shield",
-      "bg": "#7a271a",
-      "badge": "11",
-      "label": "KEV",
-      "sub": "悪用確認済み",
-      "target": "vulnerabilities",
-      "ariaLabel": "KEV（悪用確認済み）へ移動する",
-      "kev": true
-    },
-    {
-      "icon": "bug",
-      "bg": "var(--accent)",
-      "badge": "14",
-      "label": "脆弱性一覧",
-      "sub": "全14件",
-      "target": "vulnerabilities",
-      "ariaLabel": "脆弱性一覧（全14件）へ移動する"
-    },
-    {
-      "icon": "checklist",
-      "bg": "#027a48",
-      "badge": "9",
-      "label": "対策",
-      "sub": "やること一覧",
-      "target": "countermeasures",
-      "ariaLabel": "対策（やること一覧）へ移動する"
-    },
-    {
-      "icon": "pin",
-      "bg": "var(--medium)",
-      "badge": "10",
-      "label": "国内事案",
-      "sub": "10件",
-      "target": "incidents",
-      "ariaLabel": "国内事案（10件）へ移動する"
-    },
-    {
-      "icon": "database",
-      "bg": "#b54708",
-      "badge": null,
-      "label": "漏洩件数",
-      "sub": "約615,957件",
-      "target": "incidents",
-      "ariaLabel": "漏洩件数（約615,957件）へ移動する"
-    },
-    {
-      "icon": "building",
-      "bg": "#363f72",
-      "badge": "3",
-      "label": "ベンダー",
-      "sub": "3件更新",
-      "target": "vendor",
-      "ariaLabel": "ベンダー（3件更新）へ移動する"
-    },
-    {
-      "icon": "landmark",
-      "bg": "#363f72",
-      "badge": "4",
-      "label": "IPA・SCS",
-      "sub": "4件掲載",
-      "target": "ipa",
-      "ariaLabel": "IPA・SCS（4件掲載）へ移動する"
-    },
-    {
-      "icon": "instagram",
-      "bg": "#c13584",
-      "badge": null,
-      "label": "Instagram",
-      "sub": "2件検出",
-      "target": "social",
-      "ariaLabel": "Instagram（2件検出）へ移動する"
-    },
-    {
-      "icon": "help",
-      "bg": "#0e7c6b",
-      "badge": null,
-      "label": "質問",
-      "sub": "SARAに聞く",
-      "target": "ask",
-      "ariaLabel": "質問（SARAに聞く）へ移動する"
-    }
-  ],
-  "xStatus": "X: X API未接続のため未確認（X引用は二次情報のみ確認。本日は 本日はTier 1ベンダー・新規CVEに関するX引用を確認できず。X投稿URL・拡散状況は未確認／取得不可）",
-  "forecast": {
-    "level": "大雨",
-    "statsLines": [
-      "緊急 6 ・ 高 7 ・ KEV 11",
-      "国内 10 ・ 漏洩 約615,957件"
-    ],
-    "patterns": [
-      {
-        "topic": "サイバー",
-        "face": "serious",
-        "text": "本日は、JPRS／セコムトラストシステムズ運用CAの証明書が失効日を迎えました。全配備先で新しい証明書が提示され、証明書エラーが出ていないことの確認をお願いいたします。脆弱性では、CISAがKEVへMitel MiCollab／MiVoiceの8件とAcronis Backupの2件を追加し、いずれも実悪用が確認されています。Node.js 26の脆弱性についてはJPCERT/CCが注意喚起を公表し、国内で多数稼働していることが確認されています。ServiceNow AI Platformでは修正前に限定的な悪用が検知されたとされています。国内では、ファミマネットワークプリントで最大365,303件の印刷情報が漏えいした可能性が公表されています。詳しくは各シートをご覧ください。気になることがあれば聞いてね。"
-      },
-      {
-        "topic": "ベンダー",
-        "face": "serious",
-        "text": "ベンダー情報だよ。今日は JPRS／セコムトラストシステムズ（STS） に公式更新があったよ。STS運用CA証明書（JPRS・セコムパスポート・UPKI等、約14万枚）は本日2026-12-19に失効する（JPRSは0:00から順次）。未入れ替えのサイト・APIでは証明書エラーが発生し得るため、全配備先（Webサーバー、LB、WAF、CDN、オリジン、Ingress等）で新証明書が提示されていることを本日中に確認し、エラーが出ている場合は直ちに入れ替える。期間限定登録のため本号を最終掲載とする ほか 2 件のベンダー更新も確認してるよ。"
-      },
-      {
-        "topic": "グルメ",
-        "face": "smile",
-        "text": "今日のグルメニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
-      },
-      {
-        "topic": "ガジェット",
-        "face": "worried",
-        "text": "今日のガジェットニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
-      }
-    ]
-  },
-  "top5": [
-    {
-      "rank": 1,
-      "severity": "緊急",
-      "followup": false,
-      "title": "Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）",
-      "meta": "CVE-2026-146868 ・ CVSS 9.9 (v3) ・ 悪用確認済み（KEV 12/18追加、CISAの対応目安12/21）",
-      "overview": "認証済み攻撃者が細工したファイルをアップロードしWebサーバーの文脈で任意コードを実行できる。Mitelは8件の実悪用を確認、CISAが12/18にKEVへ追加した。",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "action": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新＋侵害調査。検証：二次情報で確認",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/",
-      "ask": "「Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）」について、まず何をすべき？"
-    },
-    {
-      "rank": 2,
-      "severity": "緊急",
-      "followup": false,
-      "title": "Node.js 26 JSON.parse() メモリ破損（JPCERT注意喚起）",
-      "meta": "CVE-2026-143945 ・ CVSS 9.8 (v3) ・ 実悪用は確認できず、KEV未掲載",
-      "overview": "不正なJSONを認証なしで送ることでプロセス停止、条件により任意コード実行が可能。攻撃コードは非公開でチームが再現、実悪用は未確認。22・24系は影響なし。",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：Node.jsアドバイザリに実悪用・公開コードの記載なし（範囲：ベンダー公式・JPCERT・KEV）",
-      "action": "26.15.1へ更新し全プロセス再起動。検証：二次情報で確認",
-      "url": "https://mihata.jp/column/nodejs-vulnerability-cve-2026-143945",
-      "ask": "「Node.js 26 JSON.parse() メモリ破損（JPCERT注意喚起）」について、まず何をすべき？"
-    },
-    {
-      "rank": 3,
-      "severity": "緊急",
-      "followup": false,
-      "title": "ServiceNow AI Platform サンドボックス回避（限定的悪用検知）",
-      "meta": "CVE-2026-138442 / CVSS 9.3（v4.0） ・ 悪用確認済み（ServiceNow CVEレコード。公式情報同士で食い違いあり）",
-      "overview": "未認証で任意コードを実行できる。CVEレコードでは修正前に限定的な悪用を検知したとされる一方、アドバイザリ本文とは食い違いがある。",
-      "reality": "悪用確認済み／根拠：ServiceNow CVEレコードの悪用検知の記載（KB3241765）",
-      "action": "自己ホスト型は修正パッチへ更新＋侵害確認。検証：二次情報で確認",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "ask": "「ServiceNow AI Platform サンドボックス回避（限定的悪用検知）」について、まず何をすべき？"
-    },
-    {
-      "rank": 4,
-      "severity": "緊急",
-      "followup": false,
-      "title": "Mitel MiCollab AWV コマンドインジェクション（実悪用）",
-      "meta": "CVE-2026-146888 ・ CVSS 9.0 (v3) ・ 悪用確認済み（KEV 12/18追加、CISAの対応目安12/21）",
-      "overview": "会議IDを知る未認証の遠隔攻撃者が任意のシステムコマンドを実行できる。Mitel実悪用8件の1つで、KEV追加済み。",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "action": "MiCollab 10.3 HF1へ更新＋侵害調査。検証：二次情報で確認",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/",
-      "ask": "「Mitel MiCollab AWV コマンドインジェクション（実悪用）」について、まず何をすべき？"
-    },
-    {
-      "rank": 5,
-      "severity": "高",
-      "followup": false,
-      "title": "Acronis Backup cPanel OSコマンドインジェクション（実悪用）",
-      "meta": "CVE-2026-152079 ・ CVSS 8.8 (v3) ・ 悪用確認済み（KEV 12/18追加、CISAの対応目安2027-01-01）",
-      "overview": "低権限アカウントからローカル権限昇格が可能。Acronisは限定的・標的型の実悪用を検知、CISAが12/18にKEVへ追加した。",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Acronis公表",
-      "action": "1.9.3.1039以降へ更新（1.9.4はダウングレード）。検証：二次情報で確認",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/",
-      "ask": "「Acronis Backup cPanel OSコマンドインジェクション（実悪用）」について、まず何をすべき？"
-    }
-  ],
-  "vulns": [
-    {
-      "cve": "CVE-2026-146868",
-      "sev": "緊急",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "MiCollab Client Serviceの任意ファイルアップロード。認証済み攻撃者が細工したファイルをアップロードし、Webサーバーの文脈で任意コードを実行できる。MiCollabとMiVB SVIの両方に影響する。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "9.9",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新＋侵害調査。検証：二次情報で確認",
-      "overview": "認証済み攻撃者が細工したファイルをアップロードしWebサーバーの文脈で任意コードを実行できる。Mitelは8件の実悪用を確認、CISAが12/18にKEVへ追加した。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-143945",
-      "sev": "緊急",
-      "product": "Node.js 26",
-      "vendor": "Node.js Project",
-      "category": "言語基盤",
-      "type": "JPCERT/CCが2026-12-18に注意喚起を公表した。Node.js 26同梱のV8 14.6のJSON.parse()におけるUse-After-Freeで、深く入れ子になった不正なJSONを認証なしで送ることでプロセスを落とし、条件によりサーバー上で任意コードを実行できる。報告者から提供された攻撃コードをNode.jsセキュリティチームが公式26.15.0バイナリで再現したとされるが、公開コードや実悪用は確認できず、KEV未掲載。対象は26.0.0〜26.15.0と27 alpha 27.0.0-alpha.0.3.0以前。22系・24系は影響なし。26.15.1（27 alphaは27.0.0-alpha.0.4.0）へ更新し、全Node.jsプロセスを再起動、コンテナイメージも作り直すこと。回避策なし",
-      "cvss": "9.8",
-      "cvssNote": "CVSS v3.0、OpenJS Foundation）／8.1（Red Hat評価、二次情報",
-      "exploit": "実悪用は確認できず、KEV未掲載。攻撃コードは非公開でチームが再現",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：Node.jsアドバイザリに実悪用・公開コードの記載なし（範囲：ベンダー公式・JPCERT・KEV）",
-      "verify": "二次情報で確認（JPCERT/CC注意喚起・Node.jsアドバイザリの引用）",
-      "kev": "",
-      "deadline": "",
-      "route": "一次情報（JPCERT/CC注意喚起）",
-      "os": "OS非依存 / 未確認",
-      "affected": "26.0.0〜26.15.0、27 alpha 27.0.0-alpha.0.3.0以前。22・24系は影響なし",
-      "fixed": "26.15.1（27 alphaは27.0.0-alpha.0.4.0）。再起動・イメージ作り直し",
-      "action": "26.15.1へ更新し全プロセス再起動。検証：二次情報で確認",
-      "overview": "不正なJSONを認証なしで送ることでプロセス停止、条件により任意コード実行が可能。攻撃コードは非公開でチームが再現、実悪用は未確認。22・24系は影響なし。",
-      "url": "https://mihata.jp/column/nodejs-vulnerability-cve-2026-143945"
-    },
-    {
-      "cve": "CVE-2026-138442",
-      "sev": "緊急",
-      "product": "ServiceNow AI Platform",
-      "vendor": "ServiceNow",
-      "category": "業務基盤",
-      "type": "スクリプトサンドボックス回避により、未認証でインスタンス上で任意コードを実行できる。ServiceNowは2026-12-17に修正を公開し、CVEレコードでは修正前に限定的な悪用を検知し影響顧客へ直接通知したとしている。一方アドバイザリKB3241765には悪用の証拠を確認していない旨の記載もあり、公式情報同士で食い違いがあるため、悪用前提で対応すること。ホスト型インスタンスはServiceNowが更新済み、自己ホスト型は各リリース系列の修正パッチ（Zurich Patch 12 W46以降等、KB3241765参照）へ更新する。回避策なし。KEV未掲載（2026-12-18時点）",
-      "cvss": "9.3",
-      "cvssNote": "CVSS v4.0",
-      "exploit": "悪用確認済み（ServiceNow CVEレコード：修正前に限定的な悪用を検知。アドバイザリ本文とは食い違いあり）",
-      "reality": "悪用確認済み／根拠：ServiceNow CVEレコードの悪用検知の記載（KB3241765）",
-      "verify": "二次情報で確認（ServiceNowアドバイザリ・CVEレコードの引用）",
-      "kev": "",
-      "deadline": "",
-      "route": "ベンダー公式（二次情報経由）",
-      "os": "OS非依存 / 未確認",
-      "affected": "Yokohama／Zurich／Australia／Brazil各系列の修正前パッチ",
-      "fixed": "KB3241765の修正パッチ（Zurich Patch 12 W46以降等）。ホスト型は更新済み",
-      "action": "自己ホスト型は修正パッチへ更新＋侵害確認。検証：二次情報で確認",
-      "overview": "未認証で任意コードを実行できる。CVEレコードでは修正前に限定的な悪用を検知したとされる一方、アドバイザリ本文とは食い違いがある。",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-      "cve": "CVE-2026-146888",
-      "sev": "緊急",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "Audio, Web and Video Conferencing（AWV）の未認証OSコマンドインジェクション。進行中の会議IDを知る遠隔攻撃者が任意のシステムコマンドを実行できる。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "9.0",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "MiCollab 10.3 HF1へ更新＋侵害調査。検証：二次情報で確認",
-      "overview": "会議IDを知る未認証の遠隔攻撃者が任意のシステムコマンドを実行できる。Mitel実悪用8件の1つで、KEV追加済み。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-152079",
-      "sev": "高",
-      "product": "Acronis Backup plugin for cPanel & WHM",
-      "vendor": "Acronis",
-      "category": "バックアップ",
-      "type": "OSコマンドインジェクションによるローカル権限昇格。低権限アカウントを持つ攻撃者がLinuxホスティングサーバー上で権限を昇格できる。Acronisは限定的・標的型の実悪用を検知したと発表（SEC-12778、2026-12-17公表）。対象はビルド1.9.3.1039未満。1.9.3は1.9.3.1039（HF5）以降（最新は1.9.3.1040、二次情報）へ、1.9.4は修正版準備中のため1.9.3へダウングレードする。Cyber Cloudと保護エージェントC26.11が前提。CISAが12/18にKEVへ追加した",
-      "cvss": "8.8",
-      "cvssNote": "CVSS v3.0",
-      "exploit": "悪用確認済み（Acronis公表・CISA KEV 2026-12-18追加、CISAの対応目安2027-01-01）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Acronis公表",
-      "verify": "二次情報で確認（Acronis公式アドバイザリの引用）",
-      "kev": "KEV掲載",
-      "deadline": "2027-01-01",
-      "route": "CISA KEV",
-      "os": "Linux",
-      "affected": "ビルド1.9.3.1039未満（1.9.4含む）",
-      "fixed": "1.9.3.1039（HF5）以降。1.9.4は1.9.3へダウングレード",
-      "action": "1.9.3.1039以降へ更新（1.9.4はダウングレード）。検証：二次情報で確認",
-      "overview": "低権限アカウントからローカル権限昇格が可能。Acronisは限定的・標的型の実悪用を検知、CISAが12/18にKEVへ追加した。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "sev": "高",
-      "product": "Acronis Backup plugin for cPanel & WHM",
-      "vendor": "Acronis",
-      "category": "バックアップ",
-      "type": "システムログ収集における不適切な認可によるローカル権限昇格。Acronisは限定的・標的型の実悪用を検知したと発表（SEC-12765、2026-12-17公表）。対象はビルド1.9.3.1039未満。1.9.3は1.9.3.1039（HF5）以降へ、1.9.4は修正版準備中のため1.9.3へダウングレードする。CISAが12/18にKEVへ追加した",
-      "cvss": "8.8",
-      "cvssNote": "CVSS v3.0",
-      "exploit": "悪用確認済み（Acronis公表・CISA KEV 2026-12-18追加、CISAの対応目安2027-01-01）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Acronis公表",
-      "verify": "二次情報で確認（Acronis公式アドバイザリの引用）",
-      "kev": "KEV掲載",
-      "deadline": "2027-01-01",
-      "route": "CISA KEV",
-      "os": "Linux",
-      "affected": "ビルド1.9.3.1039未満（1.9.4含む）",
-      "fixed": "1.9.3.1039（HF5）以降。1.9.4は1.9.3へダウングレード",
-      "action": "Acronis Backup plugin for cPanel & WHMを修正版（1.9.3.1039（HF5）以降。1.9.4は1.9.3へダウングレード）へ更新",
-      "overview": "システムログ収集における不適切な認可によるローカル権限昇格。Acronisは限定的・標的型の実悪用を検知したと発表（SEC-12765、2026-12-17公表）。対象はビルド1.9.3.1039未満。1.9.3は1.9.3.1039（HF5）以降へ、1.9.4は修正版準備中のため1.9.3へダウングレードする。CISAが12/18にKEVへ追加したの不具合です。ビルド1.9.3.1039未満（1.9.4含む） が影響を受けます。修正版は 1.9.3.1039（HF5）以降。1.9.4は1.9.3へダウングレード です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "sev": "高",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "AWVの認証済みOSコマンドインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "8.8",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新",
-      "overview": "AWVの認証済みOSコマンドインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "sev": "高",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "MiCollabの脆弱性（詳細はMISA-2026-0015参照）。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "8.1",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新",
-      "overview": "MiCollabの脆弱性（詳細はMISA-2026-0015参照）。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-155117",
-      "sev": "高",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "MiCollabの信頼できない検索パスによる権限昇格。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "7.8",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新",
-      "overview": "MiCollabの信頼できない検索パスによる権限昇格。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-146857",
-      "sev": "高",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "AWVの管理者認証済みSQLインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "7.2",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新",
-      "overview": "AWVの管理者認証済みSQLインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-146859",
-      "sev": "高",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "AWVの管理者認証済みOSコマンドインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "7.2",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新",
-      "overview": "AWVの管理者認証済みOSコマンドインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-146879",
-      "sev": "中",
-      "product": "Mitel MiCollab／MiVoice Business",
-      "vendor": "Mitel",
-      "category": "業務基盤",
-      "type": "AWVのハードコードされた認証情報により、未認証の遠隔攻撃者が会議機能へ不正アクセスできる。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うこと",
-      "cvss": "6.5",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Mitel公表・CISA KEV 2026-12-18追加、CISAの対応目安2026-12-21）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-18追加）・Mitel MISA-2026-0015 Rev.3.0",
-      "verify": "二次情報で確認（Mitel公式アドバイザリの引用。公式原文の直接取得は未実施）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-21",
-      "route": "CISA KEV",
-      "os": "境界機器",
-      "affected": "MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前",
-      "fixed": "MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降",
-      "action": "Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新",
-      "overview": "AWVのハードコードされた認証情報により、未認証の遠隔攻撃者が会議機能へ不正アクセスできる。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "cve": "CVE-2026-131524",
-      "sev": "緊急",
-      "product": "Cisco Secure Firewall ASA／FTD",
-      "vendor": "Cisco",
-      "category": "境界機器",
-      "type": "IPAが2026-12-18に本件の脆弱性対策情報を公表したことが新しい情報。SSL VPNまたはIKEv2 Remote Access VPN有効時に未認証でroot権限の任意コード実行が可能で、Ciscoは2026年11月に悪用を確認、JPCERT/CCは国内で多数稼働していることを確認している。回避策はなく、12月修正版への更新と侵害調査を行うこと。CISAの対応目安は本日2026-12-19",
-      "cvss": "10.0",
-      "cvssNote": "",
-      "exploit": "悪用確認済み（Cisco公表・CISA KEV 2026-12-16追加、CISAの対応目安2026-12-19）",
-      "reality": "悪用確認済み／根拠：CISA KEV掲載（2026-12-16追加）・JPCERT/CC注意喚起・IPA公表（2026-12-18）",
-      "verify": "一次情報で確認（IPA公表一覧・JPCERT/CC注意喚起）",
-      "kev": "KEV掲載",
-      "deadline": "2026-12-19",
-      "route": "IPA・JPCERT/CC",
-      "os": "境界機器",
-      "affected": "ASA／FTD各対象系列（SSL VPN／IKEv2有効構成）",
-      "fixed": "12月修正版へ更新。回避策なし",
-      "action": "Cisco Secure Firewall ASA／FTDを修正版（12月修正版へ更新。回避策なし）へ更新",
-      "overview": "IPAが2026-12-18に本件の脆弱性対策情報を公表したことが新しい情報。SSL VPNまたはIKEv2 Remote Access VPN有効時に未認証でroot権限の任意コード実行が可能で、Ciscoは2026年11月に悪用を確認、JPCERT/CCは国内で多数稼働していることを確認している。回避策はなく、12月修正版への更新と侵害調査を行うこと。CISAの対応目安は本日2026-12-19の不具合です。ASA／FTD各対象系列（SSL VPN／IKEv2有効構成） が影響を受けます。修正版は 12月修正版へ更新。回避策なし です。",
-      "url": "https://www.ipa.go.jp/security/security-alert/index.html"
-    },
-    {
-      "cve": "CVE-2026-151070",
-      "sev": "緊急",
-      "product": "PHP（mysqlnd）",
-      "vendor": "PHP",
-      "category": "言語基盤",
-      "type": "IPAが2026-12-18にPHPの脆弱性対策情報（2026年12月）を公表したことが新しい情報。PHP 12月リリースで15件（Critical 5件）に対処し、本件はMySQL接続文字コードgb18030の場合のSQLインジェクション。8.2.37／8.3.38／8.4.29／8.5.14／8.6.1へ更新し再起動すること。8.1以前は修正なし、8.2系のサポートは2026-12-31終了予定。実悪用は確認できず",
-      "cvss": "9.3",
-      "cvssNote": "CVSS v4.0",
-      "exploit": "悪用は確認できず、KEV未掲載",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：PHPセキュリティリリース・IPA公表に悪用・攻撃コードの記載なし（範囲：ベンダー公式・IPA・KEV）",
-      "verify": "一次情報で確認（IPA公表一覧。詳細は二次情報）",
-      "kev": "",
-      "deadline": "",
-      "route": "IPA",
-      "os": "OS非依存 / 未確認",
-      "affected": "8.2.37／8.3.38／8.4.29／8.5.14／8.6.1未満。8.1以前は修正なし",
-      "fixed": "8.2.37／8.3.38／8.4.29／8.5.14／8.6.1",
-      "action": "PHP（mysqlnd）を修正版（8.2.37／8.3.38／8.4.29／8.5.14／8.6.1）へ更新",
-      "overview": "IPAが2026-12-18にPHPの脆弱性対策情報（2026年12月）を公表したことが新しい情報。PHP 12月リリースで15件（Critical 5件）に対処し、本件はMySQL接続文字コードgb18030の場合のSQLインジェクション。8.2.37／8.3.38／8.4.29／8.5.14／8.6.1へ更新し再起動すること。8.1以前は修正なし、8.2系のサポートは2026-12-31終了予定。実悪用は確認できずの不具合です。8.2.37／8.3.38／8.4.29／8.5.14／8.6.1未満。8.1以前は修正なし が影響を受けます。修正版は 8.2.37／8.3.38／8.4.29／8.5.14／8.6.1 です。",
-      "url": "https://www.ipa.go.jp/security/security-alert/index.html"
-    }
-  ],
-  "actions": [
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "JPRS／セコムトラスト／UPKI証明書の失効日を迎えたため、全配備先（Webサーバー、LB、WAF、CDN、オリジン、Ingress等）で新証明書が提示され証明書エラーが出ていないことを確認し、未入れ替え分は直ちに入れ替える（情シス／サイト保守）",
-      "owner": "情シス／サイト保守 ・ 対象: JPRS／セコムトラスト／UPKI証明書の失効日を迎えたため、全配備先（Webサ"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "Mitel MiCollabを10.3 HF1（10.3.0.105）／MiVB SVIをR2.1.0.9-06以降へ更新し、侵害調査を行う（CVE-2026-146868ほか8件、実悪用確認、KEV追加、CISAの対応目安12/21）。外部公開中の機器を最優先とする（ネットワーク／情シス）",
-      "owner": "ネットワーク／情シス ・ 対象: Mitel MiCollabを10.3 HF1（10.3.0.105）／MiVB"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "Node.js 26系の利用有無とバージョンを確認し、26.15.1へ更新して全プロセスを再起動する（CVE-2026-143945、JPCERT注意喚起、国内多数稼働）。コンテナイメージも作り直す。22・24系は対象外（Web管理者）",
-      "owner": "Web管理者 ・ 対象: Node.js 26系の利用有無とバージョンを確認し、26.15.1へ更新して全"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "ServiceNow AI Platform自己ホスト型はKB3241765の修正パッチへ更新し、侵害の有無を確認する（CVE-2026-138442、限定的悪用検知）。ホスト型は更新適用の確認を行う（業務基盤管理者）",
-      "owner": "業務基盤管理者 ・ 対象: ServiceNow AI Platform自己ホスト型はKB3241765の修"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "Acronis Backup plugin for cPanel & WHMを1.9.3.1039以降へ更新する（CVE-2026-152079／152070、実悪用確認、KEV追加）。1.9.4は1.9.3へダウングレードし、保護プラン・バックアップオプションの不審な変更を確認する（サーバ管理者）",
-      "owner": "サーバ管理者 ・ 対象: Acronis Backup plugin for cPanel & WHMを1"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "Cisco Secure Firewall ASA／FTDを12月修正版へ更新し侵害調査を行う（CVE-2026-131524、IPA公表12/18、CISAの対応目安は本日12/19）。PHPは8.2.37／8.3.38／8.4.29／8.5.14／8.6.1へ更新し再起動する（ネットワーク／Web管理者）",
-      "owner": "ネットワーク／Web管理者 ・ 対象: Cisco Secure Firewall ASA／FTDを12月修正版へ更新し"
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "ファミマネットワークプリント、マイナポイント第2弾、Yotpo利用EC、アステリアClick／Platio Canvas、Japany等を名乗る便乗連絡に警戒し、パスワード再利用がある場合は変更する。アステリア利用企業はAPIキーと二段階認証用リカバリーコードの再発行を確認する（全社員／契約担当）",
-      "owner": "全社員／契約担当 ・ 対象: ファミマネットワークプリント、マイナポイント第2弾、Yotpo利用EC、アステリ"
-    },
-    {
-      "deadline": "2026-12-21まで",
-      "today": false,
-      "text": "Mitel分KEVのCISA対応目安12/21までに更新を完了する。Barracuda、PingAM、Drupal分（目安12/20）も未完了分を週末中に完了させる（情シス）",
-      "owner": "情シス ・ 対象: Mitel分KEVのCISA対応目安12/21までに更新を完了する。Barrac"
-    },
-    {
-      "deadline": "継続",
-      "today": false,
-      "text": "Chrome P-256期限対応（期限2027-03-15）：自社サイトの証明書チェーンを確認し、CA・ホスティング事業者に移行計画を確認する（サイト保守）",
-      "owner": "サイト保守 ・ 対象: Chrome P-256期限対応（期限2027-03-15）：自社サイトの証明書"
-    }
-  ],
-  "incidents": [
-    {
-      "title": "ファミリーマート／シャープマーケティングジャパン（ファミマネットワークプリント）",
-      "date": "2026-12-18 公表",
-      "count": "最大365,303件",
-      "method": "スマホアプリへの第三者の不正アクセス。12/16に異常アクセスを検知し、12/17にアプリサービスを緊急停止",
-      "impact": "2026-11-30〜12-16にアップロードされた印刷番号とプレビュー用サムネイル画像（複数ページは1ページ目のみ）最大365,303件が漏えいした可能性。氏名・住所・電話・メール・カード情報は取得・保持していない。二次被害は未確認",
-      "note": "小売 ・ 報道で確認（公式発表の報道）",
-      "url": "",
-      "ask": "「ファミリーマート／シャープマーケティングジャパン」について、自社で気をつけることは？"
-    },
-    {
-      "title": "キャッシュレス推進協議会（マイナポイント第2弾事務局）",
-      "date": "2026-12-18 公表",
-      "count": "57,795件ほか",
-      "method": "事業ポータルへの不正アクセス。12/08検知、12/09に総務省へ連絡。権限設定の不備を悪用して管理者権限を取得したとされる（二次情報）",
-      "impact": "コールセンター問い合わせ記録57,795件、再申込申請5,929件、決済事業者・自治体担当者等の情報が漏えい。個人情報を含む可能性があるファイル163,808件と決済サービスID最大74,472件も取得された可能性（二次情報）。マイナンバー・暗証番号は含まれない",
-      "note": "公的事業 ・ 報道で確認（総務省発表の報道）",
-      "url": "",
-      "ask": "「キャッシュレス推進協議会」について、自社で気をつけることは？"
-    },
-    {
-      "title": "フローバル（配管部品・Yotpo経由）",
-      "date": "2026-12-18 公表",
-      "count": "82,653件",
-      "method": "利用する商品レビューサービスYotpoの提供元システムへの不正アクセス。12/17に国内販売代理店から報告",
-      "impact": "ECサービス「配管部品」利用者のメールアドレス82,653件等が漏えいした可能性が高い。実際の注文番号・注文内容を記載した不審メールへの注意が呼びかけられている",
-      "note": "EC ・ 二次情報で確認（公式発表の引用）",
-      "url": "",
-      "ask": "「フローバル」について、自社で気をつけることは？"
-    },
-    {
-      "title": "アステリア（Platio Canvas／Click）",
-      "date": "2026-12-18 公表",
-      "count": "35,940件（Click）",
-      "method": "Platio CanvasとClickで2026-12-17に第三者の不正アクセス。契約管理システムの事案（12/08公表）とは別の新たな侵害",
-      "impact": "Click 35,940件、Platio Canvas 231件のメールアドレス・ユーザー名・会社名・ハッシュ化パスワード・二段階認証用リカバリーコードが漏えい。外部サービス用APIキーも対象（件数は公式資料間で差異あり）。12/08事案のQ&A件数も更新された",
-      "note": "SaaS ・ 二次情報で確認（公式発表の引用）",
-      "url": "",
-      "ask": "「アステリア」について、自社で気をつけることは？"
-    },
-    {
-      "title": "明光キャリアパートナーズ（Japany）",
-      "date": "2026-12-18 公表",
-      "count": "最大30,085名",
-      "method": "日本語学習ツールJapanyのWebサーバーへ2026-12-09〜10頃に不正アクセス。ソフトウェア脆弱性の悪用と推定。12/11に不審ファイルを確認しサーバー停止・隔離",
-      "impact": "登録者最大30,085名（無効アカウント含む）の氏名・メール・学習計画・進捗・履歴・所属・ログインID・ハッシュ化パスワードが漏えいした可能性。外部送信の痕跡は現時点で未確認",
-      "note": "教育 ・ 二次情報で確認（適時開示・公式お知らせの引用）",
-      "url": "",
-      "ask": "「明光キャリアパートナーズ」について、自社で気をつけることは？"
-    },
-    {
-      "title": "KDDI（KDDI SUMMIT・eventos経由）",
-      "date": "2026-12-18 公表",
-      "count": "最大12,887件",
-      "method": "イベント参加者管理サービスeventos経由の漏えい",
-      "impact": "KDDI SUMMIT 2026参加者の一部最大12,887件（企業名・部署名・氏名・電話・メール）。パスワードは漏えいしておらず決済情報は取得していない。アンケート回答・視聴履歴も可能性",
-      "note": "通信 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「KDDI」について、自社で気をつけることは？"
-    },
-    {
-      "title": "介護労働安定センター／厚生労働省（申込システム・リザエン）",
-      "date": "2026-12-18 公表",
-      "count": "最大21,943件",
-      "method": "講習申込システム（リザエン）への不正アクセス。予約システムは12/14から停止",
-      "impact": "最大21,943件が漏えいした可能性。厚生労働省は委託事業の講習受講申込者992名分の漏えいを確認と公表（21,943件との関係は公式に未確認）",
-      "note": "公的事業 ・ 二次情報で確認（公式発表の引用）",
-      "url": "",
-      "ask": "「介護労働安定センター／厚生労働省」について、自社で気をつけることは？"
-    },
-    {
-      "title": "ジモティー",
-      "date": "2026-12-18 公表",
-      "count": "最大9,351名",
-      "method": "本人確認機能と新着通知の検索条件保存機能の不備により第三者が情報を読み出せる状態だった",
-      "impact": "最大9,351名分のニックネームが漏えい。検索条件約2,000件も読み出され、連絡先等を含む約400件が対象。カード・口座・パスワード・本人確認書類画像は流出していない",
-      "note": "サービス ・ 二次情報で確認",
-      "url": "",
-      "ask": "「ジモティー」について、自社で気をつけることは？"
-    },
-    {
-      "title": "エムスリー（海外子会社・医師パネル市場調査）",
-      "date": "2026-12-18 公表",
-      "count": "件数未確定",
-      "method": "英国・米国等の連結子会社群のシステムへ第三者の不正アクセス。12/16把握、外部ネットワークから遮断しサービス一時停止",
-      "impact": "市場調査協力者の個人情報を含むデータの一部が外部に漏えいしたことを確認。謝礼の振込先口座や健康に関する機微情報が含まれる可能性。対象人数・範囲は未確定。謝礼用オンラインギフトカードで最大1億円規模の被害。本体システムへの不正アクセスは未確認",
-      "note": "医療・調査 ・ 報道で確認（公式発表の報道）",
-      "url": "",
-      "ask": "「エムスリー」について、自社で気をつけることは？"
-    },
-    {
-      "title": "YOLO JAPAN",
-      "date": "2026-12-18 公表",
-      "count": "件数未確定（明細20,986件等）",
-      "method": "行列ラボのエラー画面に認証情報を含む設定情報が表示される不具合を悪用され、顧客管理システムへ不正アクセス。YOLO BRIDGEでも別経路の不正アクセスがありサービス停止",
-      "impact": "取引先担当者最大888名分、請求書明細20,986件等が取得された可能性。会員データベース（登録者約46万人）自体への到達は未確認",
-      "note": "サービス ・ 一次情報で確認（公式発表）",
-      "url": "",
-      "ask": "「YOLO JAPAN」について、自社で気をつけることは？"
-    }
-  ],
-  "incidentsNote": "対象期間：主に2026-12-18公表分。件数は各社公表値で、重複・延べを含む。エムスリー・YOLO JAPANは件数未確定のため合計に含めない",
-  "vendors": [
-    {
-      "name": "JPRS／セコムトラストシステムズ（STS）",
-      "status": "更新あり（本日12/19失効・最終掲載）",
-      "hasUpdate": true,
-      "body": "STS運用CA証明書（JPRS・セコムパスポート・UPKI等、約14万枚）は本日2026-12-19に失効する（JPRSは0:00から順次）。未入れ替えのサイト・APIでは証明書エラーが発生し得るため、全配備先（Webサーバー、LB、WAF、CDN、オリジン、Ingress等）で新証明書が提示されていることを本日中に確認し、エラーが出ている場合は直ちに入れ替える。期間限定登録のため本号を最終掲載とする。本日中に全配備先確認・未対応分の入れ替え",
-      "meta": "Tier 期限対応 ・ X引用: 確認なし",
-      "url": "",
-      "ask": "「JPRS／セコムトラストシステムズ（STS）」の今日の更新について教えて"
-    },
-    {
-      "name": "Cisco",
-      "status": "更新あり（IPA公表12/18）",
-      "hasUpdate": true,
-      "body": "ASA／FTD CVE-2026-131524についてIPAが12/18に脆弱性対策情報を公表した。12月修正版への更新と侵害調査を行う。CISAの対応目安は本日12/19。詳細は脆弱性マスター参照。本日中（CISAの対応目安12/19）",
-      "meta": "Tier Tier 1 ・ X引用: 確認なし",
-      "url": "",
-      "ask": "「Cisco」の今日の更新について教えて"
-    },
-    {
-      "name": "Google",
-      "status": "更新あり（期限対応継続）",
-      "hasUpdate": true,
-      "body": "Chrome証明書チェーンのポスト量子移行期限2027-03-15（ECDSA P-256信頼停止）への対応は継続。本日の新規公式更新は確認できず。継続",
-      "meta": "Tier Tier 1 ・ X引用: 確認なし",
-      "url": "",
-      "ask": "「Google」の今日の更新について教えて"
-    },
-    {
-      "name": "Synology / QNAP / バッファロー / アイ・オー・データ / ヤマハ 等（Tier 1 一括）",
-      "status": "新規なし・継続注意",
-      "hasUpdate": false,
-      "body": "本日の新規公式更新は確認できず。継続して各ベンダーの公式アドバイザリを確認してください。",
-      "meta": "Tier 1 ・ X引用: 確認なし",
-      "url": null,
-      "ask": null
-    }
-  ],
-  "ipa": [
-    {
-      "category": "注意喚起",
-      "date": "2026-12-18",
-      "dedup": "→ 続報→脆弱性マスター CVE-2026-131524 参照",
-      "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について（CVE-2026-131524）",
-      "body": "IPAが12/18に公表。脆弱性マスター掲載のため参照のみ。",
-      "url": "https://www.ipa.go.jp/security/security-alert/index.html",
-      "ask": "「Cisco Secure Firewall ASAおよびCi」について、要点を教えて"
-    },
-    {
-      "category": "注意喚起",
-      "date": "2026-12-18",
-      "dedup": "→ 続報→脆弱性マスター CVE-2026-151070 参照",
-      "title": "PHPの脆弱性対策について（2026年12月）",
-      "body": "IPAが12/18に公表。8.2.37〜8.6.1の適用を呼びかけ。脆弱性マスター掲載のため参照のみ。",
-      "url": "https://www.ipa.go.jp/security/security-alert/index.html",
-      "ask": "「PHPの脆弱性対策について」について、要点を教えて"
-    },
-    {
-      "category": "JPCERT",
-      "date": "2026-12-18",
-      "dedup": "→ 新規→脆弱性マスター CVE-2026-143945 参照",
-      "title": "Node.jsの脆弱性（CVE-2026-143945）に関する注意喚起",
-      "body": "JPCERT/CCが12/18に注意喚起を公表。国内で影響を受ける可能性のあるサービスが多数稼働していると確認。脆弱性マスター掲載のため参照のみ。",
-      "url": "https://mihata.jp/column/nodejs-vulnerability-cve-2026-143945",
-      "ask": "「Node.jsの脆弱性に関する注意喚起」について、要点を教えて"
-    },
-    {
-      "category": "SCS評価制度",
-      "date": "2026-12-19",
-      "dedup": "→ 更新なし",
-      "title": "SCS評価制度：本日更新なし",
-      "body": "評価機関等の公表は2026年12月下旬予定、登録申請の手引は12月末頃公表予定、★3・★4登録申請受付は2027年3月開始予定。本日の新規更新は確認できず。",
-      "url": "https://www.ipa.go.jp/security/scs/details.html",
-      "ask": "「SCS評価制度：本日更新なし」について、要点を教えて"
-    }
-  ],
-  "social": {
-    "note": "Instagram の検索は承認済みクエリ4件で検索のみ実施（投稿はしません）。X は API 未接続のため、X引用は二次情報のみを確認しています。海外動向は2026-12-19 ダッシュボード収集分です。",
-    "overseasLabel": "海外動向: ",
-    "overseas": "CISA KEV 12/18の新規追加10件（CVE-2026-146868ほか、CISAが2026-12-18にKEVへ10件（Mitel MiCollab／MiVoice 8件、Acronis Backup 2件）を追加し、いずれも脆弱性マスターに個別掲載した。Mitel分のCISAの対応目安は2026-12-21、Acronis分は2027-01-01。）／ ServiceNow AI Platformの限定的悪用（CVE-2026-138442、修正前に限定的な悪用が検知されたとCVEレコードに記載。アドバイザリ本文と食い違いがあるため悪用前提で対応する。詳細は脆弱性マスター参照。）／ Node.js 26 JSON.parse()の脆弱性（CVE-2026-143945、V8のメモリ破損により認証なしでプロセス停止・条件によりコード実行が可能。JPCERT/CCが国内多数稼働を確認。詳細は脆弱性マスター参照。）／ Acronis Backup Plesk拡張の更新（CVE-2026-152080ほか、Plesk向け拡張でも高深刻度4件を修正したビルド1.8.13.666が公開されたと二次情報。悪用は報告されていない。cPanel向けとは別製品のため対象確認を分けること。）",
-    "searchLabel": "本日の検索状況: ",
-    "searchStatus": "Instagram ソーシャルサーチで2件検出（検証状態はいずれも「SNS投稿・未確認」）。X は未接続、X引用は 本日はTier 1ベンダー・新規CVEに関するX引用を確認できず（X引用・二次情報）",
-    "items": [
-      {
-        "title": "Threads投稿（専門家アカウント、2026-12-18）",
-        "status": "Instagram",
-        "body": "Barracuda Email Security Gateway CVE-2026-151754（CVSS 9.2）の緊急告知。検証状態：SNS投稿・未確認（事実は前日号で裏取り済み）",
-        "url": "https://www.threads.com/@cybernote_sec/post/DhEvWN6jCpt"
-      },
-      {
-        "title": "The Hacker News（Instagram、2026-12-18）",
-        "status": "Instagram",
-        "body": "ServiceNow AI Platformの脆弱性を紹介。検証状態：SNS投稿・未確認（事実は二次情報で裏取りし脆弱性マスターに掲載）",
-        "url": "https://www.instagram.com/p/DhFacubPOfn/"
-      }
-    ]
-  },
-  "notes": "※ 漏えい件数合計は本日掲載の国内事案10件のうち件数公表分の合計 約615,957件（キャッシュレス推進協議会は問い合わせ記録のみ、アステリアはClick分のみ算入。エムスリー・YOLO JAPANは件数未確定のため含めない）。KEV関連11件は本日掲載分で、CISAは12/18にKEVへ10件を追加。期限対応：JPRS／セコムトラスト証明書は本日2026-12-19失効（最終掲載）、Chrome P-256期限2027-03-15。現実度バッジは正式採用。",
-  "sources": [
-    {
-      "label": "Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）（CVE-2026-146868）",
-      "url": "https://eastbaycyber.com/kev/added/2026-12-18/"
-    },
-    {
-      "label": "Node.js 26 JSON.parse() メモリ破損（JPCERT注意喚起）（CVE-2026-143945）",
-      "url": "https://mihata.jp/column/nodejs-vulnerability-cve-2026-143945"
-    },
-    {
-      "label": "ServiceNow AI Platform サンドボックス回避（限定的悪用検知）（CVE-2026-138442）",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-      "label": "Cisco Secure Firewall ASA／FTD（CVE-2026-131524）",
-      "url": "https://www.ipa.go.jp/security/security-alert/index.html"
-    },
-    {
-      "label": "SCS評価制度：本日更新なし",
-      "url": "https://www.ipa.go.jp/security/scs/details.html"
-    }
-  ],
-  "qaRules": [
-    {
-      "keys": [
-        "一番危ない",
-        "いちばん危ない",
-        "最優先",
-        "まず何を",
-        "今日の要点",
-        "top5",
-        "TOP5"
-      ],
-      "answer": "今日一番危ないのは Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）（CVE-2026-146868 ・ CVSS 9.9 (v3) ・ 悪用確認済み（KEV 12/18追加、CISAの対応目安12/21））だよ。認証済み攻撃者が細工したファイルをアップロードしWebサーバーの文脈で任意コードを実行できる。Mitelは8件の実悪用を確認、CISAが12/18にKEVへ追加した。まずやることは MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新＋侵害調査。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #1",
-        "Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）",
-        "CVE-2026-146868"
-      ],
-      "answer": "認証済み攻撃者が細工したファイルをアップロードしWebサーバーの文脈で任意コードを実行できる。Mitelは8件の実悪用を確認、CISAが12/18にKEVへ追加した。対策は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新＋侵害調査。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #1",
-        "Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）"
-      ]
-    },
-    {
-      "keys": [
-        "Node.js 26 JSON.parse() メモリ破損（JPCERT注意喚起）",
-        "CVE-2026-143945"
-      ],
-      "answer": "不正なJSONを認証なしで送ることでプロセス停止、条件により任意コード実行が可能。攻撃コードは非公開でチームが再現、実悪用は未確認。22・24系は影響なし。対策は 26.15.1へ更新し全プロセス再起動。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #2",
-        "Node.js 26 JSON.parse() メモリ破損（JPCERT注意喚起）"
-      ]
-    },
-    {
-      "keys": [
-        "ServiceNow AI Platform サンドボックス回避（限定的悪用検知）",
-        "CVE-2026-138442"
-      ],
-      "answer": "未認証で任意コードを実行できる。CVEレコードでは修正前に限定的な悪用を検知したとされる一方、アドバイザリ本文とは食い違いがある。対策は 自己ホスト型は修正パッチへ更新＋侵害確認。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #3",
-        "ServiceNow AI Platform サンドボックス回避（限定的悪用検知）"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab AWV コマンドインジェクション（実悪用）",
-        "CVE-2026-146888"
-      ],
-      "answer": "会議IDを知る未認証の遠隔攻撃者が任意のシステムコマンドを実行できる。Mitel実悪用8件の1つで、KEV追加済み。対策は MiCollab 10.3 HF1へ更新＋侵害調査。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #4",
-        "Mitel MiCollab AWV コマンドインジェクション（実悪用）"
-      ]
-    },
-    {
-      "keys": [
-        "Acronis Backup cPanel OSコマンドインジェクション（実悪用）",
-        "CVE-2026-152079"
-      ],
-      "answer": "低権限アカウントからローカル権限昇格が可能。Acronisは限定的・標的型の実悪用を検知、CISAが12/18にKEVへ追加した。対策は 1.9.3.1039以降へ更新（1.9.4はダウングレード）。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #5",
-        "Acronis Backup cPanel OSコマンドインジェクション（実悪用）"
-      ]
-    },
-    {
-      "keys": [
-        "KEV",
-        "期限",
-        "対応期限",
-        "けーぶ"
-      ],
-      "answer": "KEVに載っているのは CVE-2026-146868（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-146888（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-152079（KEV掲載（2026-12-18追加）／CISAの対応目安 2027-01-01）、CVE-2026-152070（KEV掲載（2026-12-18追加）／CISAの対応目安 2027-01-01）、CVE-2026-155112（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-155111（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-155117（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-146857（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-146859（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-146879（KEV掲載（2026-12-18追加）／CISAの対応目安 2026-12-21）、CVE-2026-131524（KEV掲載（2026-12-16追加）／CISAの対応目安 2026-12-19） だよ。期限が近いものから片付けよう。",
-      "grounds": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "keys": [
-        "漏えい",
-        "情報漏えい",
-        "国内",
-        "事案"
-      ],
-      "answer": "国内では ファミリーマート／シャープマーケティングジャパン（ファミマネットワークプリント）（最大365,303件）など 10件の事案が公表されているよ。漏えい合計は 約615,957件 だよ。",
-      "grounds": [
-        "国内事案"
-      ]
-    },
-    {
-      "keys": [
-        "JPRS／セコムトラストシステムズ（STS）"
-      ],
-      "answer": "JPRS／セコムトラストシステムズ（STS）の今日の更新は STS運用CA証明書（JPRS・セコムパスポート・UPKI等、約14万枚）は本日2026-12-19に失効する（JPRSは0:00から順次）。未入れ替えのサイト・APIでは証明書エラーが発生し得るため、全配備先（Webサーバー、LB、WAF、CDN、オリジン、Ingress等）で新証明書が提示されていることを本日中に確認し、エラーが出ている場合は直ちに入れ替える。期間限定登録のため本号を最終掲載とする。本日中に全配備先確認・未対応分の入れ替え だよ。",
-      "grounds": [
-        "JPRS／セコムトラストシステムズ（STS）"
-      ]
-    },
-    {
-      "keys": [
-        "Cisco"
-      ],
-      "answer": "Ciscoの今日の更新は ASA／FTD CVE-2026-131524についてIPAが12/18に脆弱性対策情報を公表した。12月修正版への更新と侵害調査を行う。CISAの対応目安は本日12/19。詳細は脆弱性マスター参照。本日中（CISAの対応目安12/19） だよ。",
-      "grounds": [
-        "Cisco"
-      ]
-    },
-    {
-      "keys": [
-        "Google"
-      ],
-      "answer": "Googleの今日の更新は Chrome証明書チェーンのポスト量子移行期限2027-03-15（ECDSA P-256信頼停止）への対応は継続。本日の新規公式更新は確認できず。継続 だよ。",
-      "grounds": [
-        "Google"
-      ]
-    },
-    {
-      "keys": [
-        "Acronis Backup plugin for cPanel & WHM",
-        "CVE-2026-152070"
-      ],
-      "answer": "Acronis Backup plugin for cPanel & WHMシステムログ収集における不適切な認可によるローカル権限昇格。Acronisは限定的・標的型の実悪用を検知したと発表（SEC-12765、2026-12-17公表）。対象はビルド1.9.3.1039未満。1.9.3は1.9.3.1039（HF5）以降へ、1.9.4は修正版準備中のため1.9.3へダウングレードする。CISAが12/18にKEVへ追加したの不具合です。ビルド1.9.3.1039未満（1.9.4含む） が影響を受けます。修正版は 1.9.3.1039（HF5）以降。1.9.4は1.9.3へダウングレード です。だよ。対策は Acronis Backup plugin for cPanel & WHMを修正版（1.9.3.1039（HF5）以降。1.9.4は1.9.3へダウングレード）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-152070",
-        "Acronis Backup plugin for cPanel & WHM"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab／MiVoice Business",
-        "CVE-2026-155112"
-      ],
-      "answer": "Mitel MiCollab／MiVoice BusinessAWVの認証済みOSコマンドインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。だよ。対策は Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155112",
-        "Mitel MiCollab／MiVoice Business"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab／MiVoice Business",
-        "CVE-2026-155111"
-      ],
-      "answer": "Mitel MiCollab／MiVoice BusinessMiCollabの脆弱性（詳細はMISA-2026-0015参照）。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。だよ。対策は Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155111",
-        "Mitel MiCollab／MiVoice Business"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab／MiVoice Business",
-        "CVE-2026-155117"
-      ],
-      "answer": "Mitel MiCollab／MiVoice BusinessMiCollabの信頼できない検索パスによる権限昇格。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。だよ。対策は Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155117",
-        "Mitel MiCollab／MiVoice Business"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab／MiVoice Business",
-        "CVE-2026-146857"
-      ],
-      "answer": "Mitel MiCollab／MiVoice BusinessAWVの管理者認証済みSQLインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。だよ。対策は Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-146857",
-        "Mitel MiCollab／MiVoice Business"
-      ]
-    },
-    {
-      "keys": [
-        "Mitel MiCollab／MiVoice Business",
-        "CVE-2026-146859"
-      ],
-      "answer": "Mitel MiCollab／MiVoice BusinessAWVの管理者認証済みOSコマンドインジェクション。 MitelはアドバイザリMISA-2026-0015 Rev.3.0（2026-12-17）で本件を含む8件の実悪用を確認したと発表し、CISAが2026-12-18にKEVへ追加した。対象はMiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前（本件の製品範囲は概要参照）。MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降へ更新し、侵害調査を行うことの不具合です。MiCollab 10.3.0.18以前、MiVB SVI R2.1.0.9-5以前 が影響を受けます。修正版は MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降 です。だよ。対策は Mitel MiCollab／MiVoice Businessを修正版（MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-06以降）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-146859",
-        "Mitel MiCollab／MiVoice Business"
-      ]
-    },
-    {
-      "keys": [
-        "Cisco Secure Firewall ASA／FTD",
-        "CVE-2026-131524"
-      ],
-      "answer": "Cisco Secure Firewall ASA／FTDIPAが2026-12-18に本件の脆弱性対策情報を公表したことが新しい情報。SSL VPNまたはIKEv2 Remote Access VPN有効時に未認証でroot権限の任意コード実行が可能で、Ciscoは2026年11月に悪用を確認、JPCERT/CCは国内で多数稼働していることを確認している。回避策はなく、12月修正版への更新と侵害調査を行うこと。CISAの対応目安は本日2026-12-19の不具合です。ASA／FTD各対象系列（SSL VPN／IKEv2有効構成） が影響を受けます。修正版は 12月修正版へ更新。回避策なし です。だよ。対策は Cisco Secure Firewall ASA／FTDを修正版（12月修正版へ更新。回避策なし）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-131524",
-        "Cisco Secure Firewall ASA／FTD"
-      ]
-    },
-    {
-      "keys": [
-        "PHP（mysqlnd）",
-        "CVE-2026-151070"
-      ],
-      "answer": "PHP（mysqlnd）IPAが2026-12-18にPHPの脆弱性対策情報（2026年12月）を公表したことが新しい情報。PHP 12月リリースで15件（Critical 5件）に対処し、本件はMySQL接続文字コードgb18030の場合のSQLインジェクション。8.2.37／8.3.38／8.4.29／8.5.14／8.6.1へ更新し再起動すること。8.1以前は修正なし、8.2系のサポートは2026-12-31終了予定。実悪用は確認できずの不具合です。8.2.37／8.3.38／8.4.29／8.5.14／8.6.1未満。8.1以前は修正なし が影響を受けます。修正版は 8.2.37／8.3.38／8.4.29／8.5.14／8.6.1 です。だよ。対策は PHP（mysqlnd）を修正版（8.2.37／8.3.38／8.4.29／8.5.14／8.6.1）へ更新だよ。",
-      "grounds": [
-        "CVE-2026-151070",
-        "PHP（mysqlnd）"
-      ]
-    },
-    {
-      "keys": [
-        "天気",
-        "予報",
-        "嵐"
-      ],
-      "answer": "今日のサイバー天気は「大雨」だよ。緊急 6 ・ 高 7 ・ KEV 11。国内は 10件、漏えいは 約615,957件 だよ。",
-      "grounds": [
-        "今日のサイバー天気",
-        "本日の指標"
-      ]
-    },
-    {
-      "keys": [
-        "対策",
-        "やること",
-        "アクション"
-      ],
-      "answer": "今日やることは JPRS／セコムトラスト／UPKI証明書の失効日を迎えたため、全配備先（Webサーバー、LB、WAF、CDN、オリジン、Ingress等）で新証明書が提示され証明書エラーが出ていないことを確認し、未入れ替え分は直ちに入れ替える（情シス／サイト保守）、Mitel MiCollabを10.3 HF1（10.3.0.105）／MiVB SVIをR2.1.0.9-06以降へ更新し、侵害調査を行う（CVE-2026-146868ほか8件、実悪用確認、KEV追加、CISAの対応目安12/21）。外部公開中の機器を最優先とする（ネットワーク／情シス）、Node.js 26系の利用有無とバージョンを確認し、26.15.1へ更新して全プロセスを再起動する（CVE-2026-143945、JPCERT注意喚起、国内多数稼働）。コンテナイメージも作り直す。22・24系は対象外（Web管理者） だよ。",
-      "grounds": [
-        "実施すべき対策",
-        "本日のアクション"
-      ]
-    },
-    {
-      "keys": [
-        "ipa",
-        "IPA",
-        "scs"
-      ],
-      "answer": "IPAの今日の掲載は Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について（CVE-2026-131524）、PHPの脆弱性対策について（2026年12月）、Node.jsの脆弱性（CVE-2026-143945）に関する注意喚起、SCS評価制度：本日更新なし だよ。",
-      "grounds": [
-        "IPA・SCS評価制度"
-      ]
-    },
-    {
-      "keys": [
-        "instagram",
-        "Instagram",
-        "SNS"
-      ],
-      "answer": "Instagram の検索で 2件検出したよ。内容は未確認として扱うよ。",
-      "grounds": [
-        "海外動向・SNS・Instagram ソーシャルサーチ"
-      ]
-    }
-  ],
-  "qaExamples": [
-    "今日一番危ないのはどれ？まず何をすべき？",
-    "Mitel MiCollab／MiVoice 任意ファイルアップロード（実悪用8件）の脆弱性はどんな内容？",
-    "KEVの期限が近いものはある？"
-  ]
-},
 "2026-12-20": {
   "meta": {
     "dateValue": "2026-12-20",
@@ -8171,10 +7061,894 @@ var REPORT_DATA_BY_DATE = {
     "Movable Type攻撃確認拡大の脆弱性はどんな内容？",
     "KEVの期限が近いものはある？"
   ]
+},
+"2026-12-26": {
+  "meta": {
+    "dateValue": "2026-12-26",
+    "dateLabel": "2026/12/26",
+    "dateOptions": [
+      {
+        "value": "2026-12-26",
+        "label": "2026/12/26"
+      }
+    ],
+    "period": "対象期間: 主に 2026-12-25〜12-26"
+  },
+  "snsTrial": {
+    "date": "2026-12-26",
+    "findings": [
+      {
+        "angle": "印刷管理サーバーという「隠れ境界・管理口」寄りの機器で、年末休暇中に修正版が出る日程と、旧版切り捨て（v24以前は移行必須）まで示す点が、休暇中の当番・更新計画に直結する。公式・メディア（BleepingComputer等、12月24日）でも報じられており既出。",
+        "author": "ScyScan (@scyscan.com)",
+        "posted_at": "2026-12-24",
+        "source": "Bluesky",
+        "summary": "PaperCut NG/MFの修正版は12月28日23:00 UTCに提供予定で、パッチ公開後24〜48時間でボットが武器化するとベンダーが警告している、とする投稿。現行の26.0.7／25.0.14も既に攻撃対象で、v24以前には修正のバックポートが無いとされる。",
+        "uniqueness": "既出",
+        "url": "https://bsky.app/profile/scyscan.com/post/3n5ggyvxwyx2f"
+      },
+      {
+        "angle": "既出の話題だが、「休み前に」という時期の実務角度で、更新できない現場向けの回避策（Data API停止・アクセス制限）を前面に出す点に現場の実感がある。",
+        "author": "AIおいてけぼりゼロ (@aioitekeborizero.bsky.social)",
+        "posted_at": "2026-12-24",
+        "source": "Bluesky",
+        "summary": "Movable Typeについて今月2度目のJPCERT/CC注意喚起で、4件の脆弱性のうち1件は開発元が攻撃を確認済み、修正版は9.3.3／9.0.13／8.8.9（Premiumは2.21等）とする投稿。すぐ更新できない場合はData APIを止め、mt.cgiへのアクセスを絞るよう呼びかける。",
+        "uniqueness": "既出",
+        "url": "https://bsky.app/profile/aioitekeborizero.bsky.social/post/3n5fgh5xd3s27"
+      },
+      {
+        "angle": "「通知が担当者個人の会社メールだけに届く設定だと対応は休み明けになる」「休業前にテスト通知で確かめる」「一人で事業をしていて通知を見られない時間帯の扱い」など、少人数体制の現場の困りごとに落とした角度。IPA等の既出情報の整理であり独自情報ではない。",
+        "author": "Bluesky投稿（個人アカウント・未検証）",
+        "posted_at": "2026-12-24",
+        "source": "Bluesky",
+        "summary": "年末年始のサイバー対策チェックリストの投稿。休業前のバックアップ復元確認、ルーター・VPN機器を含む更新状況と異常通知の宛先確認、休業中の当番・連絡先、仕事始めの確認手順を、IPAの長期休暇対策を引いて整理している。",
+        "uniqueness": "既出",
+        "url": "https://bsky.app/profile/hsi1225.bsky.social/post/3n5fpsbhew62m"
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "icon": "flame",
+      "bg": "var(--critical)",
+      "badge": "5",
+      "label": "TOP5",
+      "sub": "重要アラート",
+      "target": "top5",
+      "ariaLabel": "TOP5（重要アラート）へ移動する"
+    },
+    {
+      "icon": "radar",
+      "bg": "var(--critical)",
+      "badge": "6",
+      "label": "脆弱性",
+      "sub": "緊急 6件",
+      "target": "vulnerabilities",
+      "ariaLabel": "脆弱性（緊急 6件）へ移動する",
+      "sev": "緊急"
+    },
+    {
+      "icon": "shield",
+      "bg": "#7a271a",
+      "badge": "0",
+      "label": "KEV",
+      "sub": "悪用確認済み",
+      "target": "vulnerabilities",
+      "ariaLabel": "KEV（悪用確認済み）へ移動する",
+      "kev": true
+    },
+    {
+      "icon": "bug",
+      "bg": "var(--accent)",
+      "badge": "6",
+      "label": "脆弱性一覧",
+      "sub": "全6件",
+      "target": "vulnerabilities",
+      "ariaLabel": "脆弱性一覧（全6件）へ移動する"
+    },
+    {
+      "icon": "checklist",
+      "bg": "#027a48",
+      "badge": "9",
+      "label": "対策",
+      "sub": "やること一覧",
+      "target": "countermeasures",
+      "ariaLabel": "対策（やること一覧）へ移動する"
+    },
+    {
+      "icon": "pin",
+      "bg": "var(--medium)",
+      "badge": "9",
+      "label": "国内事案",
+      "sub": "9件",
+      "target": "incidents",
+      "ariaLabel": "国内事案（9件）へ移動する"
+    },
+    {
+      "icon": "database",
+      "bg": "#b54708",
+      "badge": null,
+      "label": "漏洩件数",
+      "sub": "最大値単純合計 約187万件",
+      "target": "incidents",
+      "ariaLabel": "漏洩件数（最大値単純合計 約187万件）へ移動する"
+    },
+    {
+      "icon": "building",
+      "bg": "#363f72",
+      "badge": "0",
+      "label": "ベンダー",
+      "sub": "0件更新",
+      "target": "vendor",
+      "ariaLabel": "ベンダー（0件更新）へ移動する"
+    },
+    {
+      "icon": "landmark",
+      "bg": "#363f72",
+      "badge": "4",
+      "label": "IPA・SCS",
+      "sub": "4件掲載",
+      "target": "ipa",
+      "ariaLabel": "IPA・SCS（4件掲載）へ移動する"
+    },
+    {
+      "icon": "instagram",
+      "bg": "#c13584",
+      "badge": null,
+      "label": "Instagram",
+      "sub": "0件検出",
+      "target": "social",
+      "ariaLabel": "Instagram（0件検出）へ移動する"
+    },
+    {
+      "icon": "help",
+      "bg": "#0e7c6b",
+      "badge": null,
+      "label": "質問",
+      "sub": "SARAに聞く",
+      "target": "ask",
+      "ariaLabel": "質問（SARAに聞く）へ移動する"
+    }
+  ],
+  "xStatus": "X: X API未接続のため未確認（X引用は二次情報のみ確認。本日は 確認なし。X投稿URL・拡散状況は未確認／取得不可）",
+  "forecast": {
+    "level": "大雨",
+    "statsLines": [
+      "緊急 6 ・ 高 0 ・ KEV 0",
+      "国内 9 ・ 漏洩 最大値単純合計 約187万件"
+    ],
+    "patterns": [
+      {
+        "topic": "サイバー",
+        "face": "serious",
+        "text": "本日は、印刷管理サーバーPaperCut NG/MFで悪用確認済みのゼロデイ連鎖が公表され、修正版は日本時間12月29日朝の提供予定です。それまではインターネットからの到達遮断と侵害確認が必要です。Argo CDではCVSS 9.9の2件にCVEが採番され、facileManagerではSQLインジェクションも追加で判明しました。国内ではデジタル庁で約30万人、チューリッヒ生命で最大150万件、セカンドストリートでカード情報を含む54,059件の漏えいが公表されました。証明書の延期分は本日が失効期限です。詳しくは各シートをご覧ください。気になることがあれば聞いてね。"
+      },
+      {
+        "topic": "ベンダー",
+        "face": "serious",
+        "text": "ベンダー情報だよ。今日は PaperCut（NG/MF） に公式更新があったよ。悪用確認済みのゼロデイ連鎖。CVE未公表、修正版は12/28 23:00 UTC提供予定、v24以前は移行必須 ほか 2 件のベンダー更新も確認してるよ。"
+      },
+      {
+        "topic": "グルメ",
+        "face": "smile",
+        "text": "今日のグルメニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
+      },
+      {
+        "topic": "ガジェット",
+        "face": "worried",
+        "text": "今日のガジェットニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "rank": 1,
+      "severity": "緊急",
+      "followup": false,
+      "title": "PaperCut NG/MFゼロデイ悪用",
+      "meta": "CVE未割当 ・ 悪用確認済み（開発元公表）",
+      "overview": "印刷管理サーバーPaperCut NG/MFで複数脆弱性の連鎖による標的型攻撃が確認され、現行版も対象。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定で、v24以前は移行必須。それまではインターネット到達を遮断し侵害確認を行うこと。",
+      "reality": "悪用確認済み／根拠：PaperCut公式事前告知（12/24）",
+      "action": "到達遮断＋侵害確認＋更新当番確保。検証：二次情報で確認",
+      "url": "https://securityboulevard.com/2026/12/frequently-asked-questions-about-papercut-ng-mf-zero-day-vulnerabilities/",
+      "ask": "「PaperCut NG/MFゼロデイ悪用」について、まず何をすべき？"
+    },
+    {
+      "rank": 2,
+      "severity": "緊急",
+      "followup": true,
+      "title": "デジタル庁マイナポータル",
+      "meta": "約30万人 ・ 二次被害は未確認",
+      "overview": "【続報】電子申請システムと法人設立ワンストップサービスへの不正アクセスで、申請・中断データ約30万人分（マイナンバー約0.9万人、口座番号約1.1万人含む）が漏えいした可能性が公表された。二次被害は未確認で、復旧は2027年1月のできるだけ早い時期を目指すと説明。",
+      "reality": "-",
+      "action": "便乗連絡に警戒すること。検証：一次情報（デジタル庁）で確認",
+      "url": "https://www.digital.go.jp/press/20261225_01",
+      "ask": "「デジタル庁マイナポータル」について、まず何をすべき？"
+    },
+    {
+      "rank": 3,
+      "severity": "緊急",
+      "followup": false,
+      "title": "チューリッヒ生命",
+      "meta": "最大150万件 ・ 原因・対象者は調査中",
+      "overview": "顧客向け・代理店向けサイトへの不正アクセスで、証券番号・氏名・生年月日等、最大150万件（データ件数）が漏えい。口座・カード・マイナンバー・健康情報は含まれないと説明。両サイト停止中で再開時期未定。",
+      "reality": "-",
+      "action": "便乗連絡に警戒すること。検証：二次情報で確認",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+      "ask": "「チューリッヒ生命」について、まず何をすべき？"
+    },
+    {
+      "rank": 4,
+      "severity": "緊急",
+      "followup": false,
+      "title": "Argo CD",
+      "meta": "CVE-2026-159562ほか ・ CVSS 9.9 (v3) ・ 実悪用未確認（KEV未掲載）",
+      "overview": "repo-server上でコマンドを実行し得るCritical 2件。修正版3.4.19／3.5.13／3.6.7は12/15公開済みだがCVE採番は12/24で、スキャナ検知が遅れた可能性がある。2.x系に修正版はない。",
+      "reality": "技術情報のみ（攻撃コードなし）／根拠：Argo CDアドバイザリとCVEレコード（範囲：ベンダー公式・NVD・KEV）",
+      "action": "更新＋実行バージョン再確認。検証：二次情報で確認",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+      "ask": "「Argo CD」について、まず何をすべき？"
+    },
+    {
+      "rank": 5,
+      "severity": "緊急",
+      "followup": true,
+      "title": "セカンドストリートEC",
+      "meta": "54,059件 ・ 不正利用の有無は未確認",
+      "overview": "【続報】EC注文時に入力されたクレジットカード情報（番号全桁・セキュリティコード含む）と個人情報54,059件が外部送信されていた。注文情報がログに6カ月記録される仕組みが原因と説明。カード再発行費用は同社負担。",
+      "reality": "-",
+      "action": "明細確認と再発行検討。検証：二次情報で確認",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+      "ask": "「セカンドストリートEC」について、まず何をすべき？"
+    }
+  ],
+  "vulns": [
+    {
+      "cve": "未割当",
+      "sev": "緊急",
+      "product": "PaperCut NG/MF",
+      "vendor": "PaperCut",
+      "category": "印刷管理（隠れ境界）",
+      "type": "印刷管理サーバーPaperCut NG/MFで、複数脆弱性を連鎖させた標的型攻撃がインターネット公開サーバーに対して行われていると開発元が12/24に公表した。CVE番号・技術詳細は未公表で、現行の26.0.7／25.0.14も対象。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定で、v24以前には修正が提供されないためv26への移行が必要。それまではインターネットからの到達を遮断し、侵害痕跡を確認すること",
+      "cvss": "未公表",
+      "cvssNote": "",
+      "exploit": "悪用確認済み（開発元公表、KEV未掲載）",
+      "reality": "悪用確認済み／根拠：PaperCut公式事前告知（12/24、二次報道で確認）",
+      "verify": "二次情報で確認（PaperCut告知引用）",
+      "kev": "",
+      "deadline": "",
+      "route": "SNS発見メモ・SNSソーシャルサーチ",
+      "os": "OS非依存 / 未確認",
+      "affected": "26.0.7／25.0.14を含む現行版。v24以前は修正提供なし",
+      "fixed": "26.0.8／25.0.15（12/28 23:00 UTC提供予定）。それまでインターネット到達を遮断、侵害確認",
+      "action": "PaperCut NG/MFを修正版（26.0.8／25.0.15（12/28 23:00 UTC提供予定）。それまでインターネット到達を遮断、侵害確認）へ更新",
+      "overview": "印刷管理サーバーPaperCut NG/MFで、複数脆弱性を連鎖させた標的型攻撃がインターネット公開サーバーに対して行われていると開発元が12/24に公表した。CVE番号・技術詳細は未公表で、現行の26.0.7／25.0.14も対象。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定で、v24以前には修正が提供されないためv26への移行が必要。それまではインターネットからの到達を遮断し、侵害痕跡を確認することの不具合です。26.0.7／25.0.14を含む現行版。v24以前は修正提供なし が影響を受けます。修正版は 26.0.8／25.0.15（12/28 23:00 UTC提供予定）。それまでインターネット到達を遮断、侵害確認 です。",
+      "url": "https://securityboulevard.com/2026/12/frequently-asked-questions-about-papercut-ng-mf-zero-day-vulnerabilities/"
+    },
+    {
+      "cve": "CVE-2026-159562",
+      "sev": "緊急",
+      "product": "Argo CD",
+      "vendor": "Argo Project",
+      "category": "開発基盤",
+      "type": "repo-server（Source Hydrator有効時はcommit-serverも）が、リポジトリにコミットされたシンボリックリンクをクローンの.git配下まで辿るため、リポジトリへ書き込める攻撃者がrepo-server上でコマンドを実行し得る。修正版3.4.19／3.5.13／3.6.7は12/15公開済みだがCVE採番は12/24で、CVE照合型スキャナでは検知が遅れた可能性がある。2.x系に修正版はないため3.x系へ移行すること",
+      "cvss": "9.9",
+      "cvssNote": "CVSS 3.1）／9.4（CVSS 4.0",
+      "exploit": "実悪用未確認（KEV未掲載）",
+      "reality": "技術情報のみ（攻撃コードなし）／根拠：Argo CDアドバイザリGHSA-32j2-vqvw-hj3mとCVEレコードで確認（範囲：ベンダー公式・NVD・KEV）",
+      "verify": "二次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "CVE新着一巡",
+      "os": "OS非依存 / 未確認",
+      "affected": "1.8.0以降で3.4.19／3.5.13／3.6.7未満。2.x系は全版（修正版なし）",
+      "fixed": "3.4.19／3.5.13／3.6.7。2.x系は3.x系へ移行。暫定はsafe.bareRepository=explicit設定、--enable-helm無効化",
+      "action": "更新＋実行バージョン再確認。検証：二次情報で確認",
+      "overview": "repo-server上でコマンドを実行し得るCritical 2件。修正版3.4.19／3.5.13／3.6.7は12/15公開済みだがCVE採番は12/24で、スキャナ検知が遅れた可能性がある。2.x系に修正版はない。",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562"
+    },
+    {
+      "cve": "CVE-2026-159564",
+      "sev": "緊急",
+      "product": "Argo CD",
+      "vendor": "Argo Project",
+      "category": "開発基盤",
+      "type": "KustomizeのHelm有効化オプション（--enable-helm）利用時、applications get権限を持つ認証済みユーザーがHelmリリース名経由でrepo-server上でコマンドを実行し得る引数インジェクション。修正版は3.4.19／3.5.13／3.6.7で、CVE採番は12/24。暫定策は--enable-helmの無効化またはKustomize 5.8.2以降への更新",
+      "cvss": "9.9",
+      "cvssNote": "CVSS 3.1）／9.4（CVSS 4.0",
+      "exploit": "実悪用未確認（KEV未掲載）",
+      "reality": "技術情報のみ（攻撃コードなし）／根拠：Argo CDアドバイザリGHSA-43vj-mr2c-f2gwとCVEレコードで確認（範囲：ベンダー公式・NVD・KEV）",
+      "verify": "二次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "CVE新着一巡",
+      "os": "OS非依存 / 未確認",
+      "affected": "1.8.0以降で3.4.19／3.5.13／3.6.7未満。2.x系は全版（修正版なし）",
+      "fixed": "3.4.19／3.5.13／3.6.7。2.x系は3.x系へ移行。暫定はsafe.bareRepository=explicit設定、--enable-helm無効化",
+      "action": "Argo CDを修正版（3.4.19／3.5.13／3.6.7。2.x系は3.x系へ移行。暫定はsafe.bareRepository=explicit設定、--enable-helm無効化）へ更新",
+      "overview": "KustomizeのHelm有効化オプション（--enable-helm）利用時、applications get権限を持つ認証済みユーザーがHelmリリース名経由でrepo-server上でコマンドを実行し得る引数インジェクション。修正版は3.4.19／3.5.13／3.6.7で、CVE採番は12/24。暫定策は--enable-helmの無効化またはKustomize 5.8.2以降への更新の不具合です。1.8.0以降で3.4.19／3.5.13／3.6.7未満。2.x系は全版（修正版なし） が影響を受けます。修正版は 3.4.19／3.5.13／3.6.7。2.x系は3.x系へ移行。暫定はsafe.bareRepository=explicit設定、--enable-helm無効化 です。",
+      "url": "https://severitydaily.com/argo-cd-cve-2026-159562-cve-2026-159564-repo-server-command-execution-2x-no-patched-version/"
+    },
+    {
+      "cve": "CVE-2026-159443",
+      "sev": "緊急",
+      "product": "facileManager",
+      "vendor": "facileManager",
+      "category": "サーバ管理ツール",
+      "type": "【続報】昨日掲載のCVE-2026-159152（SSH秘密鍵取得）と同じクライアント登録エンドポイントで、認証なしのSQLインジェクションもCVE採番された（12/24）。偽サーバー登録経由でパスワードハッシュやSSH秘密鍵を含むDB全体を読み取り、未承認サーバーの有効化も可能。6.0.11へ更新し、SSH鍵ペア再生成と旧公開鍵の全削除、パスワード変更を行うこと",
+      "cvss": "10.0",
+      "cvssNote": "CVSS 3.1／4.0、VulnCheck CNA）／8.2（GitHub評価",
+      "exploit": "実悪用未確認（KEV未掲載）",
+      "reality": "技術情報のみ（攻撃コードなし）／根拠：GitHubアドバイザリGHSA-5qxh-hgqp-268pとCVEレコードで確認（範囲：ベンダー公式・NVD・KEV）",
+      "verify": "二次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "CVE新着一巡",
+      "os": "OS非依存 / 未確認",
+      "affected": "6.0.11未満（fmDNS／fmFirewall有効時）",
+      "fixed": "6.0.11＋SSH鍵ペア再生成、旧公開鍵の全削除、パスワード変更",
+      "action": "facileManagerを修正版（6.0.11＋SSH鍵ペア再生成、旧公開鍵の全削除、パスワード変更）へ更新",
+      "overview": "【続報】昨日掲載のCVE-2026-159152（SSH秘密鍵取得）と同じクライアント登録エンドポイントで、認証なしのSQLインジェクションもCVE採番された（12/24）。偽サーバー登録経由でパスワードハッシュやSSH秘密鍵を含むDB全体を読み取り、未承認サーバーの有効化も可能。6.0.11へ更新し、SSH鍵ペア再生成と旧公開鍵の全削除、パスワード変更を行うことの不具合です。6.0.11未満（fmDNS／fmFirewall有効時） が影響を受けます。修正版は 6.0.11＋SSH鍵ペア再生成、旧公開鍵の全削除、パスワード変更 です。",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-159443"
+    },
+    {
+      "cve": "CVE-2026-135113",
+      "sev": "緊急",
+      "product": "Samba AD DC",
+      "vendor": "Samba Team",
+      "category": "基盤（AD DC）",
+      "type": "【続報（未掲載分）】12/17公表のSambaセキュリティ更新（15件）で、64ビット版Samba ADドメインコントローラーのLDAPサーバーに認証前ヒープオーバーフローがあり、root権限でコード実行に至り得る。AD DCでないSambaと32ビット環境は対象外。回避策はなく、4.25.4／4.24.11／4.23.15へ更新すること。ファイルサーバー役とAD DC役で深刻度が異なる点に注意",
+      "cvss": "9.8",
+      "cvssNote": "CVSS 3.1、Samba公式",
+      "exploit": "実悪用未確認（KEV未掲載）",
+      "reality": "技術情報のみ（攻撃コードなし）／根拠：Samba公式アドバイザリ（12/17）とCVEレコードで確認（範囲：ベンダー公式・NVD・KEV）",
+      "verify": "二次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "SNSソーシャルサーチ",
+      "os": "OS非依存 / 未確認",
+      "affected": "64ビット版AD DC。4.25.4／4.24.11／4.23.15未満（4.0.0以降）（AD DC）",
+      "fixed": "4.25.4／4.24.11／4.23.15。回避策なし。LDAPポートの到達範囲制限",
+      "action": "Samba AD DCを修正版（4.25.4／4.24.11／4.23.15。回避策なし。LDAPポートの到達範囲制限）へ更新",
+      "overview": "【続報（未掲載分）】12/17公表のSambaセキュリティ更新（15件）で、64ビット版Samba ADドメインコントローラーのLDAPサーバーに認証前ヒープオーバーフローがあり、root権限でコード実行に至り得る。AD DCでないSambaと32ビット環境は対象外。回避策はなく、4.25.4／4.24.11／4.23.15へ更新すること。ファイルサーバー役とAD DC役で深刻度が異なる点に注意の不具合です。64ビット版AD DC。4.25.4／4.24.11／4.23.15未満（4.0.0以降）（AD DC） が影響を受けます。修正版は 4.25.4／4.24.11／4.23.15。回避策なし。LDAPポートの到達範囲制限 です。",
+      "url": "https://forethreat.com/news/samba-cve-2026-125632-cve-2026-135113-dec-2026/"
+    },
+    {
+      "cve": "CVE-2026-113805",
+      "sev": "緊急",
+      "product": "ScanWorkX",
+      "vendor": "Cloud Inventory（Nextworld）",
+      "category": "倉庫管理",
+      "type": "倉庫管理ソフトScanWorkX 7.13.0.1以前（Windows）で、TCP 20001番ポートへの細工したXMLリクエストにより、認証なしにサービスアカウント権限で任意コードを実行し得るデシリアライゼーション脆弱性。あわせてファイル書き込み・ディレクトリ参照の2件（CVE-2026-113806／113807）も公表。修正版番号は未確認のためベンダー告知で確認し、それまでは20001番ポートの到達範囲を制限すること",
+      "cvss": "9.3",
+      "cvssNote": "CVSS 4.0、Rapid7 CNA",
+      "exploit": "実悪用未確認（KEV未掲載）",
+      "reality": "技術情報のみ（攻撃コードなし）／根拠：Rapid7公表とCVEレコードで確認。PoC参照の記載があるが実在は未確認（範囲：ベンダー公式・NVD・KEV）",
+      "verify": "二次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "SNSソーシャルサーチ（セキュリティ対策Lab投稿）",
+      "os": "Windows",
+      "affected": "7.13.0.1以前",
+      "fixed": "修正版番号は未確認（ベンダー告知で確認）。TCP 20001番の到達範囲制限",
+      "action": "ScanWorkXを修正版（修正版番号は未確認（ベンダー告知で確認）。TCP 20001番の到達範囲制限）へ更新",
+      "overview": "倉庫管理ソフトScanWorkX 7.13.0.1以前（Windows）で、TCP 20001番ポートへの細工したXMLリクエストにより、認証なしにサービスアカウント権限で任意コードを実行し得るデシリアライゼーション脆弱性。あわせてファイル書き込み・ディレクトリ参照の2件（CVE-2026-113806／113807）も公表。修正版番号は未確認のためベンダー告知で確認し、それまでは20001番ポートの到達範囲を制限することの不具合です。7.13.0.1以前 が影響を受けます。修正版は 修正版番号は未確認（ベンダー告知で確認）。TCP 20001番の到達範囲制限 です。",
+      "url": "https://cve-security.com/cve/cve-2026-113805"
+    }
+  ],
+  "actions": [
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "PaperCut NG/MFはインターネットからの到達を今すぐ遮断し、侵害痕跡を確認する。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定のため、年末の更新当番と作業枠を確保する。v24以前はv26への移行計画を立てる（情シス／印刷基盤管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "Argo CDは3.4.19／3.5.13／3.6.7へ更新する。CVE採番が12/24のため、12/15の修正版公開時に更新済みか、現在の実行バージョンで再確認する。2.x系は修正版がないため3.x系への移行を計画する（開発基盤管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "facileManagerは6.0.11へ更新し、SSH鍵ペアを再生成して旧公開鍵を全管理対象サーバーから削除する。SQLインジェクション（CVE-2026-159443）も判明したため、パスワード変更とDB内容の露出前提の点検を行う（サーバ管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "Samba ADドメインコントローラーは4.25.4／4.24.11／4.23.15へ更新する（回避策なし）。ScanWorkXはTCP 20001番ポートの到達範囲を制限し、ベンダーの修正版告知を確認する（基盤／倉庫システム管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "チューリッヒ生命・デジタル庁・セカンドストリート等を名乗る便乗連絡に警戒する。セカンドストリートECでカードを使った場合は明細確認と再発行を検討する。マイナンバーだけで本人確認はできないため、求められても応じない（全社員）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "セコムトラストシステムズ発行証明書の延期分は本日12/26が失効期限のため、入れ替え完了を全配備先で最終確認する。e-Taxは12/26 00:00〜10:00停止する（情シス／経理）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今週中",
+      "today": false,
+      "text": "SCS評価制度は登録申請の手引と評価機関等の公表を確認し、2027年3月の★3／★4受付に向けた台帳・証跡の準備範囲を決める（情シス）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "継続",
+      "today": false,
+      "text": "Chrome P-256期限対応（期限2027-03-15）：自社サイトの証明書チェーンを確認し、CA・ホスティング事業者に移行計画を確認する（サイト保守）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "継続",
+      "today": false,
+      "text": "年末年始対策（IPA 12/17公表）：外部公開アプリと外部サービスの棚卸し、保有データの再点検、休暇中の連絡体制を確認する。通知の宛先が個人メールだけになっていないかテスト通知で確かめる（情シス）",
+      "owner": " ・ 対象: "
+    }
+  ],
+  "incidents": [
+    {
+      "title": "チューリッヒ生命（マイページ/Z-Life・Z-Navi）",
+      "date": "2026-12-25 公表",
+      "count": "最大150万件（データ件数）",
+      "method": "12/21 19時〜22日15時に顧客向け・代理店向けサイトへ不正アクセス、22日に検知し両サイト停止",
+      "impact": "契約中・過去の契約者、資料請求者、生命保険募集人の証券番号・氏名・生年月日・電話番号・住所・メールアドレス等、最大150万件（データ件数で人数とは異なる、12/24 20時時点）が漏えい。口座・カード・マイナンバー・健康情報は含まれないと説明。原因・対象者は調査中、再開時期未定",
+      "note": "生命保険 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「チューリッヒ生命」について、自社で気をつけることは？"
+    },
+    {
+      "title": "デジタル庁（マイナポータル電子申請・法人設立ワンストップ）",
+      "date": "2026-12-25 公表",
+      "count": "約30万人",
+      "method": "12/19に申請システムで複数のエラーを検知し不正アクセスが判明、同日に関連サービスを停止",
+      "impact": "【続報】申請データ・中断データ約30万人分が漏えいした可能性を公表。うちマイナンバー約0.9万人、口座番号約1.1万人。二次被害は未確認。マイナポータル本体・保険証・カードは利用可能。復旧は2027年1月のできるだけ早い時期を目指すと説明",
+      "note": "政府・行政手続き ・ 一次情報（デジタル庁）で確認",
+      "url": "",
+      "ask": "「デジタル庁」について、自社で気をつけることは？"
+    },
+    {
+      "title": "セカンドリテイリング（セカンドストリートEC）",
+      "date": "2026-12-25 公表",
+      "count": "54,059件",
+      "method": "12/21に公式サイトへの不正アクセスを確認し関連アプリ・Webサービスを順次停止",
+      "impact": "【続報】6/22〜12/21にEC注文手続きで入力されたクレジットカード情報（番号全桁・名義・有効期限・セキュリティコード）と個人情報54,059件が外部送信されていた。注文情報がシステムログに6カ月記録される仕組みが原因と説明。対象者へ個別連絡し、カード再発行費用は同社負担",
+      "note": "小売・EC ・ 二次情報で確認",
+      "url": "",
+      "ask": "「セカンドリテイリング」について、自社で気をつけることは？"
+    },
+    {
+      "title": "日本ゴルフ協会（競技運営システム）",
+      "date": "2026-12-25 公表",
+      "count": "約12,400人",
+      "method": "12/10に外部専門会社からの情報提供でホームページサーバーへの不正アクセスを確認し公開停止",
+      "impact": "12/1〜2に競技運営システム登録選手（プロ・アマ）約12,400人の氏名・生年月日・住所・電話番号・メールアドレス等が流出。一部は賞金振込先口座情報も含む。カード情報・パスワードは含まれないと説明",
+      "note": "スポーツ団体 ・ 一次情報（日本ゴルフ協会）で確認",
+      "url": "",
+      "ask": "「日本ゴルフ協会」について、自社で気をつけることは？"
+    },
+    {
+      "title": "国土交通省（メールシステム）",
+      "date": "2026-12-25 公表",
+      "count": "調査中",
+      "method": "メールシステムへの不正アクセス",
+      "impact": "一部職員のメールが閲覧され、個人情報が漏えいした可能性。件数・項目の詳細は未確認",
+      "note": "政府 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「国土交通省」について、自社で気をつけることは？"
+    },
+    {
+      "title": "富山県（道路維持管理クラウドサービス）",
+      "date": "2026-12-25 公表",
+      "count": "1,006件",
+      "method": "サービス提供会社への不正アクセス",
+      "impact": "県職員を含む関係者の情報1,006件が漏えいしたと公表",
+      "note": "自治体委託 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「富山県」について、自社で気をつけることは？"
+    },
+    {
+      "title": "愛知県（ferret One経由）",
+      "date": "2026-12-25 公表",
+      "count": "最大264人",
+      "method": "委託先divが使うferret Oneへの不正アクセス",
+      "impact": "研修申込者最大264人の個人情報が漏えいした可能性",
+      "note": "自治体委託 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「愛知県」について、自社で気をつけることは？"
+    },
+    {
+      "title": "富山県（佐川急便経由）",
+      "date": "2026-12-25 公表",
+      "count": "4校分",
+      "method": "佐川急便のお荷物問い合わせサービスへの不正アクセスで送り状データが流出",
+      "impact": "県内中学校4校の校名・住所・電話番号・担当者氏名が漏えいした可能性",
+      "note": "自治体委託・配送 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「富山県」について、自社で気をつけることは？"
+    },
+    {
+      "title": "新潟市（リザエン経由）",
+      "date": "2026-12-25 公表",
+      "count": "2件",
+      "method": "委託先の介護労働安定センターが使う申込システム「リザエン」への不正アクセス",
+      "impact": "セミナー申込者の情報2件が漏えい。対象者には連絡済みと説明",
+      "note": "自治体委託 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「新潟市」について、自社で気をつけることは？"
+    }
+  ],
+  "incidentsNote": "2026/12/26 | 12/25公表分を中心に掲載",
+  "vendors": [
+    {
+      "name": "PaperCut（NG/MF）",
+      "status": "更新あり",
+      "hasUpdate": true,
+      "body": "悪用確認済みのゼロデイ連鎖。CVE未公表、修正版は12/28 23:00 UTC提供予定、v24以前は移行必須。インターネット到達を遮断、侵害確認、12/29朝の更新当番確保",
+      "meta": "Tier 隠れた境界（印刷管理） ・ X引用: 確認なし",
+      "url": "https://securityboulevard.com/2026/12/frequently-asked-questions-about-papercut-ng-mf-zero-day-vulnerabilities/",
+      "ask": "「PaperCut（NG/MF）」の今日の更新について教えて"
+    },
+    {
+      "name": "JPRS／セコムトラストシステムズ（STS）",
+      "status": "更新あり（続報）",
+      "hasUpdate": true,
+      "body": "【続報】延期分の失効期限は本日12/26。e-Taxは12/26 00:00〜10:00停止。入れ替え完了を全配備先で最終確認",
+      "meta": "Tier 期限対応 ・ X引用: 確認なし",
+      "url": "https://www.e-tax.nta.go.jp/topics/2026/topics_20261221.htm",
+      "ask": "「JPRS／セコムトラストシステムズ（STS）」の今日の更新について教えて"
+    },
+    {
+      "name": "隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ）",
+      "status": "更新あり",
+      "hasUpdate": true,
+      "body": "印刷管理PaperCut NG/MFの悪用確認（脆弱性マスター掲載）。その他カテゴリの重大な新規公表は確認できず。PaperCut対応を優先、その他は継続監視",
+      "meta": "Tier 試験 ・ X引用: 確認なし",
+      "url": "",
+      "ask": "「隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ）」の今日の更新について教えて"
+    },
+    {
+      "name": "シックス・アパート（Movable Type） / Google（Chrome） / その他Tier 1（NAS・ネットワーク機器等） 等（Tier 1 一括）",
+      "status": "新規なし・継続注意",
+      "hasUpdate": false,
+      "body": "本日の新規公式更新は確認できず。継続して各ベンダーの公式アドバイザリを確認してください。",
+      "meta": "Tier 1 ・ X引用: 確認なし",
+      "url": null,
+      "ask": null
+    }
+  ],
+  "ipa": [
+    {
+      "category": "JVN",
+      "date": "2026-12-25",
+      "dedup": "→ 新規",
+      "title": "JPKI利用者ソフト（Android）入力リスト制限不備（JVN#42431444）",
+      "body": "12/25 12:00公表。選定基準外として本欄に掲載",
+      "url": "https://jvn.jp/jp/JVN42431444/",
+      "ask": "「JPKI利用者ソフト入力リスト制限不備」について、要点を教えて"
+    },
+    {
+      "category": "JVN",
+      "date": "2026-12-25",
+      "dedup": "→ 新規",
+      "title": "Sleipnir Mobile（iPhone/iPad）UI偽装（JVNVU#92356658）",
+      "body": "12/25 10:00公表。選定基準外として本欄に掲載",
+      "url": "https://jvn.jp/vu/JVNVU92356658/",
+      "ask": "「Sleipnir MobileUI偽装」について、要点を教えて"
+    },
+    {
+      "category": "KEV",
+      "date": "2026-12-26",
+      "dedup": "→ 新規",
+      "title": "CISA KEV：新規追加0件",
+      "body": "カタログ総数1,867件で前日と同数。本日の新規追加なし",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "ask": "「CISA KEV：新規追加0件」について、要点を教えて"
+    },
+    {
+      "category": "SCS",
+      "date": "2026-12-26",
+      "dedup": "→ 新規",
+      "title": "SCS評価制度：本日新規更新は確認できず",
+      "body": "12/24の登録申請の手引・評価機関等の公表以降、新規更新は確認できず。下段に機械収集リストを掲載",
+      "url": "https://iaudit.jp/column/scs-evaluation-audit/",
+      "ask": "「SCS評価制度：本日新規更新は確認できず」について、要点を教えて"
+    }
+  ],
+  "social": {
+    "note": "Instagram の検索は承認済みクエリ4件で検索のみ実施（投稿はしません）。X は API 未接続のため、X引用は二次情報のみを確認しています。海外動向は2026-12-26 ダッシュボード収集分です。",
+    "overseasLabel": "海外動向: ",
+    "overseas": "PaperCut NG/MFゼロデイ悪用（海外公表）（CVE未割当、開発元が標的型悪用を公表し、修正版は12/28 23:00 UTC提供予定。日本国内の利用状況・被害は未確認。脆弱性マスターに掲載）／ ServiceNow AI Platformゼロデイ（続報）（CVE-2026-138442、【続報】KEV掲載済み（12/22追加、CISA対応目安12/25）。ホスト型は更新済みで、自己ホスト・パートナー管理環境の適用と侵害確認が残る。12/19号掲載済みのため脆弱性マスターには再掲載しない。日本国内影響は未確認）／ Ivanti ITSM Cloud侵害・Entra ID永続化（識別子なし、【続報】新規の公式発表は確認できず。Entra IDで12/17以降に追加されたアプリ資格情報の棚卸しが引き続き必要。日本国内影響は未確認）",
+    "searchLabel": "本日の検索状況: ",
+    "searchStatus": "Instagram ソーシャルサーチで0件検出（検証状態はいずれも「SNS投稿・未確認」）。X は未接続、X引用は 確認なし（X引用・二次情報）",
+    "items": []
+  },
+  "notes": "※ 漏えい件数合計は公表された最大値・確定値の単純合計で、区分・事案間の重複を含みます。チューリッヒ生命はデータ件数（人数とは異なる）、デジタル庁は約30万人です。件数未公表・調査中の事案は含みません。",
+  "sources": [
+    {
+      "label": "PaperCut NG/MFゼロデイ悪用（）",
+      "url": "https://securityboulevard.com/2026/12/frequently-asked-questions-about-papercut-ng-mf-zero-day-vulnerabilities/"
+    },
+    {
+      "label": "デジタル庁マイナポータル（）",
+      "url": "https://www.digital.go.jp/press/20261225_01"
+    },
+    {
+      "label": "チューリッヒ生命（）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/"
+    },
+    {
+      "label": "Argo CD（CVE-2026-159562）",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562"
+    },
+    {
+      "label": "セカンドストリートEC（）",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html"
+    },
+    {
+      "label": "Argo CD（CVE-2026-159564）",
+      "url": "https://severitydaily.com/argo-cd-cve-2026-159562-cve-2026-159564-repo-server-command-execution-2x-no-patched-version/"
+    },
+    {
+      "label": "facileManager（CVE-2026-159443）",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-159443"
+    },
+    {
+      "label": "Samba AD DC（CVE-2026-135113）",
+      "url": "https://forethreat.com/news/samba-cve-2026-125632-cve-2026-135113-dec-2026/"
+    },
+    {
+      "label": "ScanWorkX（CVE-2026-113805）",
+      "url": "https://cve-security.com/cve/cve-2026-113805"
+    },
+    {
+      "label": "JPRS／セコムトラストシステムズ（STS） 公式更新",
+      "url": "https://www.e-tax.nta.go.jp/topics/2026/topics_20261221.htm"
+    },
+    {
+      "label": "JPKI利用者ソフト（Android）入力リスト制限不備（JVN#42431444）",
+      "url": "https://jvn.jp/jp/JVN42431444/"
+    },
+    {
+      "label": "Sleipnir Mobile（iPhone/iPad）UI偽装（JVNVU#92356658）",
+      "url": "https://jvn.jp/vu/JVNVU92356658/"
+    },
+    {
+      "label": "CISA KEV：新規追加0件",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "label": "SCS評価制度：本日新規更新は確認できず",
+      "url": "https://iaudit.jp/column/scs-evaluation-audit/"
+    }
+  ],
+  "qaRules": [
+    {
+      "keys": [
+        "一番危ない",
+        "いちばん危ない",
+        "最優先",
+        "まず何を",
+        "今日の要点",
+        "top5",
+        "TOP5"
+      ],
+      "answer": "今日一番危ないのは PaperCut NG/MFゼロデイ悪用（CVE未割当 ・ 悪用確認済み（開発元公表））だよ。印刷管理サーバーPaperCut NG/MFで複数脆弱性の連鎖による標的型攻撃が確認され、現行版も対象。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定で、v24以前は移行必須。それまではインターネット到達を遮断し侵害確認を行うこと。まずやることは 到達遮断＋侵害確認＋更新当番確保。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #1",
+        "PaperCut NG/MFゼロデイ悪用"
+      ]
+    },
+    {
+      "keys": [
+        "PaperCut NG/MFゼロデイ悪用",
+        "PaperCut NG/MFゼロデイ悪用"
+      ],
+      "answer": "印刷管理サーバーPaperCut NG/MFで複数脆弱性の連鎖による標的型攻撃が確認され、現行版も対象。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定で、v24以前は移行必須。それまではインターネット到達を遮断し侵害確認を行うこと。対策は 到達遮断＋侵害確認＋更新当番確保。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #1",
+        "PaperCut NG/MFゼロデイ悪用"
+      ]
+    },
+    {
+      "keys": [
+        "デジタル庁マイナポータル",
+        "デジタル庁マイナポータル"
+      ],
+      "answer": "【続報】電子申請システムと法人設立ワンストップサービスへの不正アクセスで、申請・中断データ約30万人分（マイナンバー約0.9万人、口座番号約1.1万人含む）が漏えいした可能性が公表された。二次被害は未確認で、復旧は2027年1月のできるだけ早い時期を目指すと説明。対策は 便乗連絡に警戒すること。検証：一次情報（デジタル庁）で確認だよ。",
+      "grounds": [
+        "TOP5 #2",
+        "デジタル庁マイナポータル"
+      ]
+    },
+    {
+      "keys": [
+        "チューリッヒ生命",
+        "チューリッヒ生命"
+      ],
+      "answer": "顧客向け・代理店向けサイトへの不正アクセスで、証券番号・氏名・生年月日等、最大150万件（データ件数）が漏えい。口座・カード・マイナンバー・健康情報は含まれないと説明。両サイト停止中で再開時期未定。対策は 便乗連絡に警戒すること。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #3",
+        "チューリッヒ生命"
+      ]
+    },
+    {
+      "keys": [
+        "Argo CD",
+        "CVE-2026-159562"
+      ],
+      "answer": "repo-server上でコマンドを実行し得るCritical 2件。修正版3.4.19／3.5.13／3.6.7は12/15公開済みだがCVE採番は12/24で、スキャナ検知が遅れた可能性がある。2.x系に修正版はない。対策は 更新＋実行バージョン再確認。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #4",
+        "Argo CD"
+      ]
+    },
+    {
+      "keys": [
+        "セカンドストリートEC",
+        "セカンドストリートEC"
+      ],
+      "answer": "【続報】EC注文時に入力されたクレジットカード情報（番号全桁・セキュリティコード含む）と個人情報54,059件が外部送信されていた。注文情報がログに6カ月記録される仕組みが原因と説明。カード再発行費用は同社負担。対策は 明細確認と再発行検討。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #5",
+        "セカンドストリートEC"
+      ]
+    },
+    {
+      "keys": [
+        "漏えい",
+        "情報漏えい",
+        "国内",
+        "事案"
+      ],
+      "answer": "国内では チューリッヒ生命（マイページ/Z-Life・Z-Navi）（最大150万件（データ件数））など 9件の事案が公表されているよ。漏えい合計は 最大値単純合計 約187万件 だよ。",
+      "grounds": [
+        "国内事案"
+      ]
+    },
+    {
+      "keys": [
+        "PaperCut（NG/MF）"
+      ],
+      "answer": "PaperCut（NG/MF）の今日の更新は 悪用確認済みのゼロデイ連鎖。CVE未公表、修正版は12/28 23:00 UTC提供予定、v24以前は移行必須。インターネット到達を遮断、侵害確認、12/29朝の更新当番確保 だよ。",
+      "grounds": [
+        "PaperCut（NG/MF）"
+      ]
+    },
+    {
+      "keys": [
+        "JPRS／セコムトラストシステムズ（STS）"
+      ],
+      "answer": "JPRS／セコムトラストシステムズ（STS）の今日の更新は 【続報】延期分の失効期限は本日12/26。e-Taxは12/26 00:00〜10:00停止。入れ替え完了を全配備先で最終確認 だよ。",
+      "grounds": [
+        "JPRS／セコムトラストシステムズ（STS）"
+      ]
+    },
+    {
+      "keys": [
+        "隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ）"
+      ],
+      "answer": "隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ）の今日の更新は 印刷管理PaperCut NG/MFの悪用確認（脆弱性マスター掲載）。その他カテゴリの重大な新規公表は確認できず。PaperCut対応を優先、その他は継続監視 だよ。",
+      "grounds": [
+        "隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ）"
+      ]
+    },
+    {
+      "keys": [
+        "PaperCut NG/MF",
+        "未割当"
+      ],
+      "answer": "PaperCut NG/MF印刷管理サーバーPaperCut NG/MFで、複数脆弱性を連鎖させた標的型攻撃がインターネット公開サーバーに対して行われていると開発元が12/24に公表した。CVE番号・技術詳細は未公表で、現行の26.0.7／25.0.14も対象。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定で、v24以前には修正が提供されないためv26への移行が必要。それまではインターネットからの到達を遮断し、侵害痕跡を確認することの不具合です。26.0.7／25.0.14を含む現行版。v24以前は修正提供なし が影響を受けます。修正版は 26.0.8／25.0.15（12/28 23:00 UTC提供予定）。それまでインターネット到達を遮断、侵害確認 です。だよ。対策は PaperCut NG/MFを修正版（26.0.8／25.0.15（12/28 23:00 UTC提供予定）。それまでインターネット到達を遮断、侵害確認）へ更新だよ。",
+      "grounds": [
+        "未割当",
+        "PaperCut NG/MF"
+      ]
+    },
+    {
+      "keys": [
+        "Argo CD",
+        "CVE-2026-159564"
+      ],
+      "answer": "Argo CDKustomizeのHelm有効化オプション（--enable-helm）利用時、applications get権限を持つ認証済みユーザーがHelmリリース名経由でrepo-server上でコマンドを実行し得る引数インジェクション。修正版は3.4.19／3.5.13／3.6.7で、CVE採番は12/24。暫定策は--enable-helmの無効化またはKustomize 5.8.2以降への更新の不具合です。1.8.0以降で3.4.19／3.5.13／3.6.7未満。2.x系は全版（修正版なし） が影響を受けます。修正版は 3.4.19／3.5.13／3.6.7。2.x系は3.x系へ移行。暫定はsafe.bareRepository=explicit設定、--enable-helm無効化 です。だよ。対策は Argo CDを修正版（3.4.19／3.5.13／3.6.7。2.x系は3.x系へ移行。暫定はsafe.bareRepository=explicit設定、--enable-helm無効化）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-159564",
+        "Argo CD"
+      ]
+    },
+    {
+      "keys": [
+        "facileManager",
+        "CVE-2026-159443"
+      ],
+      "answer": "facileManager【続報】昨日掲載のCVE-2026-159152（SSH秘密鍵取得）と同じクライアント登録エンドポイントで、認証なしのSQLインジェクションもCVE採番された（12/24）。偽サーバー登録経由でパスワードハッシュやSSH秘密鍵を含むDB全体を読み取り、未承認サーバーの有効化も可能。6.0.11へ更新し、SSH鍵ペア再生成と旧公開鍵の全削除、パスワード変更を行うことの不具合です。6.0.11未満（fmDNS／fmFirewall有効時） が影響を受けます。修正版は 6.0.11＋SSH鍵ペア再生成、旧公開鍵の全削除、パスワード変更 です。だよ。対策は facileManagerを修正版（6.0.11＋SSH鍵ペア再生成、旧公開鍵の全削除、パスワード変更）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-159443",
+        "facileManager"
+      ]
+    },
+    {
+      "keys": [
+        "Samba AD DC",
+        "CVE-2026-135113"
+      ],
+      "answer": "Samba AD DC【続報（未掲載分）】12/17公表のSambaセキュリティ更新（15件）で、64ビット版Samba ADドメインコントローラーのLDAPサーバーに認証前ヒープオーバーフローがあり、root権限でコード実行に至り得る。AD DCでないSambaと32ビット環境は対象外。回避策はなく、4.25.4／4.24.11／4.23.15へ更新すること。ファイルサーバー役とAD DC役で深刻度が異なる点に注意の不具合です。64ビット版AD DC。4.25.4／4.24.11／4.23.15未満（4.0.0以降）（AD DC） が影響を受けます。修正版は 4.25.4／4.24.11／4.23.15。回避策なし。LDAPポートの到達範囲制限 です。だよ。対策は Samba AD DCを修正版（4.25.4／4.24.11／4.23.15。回避策なし。LDAPポートの到達範囲制限）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-135113",
+        "Samba AD DC"
+      ]
+    },
+    {
+      "keys": [
+        "ScanWorkX",
+        "CVE-2026-113805"
+      ],
+      "answer": "ScanWorkX倉庫管理ソフトScanWorkX 7.13.0.1以前（Windows）で、TCP 20001番ポートへの細工したXMLリクエストにより、認証なしにサービスアカウント権限で任意コードを実行し得るデシリアライゼーション脆弱性。あわせてファイル書き込み・ディレクトリ参照の2件（CVE-2026-113806／113807）も公表。修正版番号は未確認のためベンダー告知で確認し、それまでは20001番ポートの到達範囲を制限することの不具合です。7.13.0.1以前 が影響を受けます。修正版は 修正版番号は未確認（ベンダー告知で確認）。TCP 20001番の到達範囲制限 です。だよ。対策は ScanWorkXを修正版（修正版番号は未確認（ベンダー告知で確認）。TCP 20001番の到達範囲制限）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-113805",
+        "ScanWorkX"
+      ]
+    },
+    {
+      "keys": [
+        "天気",
+        "予報",
+        "嵐"
+      ],
+      "answer": "今日のサイバー天気は「大雨」だよ。緊急 6 ・ 高 0 ・ KEV 0。国内は 9件、漏えいは 最大値単純合計 約187万件 だよ。",
+      "grounds": [
+        "今日のサイバー天気",
+        "本日の指標"
+      ]
+    },
+    {
+      "keys": [
+        "対策",
+        "やること",
+        "アクション"
+      ],
+      "answer": "今日やることは PaperCut NG/MFはインターネットからの到達を今すぐ遮断し、侵害痕跡を確認する。修正版26.0.8／25.0.15は12/28 23:00 UTC（日本時間12/29 08:00）提供予定のため、年末の更新当番と作業枠を確保する。v24以前はv26への移行計画を立てる（情シス／印刷基盤管理者）、Argo CDは3.4.19／3.5.13／3.6.7へ更新する。CVE採番が12/24のため、12/15の修正版公開時に更新済みか、現在の実行バージョンで再確認する。2.x系は修正版がないため3.x系への移行を計画する（開発基盤管理者）、facileManagerは6.0.11へ更新し、SSH鍵ペアを再生成して旧公開鍵を全管理対象サーバーから削除する。SQLインジェクション（CVE-2026-159443）も判明したため、パスワード変更とDB内容の露出前提の点検を行う（サーバ管理者） だよ。",
+      "grounds": [
+        "実施すべき対策",
+        "本日のアクション"
+      ]
+    },
+    {
+      "keys": [
+        "ipa",
+        "IPA",
+        "scs"
+      ],
+      "answer": "IPAの今日の掲載は JPKI利用者ソフト（Android）入力リスト制限不備（JVN#42431444）、Sleipnir Mobile（iPhone/iPad）UI偽装（JVNVU#92356658）、CISA KEV：新規追加0件、SCS評価制度：本日新規更新は確認できず だよ。",
+      "grounds": [
+        "IPA・SCS評価制度"
+      ]
+    },
+    {
+      "keys": [
+        "instagram",
+        "Instagram",
+        "SNS"
+      ],
+      "answer": "Instagram の検索で 0件検出したよ。内容は未確認として扱うよ。",
+      "grounds": [
+        "海外動向・SNS・Instagram ソーシャルサーチ"
+      ]
+    }
+  ],
+  "qaExamples": [
+    "今日一番危ないのはどれ？まず何をすべき？",
+    "PaperCut NG/MFゼロデイ悪用の脆弱性はどんな内容？",
+    "KEVの期限が近いものはある？"
+  ]
 }
 };
-var DATE_NAV_DATES = ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"];
-var DATE_NAV_LATEST = "2026-12-25";
+var DATE_NAV_DATES = ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"];
+var DATE_NAV_LATEST = "2026-12-26";
 var DATE_NAV_CURRENT = (function () {
   var v = new URLSearchParams(location.search).get("date");
   return DATE_NAV_DATES.indexOf(v) >= 0 ? v : DATE_NAV_LATEST;
@@ -8995,9 +8769,9 @@ document.getElementById("bubble-news-ask").addEventListener("click", function ()
 
     </script>
     <script>
-// 版スタンプ: inject.py が 2026-12-25T06:41:38+09:00 を生成時刻(ISO)に置換して埋め込む
+// 版スタンプ: inject.py が 2026-12-26T06:41:47+09:00 を生成時刻(ISO)に置換して埋め込む
 (function(){
-  var stamp = "2026-12-25T06:41:38+09:00";
+  var stamp = "2026-12-26T06:41:47+09:00";
   if (stamp.indexOf("@@") === 0) return; // 未置換なら何もしない
   var el = document.getElementById("build-stamp");
   if (el) el.textContent = "版：" + stamp.replace("T"," ").slice(0,16);
