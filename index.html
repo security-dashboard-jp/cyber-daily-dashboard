@@ -730,1241 +730,6 @@
     <script>
       /*REPORT_DATA_START*/
 var REPORT_DATA_BY_DATE = {
-"2026-12-22": {
-  "meta": {
-    "dateValue": "2026-12-22",
-    "dateLabel": "2026/12/22",
-    "dateOptions": [
-      {
-        "value": "2026-12-22",
-        "label": "2026/12/22"
-      }
-    ],
-    "period": "対象期間: 主に 2026-12-21〜12-22"
-  },
-  "snsTrial": {
-    "date": "2026-12-22",
-    "findings": [
-      {
-        "source": "Bluesky",
-        "author": "ScyScan (@scyscan.com)",
-        "posted_at": "2026-12-21",
-        "url": "https://bsky.app/profile/scyscan.com/post/3n56n6dj7cw2o",
-        "summary": "2027年に耐量子移行の期限が5つ来るとし、1月31日の静的鍵を皮切りに、3月15日にChromeとFirefoxがP-256 CA鍵を信頼しなくなり、TLS証明書上限100日化も重なるとする投稿。NISTは2030年期限を前倒しするとも述べている。",
-        "angle": "Chrome単独の期限ではなく、2027年の複数期限（静的鍵・ブラウザ不信任・証明書短命化・NIST前倒し）を束ねて棚卸し圧力として捉える切り口。Firefoxも同日とする点は当方の期限ウォッチ（Chromeのみ明記）と差があり、一次確認前の未検証情報として注意が必要。",
-        "uniqueness": "不明"
-      },
-      {
-        "source": "Bluesky",
-        "author": "Bluesky投稿（個人アカウント・未検証）",
-        "posted_at": "2026-12-21",
-        "url": "https://bsky.app/profile/errorbudget.bsky.social/post/3n56lpyodqh2t",
-        "summary": "SonicWall SMA 1000 CVE-2026-152654（CVSS 9.8）は管理インターフェースに届く未認証攻撃者が設定を読み書きできるとし、SonicWallは悪用の疑いを認識しているが悪用は未確認で、2026年12月21日時点でCISA KEV未掲載、12.4.3-04052適用か12.5.0移行を促す投稿。",
-        "angle": "「悪用の疑い」と「悪用確認・KEV掲載」を切り分けて証拠範囲を明示する点。既出報道の範囲内だが、過大にも過小にも断定しないための判断材料になる。",
-        "uniqueness": "既出"
-      },
-      {
-        "source": "Bluesky",
-        "author": "Daily CyberSecurity (@securityonline.bsky.social)",
-        "posted_at": "2026-12-19",
-        "url": "https://bsky.app/profile/securityonline.bsky.social/post/3n4yixxxbda2r",
-        "summary": "HPEがiLO 5/6/7の13件を修正し、認証回避CVE-2026-155706とCVE-2026-155716を含むとする投稿。共有リンク側では、IPMI有効またはiLO 7共有アクセスのあるサーバーは72時間以内の高い緊急度とトリアージしている。",
-        "angle": "13件一括ではなく、IPMI有効・共有アクセスという露出条件で優先順位を付ける実務寄りの切り口。既出の続報話題だが、年末前にどの個体から当てるかの判断に使える。",
-        "uniqueness": "既出"
-      },
-      {
-        "source": "Bluesky",
-        "author": "Bluesky投稿（個人アカウント・未検証）",
-        "posted_at": "2026-12-21",
-        "url": "https://bsky.app/profile/mustafaerbay.bsky.social/post/3n56tqlafu22o",
-        "summary": "自作のパッチ確認スクリプトが、バージョン比較の並び順のせいでリリース候補版を正式版より上と判定し、アップグレードを黙って見送っていたという実体験の投稿。並び順はDebian方式でSemVerとは違うと説明している。",
-        "angle": "現場・管理者の生の声そのもの。「確認スクリプトが緑＝最新」という前提が、バージョン表記の解釈違いで静かに崩れる実測例で、公式・メディアが拾わない実務の落とし穴。",
-        "uniqueness": "独自"
-      }
-    ]
-  },
-  "tiles": [
-    {
-      "icon": "flame",
-      "bg": "var(--critical)",
-      "badge": "5",
-      "label": "TOP5",
-      "sub": "重要アラート",
-      "target": "top5",
-      "ariaLabel": "TOP5（重要アラート）へ移動する"
-    },
-    {
-      "icon": "radar",
-      "bg": "var(--critical)",
-      "badge": "5",
-      "label": "脆弱性",
-      "sub": "緊急 5件",
-      "target": "vulnerabilities",
-      "ariaLabel": "脆弱性（緊急 5件）へ移動する",
-      "sev": "緊急"
-    },
-    {
-      "icon": "shield",
-      "bg": "#7a271a",
-      "badge": "0",
-      "label": "KEV",
-      "sub": "悪用確認済み",
-      "target": "vulnerabilities",
-      "ariaLabel": "KEV（悪用確認済み）へ移動する",
-      "kev": true
-    },
-    {
-      "icon": "bug",
-      "bg": "var(--accent)",
-      "badge": "17",
-      "label": "脆弱性一覧",
-      "sub": "全17件",
-      "target": "vulnerabilities",
-      "ariaLabel": "脆弱性一覧（全17件）へ移動する"
-    },
-    {
-      "icon": "checklist",
-      "bg": "#027a48",
-      "badge": "8",
-      "label": "対策",
-      "sub": "やること一覧",
-      "target": "countermeasures",
-      "ariaLabel": "対策（やること一覧）へ移動する"
-    },
-    {
-      "icon": "pin",
-      "bg": "var(--medium)",
-      "badge": "14",
-      "label": "国内事案",
-      "sub": "14件",
-      "target": "incidents",
-      "ariaLabel": "国内事案（14件）へ移動する"
-    },
-    {
-      "icon": "database",
-      "bg": "#b54708",
-      "badge": null,
-      "label": "漏洩件数",
-      "sub": "最大値単純合計 約3,240万件",
-      "target": "incidents",
-      "ariaLabel": "漏洩件数（最大値単純合計 約3,240万件）へ移動する"
-    },
-    {
-      "icon": "building",
-      "bg": "#363f72",
-      "badge": "1",
-      "label": "ベンダー",
-      "sub": "1件更新",
-      "target": "vendor",
-      "ariaLabel": "ベンダー（1件更新）へ移動する"
-    },
-    {
-      "icon": "landmark",
-      "bg": "#363f72",
-      "badge": "5",
-      "label": "IPA・SCS",
-      "sub": "5件掲載",
-      "target": "ipa",
-      "ariaLabel": "IPA・SCS（5件掲載）へ移動する"
-    },
-    {
-      "icon": "instagram",
-      "bg": "#c13584",
-      "badge": null,
-      "label": "Instagram",
-      "sub": "0件検出",
-      "target": "social",
-      "ariaLabel": "Instagram（0件検出）へ移動する"
-    },
-    {
-      "icon": "help",
-      "bg": "#0e7c6b",
-      "badge": null,
-      "label": "質問",
-      "sub": "SARAに聞く",
-      "target": "ask",
-      "ariaLabel": "質問（SARAに聞く）へ移動する"
-    }
-  ],
-  "xStatus": "X: X API未接続のため未確認（X引用は二次情報のみ確認。本日は 確認なし。X投稿URL・拡散状況は未確認／取得不可）",
-  "forecast": {
-    "level": "大雨",
-    "statsLines": [
-      "緊急 5 ・ 高 8 ・ KEV 0",
-      "国内 14 ・ 漏洩 最大値単純合計 約3,240万件"
-    ],
-    "patterns": [
-      {
-        "topic": "サイバー",
-        "face": "serious",
-        "text": "本日は、国内で大型の情報漏えい公表が重なりました。損害保険ジャパンはアンケートシステム侵入の規模として区分別最大値の単純合計約2,757万件を公表し、三井住友信託銀行は基礎年金番号を含む最大約377万件の閲覧痕跡を公表しています。脆弱性では、12月18日公表で未掲載だったHPE iLOの13件（Critical 2件）を掲載し、AppleはiOS／iPadOS 27.3.1で標的型攻撃に悪用された可能性がある脆弱性を修正しました。Keycloakの認証回避では侵害調査で初期侵入に使われた疑いが報じられています。CISA KEVへの新規追加はありませんでした。JPRS従来型証明書は本日12月22日に失効しますので、全配備先での新証明書提示の確認をお願いいたします。詳しくは各シートをご覧ください。気になることがあれば聞いてね。"
-      },
-      {
-        "topic": "ベンダー",
-        "face": "serious",
-        "text": "ベンダー情報だよ。今日は Apple に公式更新があったよ。iOS／iPadOS 27.3.1（CVE-2026-145459、悪用の可能性を公表）ほか2件を12/21公開 ほか 2 件のベンダー更新も確認してるよ。"
-      },
-      {
-        "topic": "グルメ",
-        "face": "smile",
-        "text": "今日のグルメニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
-      },
-      {
-        "topic": "ガジェット",
-        "face": "worried",
-        "text": "今日のガジェットニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
-      }
-    ]
-  },
-  "top5": [
-    {
-      "rank": 1,
-      "severity": "緊急",
-      "followup": true,
-      "title": "損害保険ジャパン「i-entry」侵入",
-      "meta": "区分別最大値合計 約2,757万件 ・ 悪用・公開は未確認（12/21時点）",
-      "overview": "【続報】12/4侵入の規模が新たに公表された。契約者情報最大1,162万件等、区分別最大値の単純合計は約2,757万件で重複含む。口座・カード・マイナンバーは確認されず、悪用・公開も未確認。",
-      "reality": "-",
-      "action": "便乗連絡に警戒し、確認は公式窓口から行うこと。検証：二次情報で確認",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
-      "ask": "「損害保険ジャパン「i-entry」侵入」について、まず何をすべき？"
-    },
-    {
-      "rank": 2,
-      "severity": "緊急",
-      "followup": false,
-      "title": "三井住友信託銀行「ライフガイド」等侵入",
-      "meta": "最大約377万件 ・ 資産被害・悪用は未確認（12/21時点）",
-      "overview": "DC加入者等約360万件（基礎年金番号含む、給付受給者約21万件は振込口座含む）と積立申請者約17万件（850件は暗証番号を含み得る）。サービス停止中、再開未定。",
-      "reality": "-",
-      "action": "便乗連絡に警戒し、暗証番号変更の案内有無を公式で確認すること。検証：二次情報で確認",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
-      "ask": "「三井住友信託銀行「ライフガイド」等侵入」について、まず何をすべき？"
-    },
-    {
-      "rank": 3,
-      "severity": "緊急",
-      "followup": false,
-      "title": "HPE iLO 5/6/7 複数脆弱性",
-      "meta": "CVE-2026-155706ほか12件 ・ CVSS 9.1 (v3) ・ 実悪用未確認（HPE把握なし、KEV未掲載、公開PoC未確認）",
-      "overview": "【続報（未掲載分）】12/18公表分。IPMI-over-LAN認証回避（9.0／CVSS 4.0で9.2）とiLO 7 Firmware Update Managerメモリ破壊（9.1）を含む13件。連鎖でiLO 7上の任意コード実行に至り得る。修正はiLO 7 v1.27／iLO 6 v1.80／iLO 5 v3.23以降。",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報・CVEレコード、KEV追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "action": "更新＋IPMI無効化確認＋管理ネットワーク隔離。検証：CVEレコード・二次情報で確認",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US",
-      "ask": "「HPE iLO 5/6/7 複数脆弱性」について、まず何をすべき？"
-    },
-    {
-      "rank": 4,
-      "severity": "緊急",
-      "followup": false,
-      "title": "Apple iOS／iPadOS 27.3.1",
-      "meta": "CVE-2026-145459 / CVSS未確認 ・ 悪用の可能性をAppleが公表（標的型・未検証）",
-      "overview": "MobileBackupの細工したSQLite処理で任意コード実行。AppleはiOS 27.3未満を狙った標的型攻撃で悪用された可能性があるとの報告を把握と公表。WebKit・BoringSSLの修正も含む。",
-      "reality": "悪用情報あり（未検証）／根拠：Apple公表文言を引用する二次報道（範囲：ベンダー公式・二次報道・KEV）",
-      "action": "27.3.1へ更新、要職者・高リスク利用者を優先。検証：二次情報で確認",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-      "ask": "「Apple iOS／iPadOS 27.3.1」について、まず何をすべき？"
-    },
-    {
-      "rank": 5,
-      "severity": "緊急",
-      "followup": false,
-      "title": "Keycloak identity brokering認証回避",
-      "meta": "CVE-2026-127227 ・ CVSS 9.6 (v3) ・ 悪用の疑いを調査中と報道（未確認、KEV未掲載）",
-      "overview": "【続報（未掲載分）】外部IdP連携構成で、外部IdPの有効アカウントからパスワード・MFAなしに管理者含む任意ユーザーとしてログインできる。12/20に侵害調査で初期侵入に使われた疑いが報道された。12/21の26.8.4でも認証まわりの修正追加。",
-      "reality": "攻撃コード公開（悪用未確認）／根拠：GitHub公開PoC（dinosn、12/16）とBleepingComputer報道（12/20）",
-      "action": "26.8.4以降へ更新＋不審ログイン調査。検証：二次情報で確認",
-      "url": "https://breachnews.com/cyber-attacks/keycloak-cve-2026-127227-authentication-bypass/",
-      "ask": "「Keycloak identity brokering認証回避」について、まず何をすべき？"
-    }
-  ],
-  "vulns": [
-    {
-      "cve": "CVE-2026-155706",
-      "sev": "緊急",
-      "product": "HPE iLO 5/6/7（IPMI）",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】12/18公表・12/19〜21号未掲載分の掲載が新しい情報。iLO 5/6/7のIPMI-over-LAN経由で、条件により未認証で認証関連情報へアクセスできる認証回避。IPMIはデフォルト無効で、使わない場合は無効のままにすること。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "9.0",
-      "cvssNote": "CVSS 3.1）／9.2（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v3.23未満（Gen10）",
-      "fixed": "v3.23以降",
-      "action": "更新＋IPMI無効化確認＋管理ネットワーク隔離。検証：CVEレコード・二次情報で確認",
-      "overview": "【続報（未掲載分）】12/18公表分。IPMI-over-LAN認証回避（9.0／CVSS 4.0で9.2）とiLO 7 Firmware Update Managerメモリ破壊（9.1）を含む13件。連鎖でiLO 7上の任意コード実行に至り得る。修正はiLO 7 v1.27／iLO 6 v1.80／iLO 5 v3.23以降。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05205en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155716",
-      "sev": "緊急",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7 Firmware Update Managerのメモリ破壊。認証済み高権限ユーザーが細工したファームウェアパッケージで任意コード実行またはDoSに至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "9.1",
-      "cvssNote": "CVSS 3.1）／8.6（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7 Firmware Update Managerのメモリ破壊。認証済み高権限ユーザーが細工したファームウェアパッケージで任意コード実行またはDoSに至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155707",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7のASN.1解析における複数のメモリ破壊。DoSに至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "8.8",
-      "cvssNote": "CVSS 3.1）／8.5（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7のASN.1解析における複数のメモリ破壊。DoSに至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155709",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7の権限昇格。権限分離制御を回避してrootで任意コード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "8.8",
-      "cvssNote": "CVSS 3.1）／8.5（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7の権限昇格。権限分離制御を回避してrootで任意コード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155714",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7のSSH設定アクセス制御の問題。昇格した権限でコード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "8.8",
-      "cvssNote": "CVSS 3.1）／8.5（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7のSSH設定アクセス制御の問題。昇格した権限でコード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155715",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7のWebサーバ権限管理の問題。昇格した権限でコード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "8.8",
-      "cvssNote": "CVSS 3.1）／8.5（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7のWebサーバ権限管理の問題。昇格した権限でコード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155708",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7のファームウェア検証における署名検証回避。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "8.2",
-      "cvssNote": "CVSS 3.1）／8.4（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7のファームウェア検証における署名検証回避。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155718",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7 Firmware Update Managerのメモリ破壊。認証済み高権限ユーザーによる任意コード実行またはDoS。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "8.0",
-      "cvssNote": "CVSS 3.1）／7.5（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7 Firmware Update Managerのメモリ破壊。認証済み高権限ユーザーによる任意コード実行またはDoS。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155712",
-      "sev": "高",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7 RedfishのSNMP設定。管理権限の遠隔ユーザーがSNMP設定指示を注入し、SNMPサービスがアクセスできるファイルを上書きし得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "7.2",
-      "cvssNote": "CVSS 3.1）／8.6（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7 RedfishのSNMP設定。管理権限の遠隔ユーザーがSNMP設定指示を注入し、SNMPサービスがアクセスできるファイルを上書きし得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155710",
-      "sev": "中",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7で保護されたファームウェア内容への未認可アクセス。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "6.8",
-      "cvssNote": "CVSS 3.1）／8.2（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7で保護されたファームウェア内容への未認可アクセス。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155713",
-      "sev": "中",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7で保護されたファームウェア内容への未認可アクセス。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "6.2",
-      "cvssNote": "CVSS 3.1）／6.9（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7で保護されたファームウェア内容への未認可アクセス。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155711",
-      "sev": "中",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7のIPMI-over-LAN経由で、条件により未認証で認証関連情報へアクセスできる問題。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "5.3",
-      "cvssNote": "CVSS 3.1）／5.7（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7のIPMI-over-LAN経由で、条件により未認証で認証関連情報へアクセスできる問題。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-155717",
-      "sev": "中",
-      "product": "HPE iLO 7",
-      "vendor": "HPE",
-      "category": "サーバ管理（BMC）",
-      "type": "【続報（未掲載分）】iLO 7 Firmware Update Manager。認証済み高権限ユーザーが細工したファームウェアパッケージで機密メモリ情報を開示し得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）",
-      "cvss": "4.9",
-      "cvssNote": "CVSS 3.1）／6.9（CVSS 4.0、HPE CNA・NVD Secondary",
-      "exploit": "実悪用未確認（HPEは公表時点で把握なし、KEV未掲載、公開PoC未確認）",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：HPE公式速報HPESBHF05210・HPESBHF05205とCVEレコードで確認、KEV新規追加なし（範囲：ベンダー公式・NVD・KEV）",
-      "verify": "CVEレコード・二次情報で確認（HPE公式ページは自動取得不安定）",
-      "kev": "",
-      "deadline": "",
-      "route": "ユーザー指摘・検証",
-      "os": "OS非依存 / 未確認",
-      "affected": "v1.27未満",
-      "fixed": "v1.27以降（旧版へのロールバック不可）",
-      "action": "HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新",
-      "overview": "【続報（未掲載分）】iLO 7 Firmware Update Manager。認証済み高権限ユーザーが細工したファームウェアパッケージで機密メモリ情報を開示し得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "cve": "CVE-2026-145459",
-      "sev": "緊急",
-      "product": "iOS／iPadOS",
-      "vendor": "Apple",
-      "category": "モバイルOS",
-      "type": "MobileBackupで細工したSQLiteデータベースを処理すると任意コード実行に至り得る。Appleは、iOS 27.3未満を狙った標的型攻撃で悪用された可能性があるとの報告を把握していると公表。あわせてWebKitのPrivate Relay IP開示（CVE-2026-145443）とBoringSSL証明書検証（CVE-2026-114015）も修正。iOS／iPadOS 27.3.1へ更新すること",
-      "cvss": "未確認",
-      "cvssNote": "Apple公表にCVSSなし",
-      "exploit": "悪用の可能性をAppleが公表（標的型・未検証）",
-      "reality": "悪用情報あり（未検証）／根拠：Apple公表文言（may have been exploited）を引用する二次報道（範囲：ベンダー公式・二次報道・KEV）",
-      "verify": "二次情報で確認",
-      "kev": "",
-      "deadline": "",
-      "route": "ベンダー公式（二次情報経由）",
-      "os": "iOS／iPadOS",
-      "affected": "27.3.1未満（iPhone 11以降・対象iPad）",
-      "fixed": "27.3.1以降",
-      "action": "27.3.1へ更新、要職者・高リスク利用者を優先。検証：二次情報で確認",
-      "overview": "MobileBackupの細工したSQLite処理で任意コード実行。AppleはiOS 27.3未満を狙った標的型攻撃で悪用された可能性があるとの報告を把握と公表。WebKit・BoringSSLの修正も含む。",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
-    },
-    {
-      "cve": "CVE-2026-127227",
-      "sev": "緊急",
-      "product": "Keycloak／Red Hat SSO",
-      "vendor": "Red Hat・Keycloak",
-      "category": "認証基盤",
-      "type": "【続報（未掲載分）】12/15公表分が未掲載で、12/20に侵害調査で初期侵入に使われた疑いが報じられたことが新しい情報。外部IdP連携（identity brokering）で、信頼済み外部IdPの有効アカウントを持つ攻撃者がセッションの利用者を切り替え、パスワード・MFAなしに管理者含む任意のローカルユーザーとしてログインできる。12/21公開の26.8.4でも認証まわりの修正が追加されているため、26.8.4以降への更新を推奨",
-      "cvss": "9.6",
-      "cvssNote": "Red Hat",
-      "exploit": "悪用の疑いを調査中と報道（未確認、KEV未掲載）",
-      "reality": "攻撃コード公開（悪用未確認）／根拠：GitHub上の公開PoC（dinosn、12/16公開）とBleepingComputer報道（12/20、疑いの段階）",
-      "verify": "二次情報で確認",
-      "kev": "",
-      "deadline": "",
-      "route": "CVE新着・二次報道",
-      "os": "OS非依存 / 未確認",
-      "affected": "26.8.3未満（外部IdP連携構成）",
-      "fixed": "26.8.4以降（最低26.8.3）。Red Hat buildは26.4.19／26.6.10、RH SSO 7.6は7.6.15",
-      "action": "26.8.4以降へ更新＋不審ログイン調査。検証：二次情報で確認",
-      "overview": "【続報（未掲載分）】外部IdP連携構成で、外部IdPの有効アカウントからパスワード・MFAなしに管理者含む任意ユーザーとしてログインできる。12/20に侵害調査で初期侵入に使われた疑いが報道された。12/21の26.8.4でも認証まわりの修正追加。",
-      "url": "https://breachnews.com/cyber-attacks/keycloak-cve-2026-127227-authentication-bypass/"
-    },
-    {
-      "cve": "GHSA-788h-w5m4-j5xv",
-      "sev": "緊急",
-      "product": "OpenWrt uhttpd",
-      "vendor": "OpenWrt",
-      "category": "ネットワークOS",
-      "type": "LuCIのWebサーバuhttpdの/ubus JSON-RPC listメソッドに未認証で到達できるヒープ破壊。Web画面に到達できる者は認証なしにrootでコマンド実行し得る（報告者が25.12.6で実証）。既定ファイアウォールはWAN側を遮断するため、到達範囲はLAN等に限られる。CVEは未割当。25.12.7へ更新すること",
-      "cvss": "9.8",
-      "cvssNote": "OpenWrt",
-      "exploit": "実悪用未確認",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：OpenWrt公式リリース・GHSAで確認、実悪用報告なし（範囲：ベンダー公式・KEV）",
-      "verify": "一次情報（GHSA・リリース文）で確認",
-      "kev": "",
-      "deadline": "",
-      "route": "ベンダー公式",
-      "os": "OpenWrt",
-      "affected": "25.12.7未満（uhttpd-mod-ubus搭載全リリース）",
-      "fixed": "25.12.7以降。暫定はLuCI到達範囲を管理ネットワークに制限、またはuhttpd停止",
-      "action": "OpenWrt uhttpdを修正版（25.12.7以降。暫定はLuCI到達範囲を管理ネットワークに制限、またはuhttpd停止）へ更新",
-      "overview": "LuCIのWebサーバuhttpdの/ubus JSON-RPC listメソッドに未認証で到達できるヒープ破壊。Web画面に到達できる者は認証なしにrootでコマンド実行し得る（報告者が25.12.6で実証）。既定ファイアウォールはWAN側を遮断するため、到達範囲はLAN等に限られる。CVEは未割当。25.12.7へ更新することの不具合です。25.12.7未満（uhttpd-mod-ubus搭載全リリース） が影響を受けます。修正版は 25.12.7以降。暫定はLuCI到達範囲を管理ネットワークに制限、またはuhttpd停止 です。",
-      "url": "https://github.com/openwrt/uhttpd/security/advisories/GHSA-788h-w5m4-j5xv"
-    },
-    {
-      "cve": "PSA-2026-00130-1",
-      "sev": "高",
-      "product": "Proxmox VE",
-      "vendor": "Proxmox",
-      "category": "仮想化基盤",
-      "type": "12/21公表の9件のアドバイザリ（PSA-2026-00130-1〜00138-1）の代表。細工したQEMUスナップショット状態によりホストrootでコード実行し得るほか、任意ホストファイル書き込み、リモート移行時のVMディスク書き込み、SDNコマンド注入等を含む。CVE・CVSSは公表なし。全ノードを更新すること",
-      "cvss": "未公表",
-      "cvssNote": "",
-      "exploit": "実悪用未確認",
-      "reality": "技術情報のみ（攻撃コードなし）／根拠：Proxmox公式アドバイザリを引用する二次情報（範囲：ベンダー公式・二次報道）",
-      "verify": "二次情報で確認",
-      "kev": "",
-      "deadline": "",
-      "route": "ベンダー公式（二次情報経由）",
-      "os": "OS非依存 / 未確認",
-      "affected": "修正前パッケージ",
-      "fixed": "qemu-server 9.2.25以降、pve-container 6.1.30以降、lxc-pve 7.0.0-3以降、libpve-network-api-perl 1.6.16以降",
-      "action": "Proxmox VEを修正版（qemu-server 9.2.25以降、pve-container 6.1.30以降、lxc-pve 7.0.0-3以降、libpve-network-api-perl 1.6.16以降）へ更新",
-      "overview": "12/21公表の9件のアドバイザリ（PSA-2026-00130-1〜00138-1）の代表。細工したQEMUスナップショット状態によりホストrootでコード実行し得るほか、任意ホストファイル書き込み、リモート移行時のVMディスク書き込み、SDNコマンド注入等を含む。CVE・CVSSは公表なし。全ノードを更新することの不具合です。修正前パッケージ が影響を受けます。修正版は qemu-server 9.2.25以降、pve-container 6.1.30以降、lxc-pve 7.0.0-3以降、libpve-network-api-perl 1.6.16以降 です。",
-      "url": "https://datazone.de/en/aktuelles/proxmox-ve-security-advisories-december-21-2026/"
-    }
-  ],
-  "actions": [
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "JPRS従来型証明書の失効日である本日12/22中に、延期分15,110枚の入れ替え完了と、全配備先で新証明書が提示され証明書エラーが出ていないことを確認する。12/26失効分も前倒しで確認する（情シス／サイト保守）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "HPE iLOは7をv1.27以降、6をv1.80以降、5（Gen10）をv3.23以降へ更新し、使わないIPMI-over-LANは無効のままにする。管理ネットワーク外から到達できるiLOは隔離する（サーバ管理者）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "Keycloak（外部IdP連携構成）は26.8.4以降へ更新し（最低26.8.3）、Red Hat buildは26.4.19／26.6.10、RH SSO 7.6は7.6.15へ更新する。更新前は管理者アカウントの不審ログインを調査する（認証基盤管理者）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "iPhone／iPadをiOS／iPadOS 27.3.1へ更新する。標的型攻撃の可能性が公表されているため、要職者・高リスク利用者を優先する（情シス／全社員）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "OpenWrtは25.12.7へ更新し、LuCI（uhttpd）への到達範囲を管理ネットワークに制限する。Proxmox VEは全ノードのパッケージを更新する（ネットワーク／仮想化管理者）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "今日中",
-      "today": true,
-      "text": "ferret One利用企業は外部サービス連携認証情報を失効・再発行し、連携先（Salesforce等）のアクセスログを確認する。損保ジャパン・三井住友信託・JRE MALL等を名乗る便乗連絡に警戒する（契約担当／全社員）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "継続",
-      "today": false,
-      "text": "Chrome P-256期限対応（期限2027-03-15）：自社サイトの証明書チェーンを確認し、CA・ホスティング事業者に移行計画を確認する（サイト保守）",
-      "owner": " ・ 対象: "
-    },
-    {
-      "deadline": "継続",
-      "today": false,
-      "text": "年末年始対策（IPA 12/17公表）：外部公開アプリと外部サービスの棚卸し、保有データの再点検、休暇中の連絡体制を確認する。対策が間に合わない不要システムは一時停止も選択肢とする（情シス）",
-      "owner": " ・ 対象: "
-    }
-  ],
-  "incidents": [
-    {
-      "title": "損害保険ジャパン（Scala Communications「i-entry」）",
-      "date": "2026-12-21 公表",
-      "count": "区分別最大値合計 約2,757万件",
-      "method": "12/4にアンケートシステムへ侵入、Webサーバに不正プログラム設置、共有DBからデータ窃取",
-      "impact": "【続報】規模が新たに公表された。区分別最大値の単純合計は約2,757万件（契約者氏名・連絡先・生年月日・証券番号最大1,162万件等、自由記述最大96万件には健康関連情報が含まれ得る）。重複・名寄せは精査中で、実人数ではない。口座・カード・マイナンバーは確認されず、悪用・公開も未確認",
-      "note": "保険 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「損害保険ジャパン」について、自社で気をつけることは？"
-    },
-    {
-      "title": "三井住友信託銀行「三井住友信託ライフガイド」等",
-      "date": "2026-12-21 公表",
-      "count": "最大約377万件",
-      "method": "12/18に侵入を検知しサービス切断、12/19に情報閲覧の痕跡を確認",
-      "impact": "DC加入者等約360万件（氏名・生年月日・基礎年金番号、うち給付受給者約21万件は給付額・振込口座含む）、積立申請者約17万件（うち850件はキャッシュカード暗証番号を含み得る）。資産被害・悪用は未確認。サービス停止中、再開未定",
-      "note": "金融 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「三井住友信託銀行三井住友信託ライフガイド等」について、自社で気をつけることは？"
-    },
-    {
-      "title": "ファンケル（FANCL Online）",
-      "date": "2026-12-21 公表",
-      "count": "670,712名",
-      "method": "12/15〜16に会員情報が閲覧され、12/17に発見",
-      "impact": "氏名・住所・電話・メール・生年月日・性別・顧客番号 670,712名。決済・カード情報は含まず、悪用は未確認",
-      "note": "小売・EC ・ 二次情報で確認",
-      "url": "",
-      "ask": "「ファンケル」について、自社で気をつけることは？"
-    },
-    {
-      "title": "JR東日本「JRE MALL」",
-      "date": "2026-12-21 公表",
-      "count": "最大150,268人＋注文234,035件",
-      "method": "12/18に侵入を確認",
-      "impact": "会員情報最大150,268人、注文情報最大234,035件、JRE ID利用者ID 423件（ログインID・氏名・住所・電話・メール・配送先・購入品等）。カード情報・ログインパスワードの漏えいは未確認。一部サービス停止、電子チケット表示・利用不可、再開未定",
-      "note": "小売・EC ・ 二次情報で確認（Lab発見・一次引用で裏取り）",
-      "url": "",
-      "ask": "「JR東日本JRE MALL」について、自社で気をつけることは？"
-    },
-    {
-      "title": "ベーシック「ferret One」",
-      "date": "2026-12-21 公表",
-      "count": "106サイト（認証情報取得）",
-      "method": "11/27〜12/17、システムの不備を突き顧客が登録した外部サービス連携認証情報を取得",
-      "impact": "認証情報取得の顧客サイト106サイト（12/21 13時時点）。12/17に一部顧客の外部サービス環境へ認証情報でアクセス。同社のSalesforce環境もアクセスされ顧客・見込み客・従業員情報等が閲覧された。ferret One内のリード情報漏えいは未確認。経路遮断・修正版は12/18、個人情報保護委員会へ12/21報告",
-      "note": "SaaS・マーケティング ・ 二次情報で確認",
-      "url": "",
-      "ask": "「ベーシックferret One」について、自社で気をつけることは？"
-    },
-    {
-      "title": "AOKIホールディングス（AOKI／ORIHICA公式オンラインショップ）",
-      "date": "2026-12-21 公表",
-      "count": "件数未公表",
-      "method": "運用委託先システムで2件の事案を新たに確認",
-      "impact": "12/5〜7に店舗アカウントへ不正ログインしWeb注文の顧客・配送先情報が漏えい。12/6〜7にシステム侵入で管理画面アカウント情報（氏名・メール等）が漏えい。会員・注文情報、カード情報、パスワードは含まず",
-      "note": "小売・EC ・ 二次情報で確認",
-      "url": "",
-      "ask": "「AOKIホールディングス」について、自社で気をつけることは？"
-    },
-    {
-      "title": "大和証券「ダイワファンドラップオンライン」",
-      "date": "2026-12-21 公表",
-      "count": "243口座",
-      "method": "システムへの侵入",
-      "impact": "243口座の契約者氏名・口座番号等の顧客情報が漏えい",
-      "note": "金融 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「大和証券ダイワファンドラップオンライン」について、自社で気をつけることは？"
-    },
-    {
-      "title": "Notta",
-      "date": "2026-12-21 公表",
-      "count": "影響範囲未確認",
-      "method": "12/20からサービス停止、12/21に外部攻撃を検知したと公表",
-      "impact": "Web・モバイル・デスクトップアプリ利用不可（端末内ローカル録音は可能）。顧客データへの影響は調査中。再開見通しは未確定で、12/22正午までに続報予定とされた",
-      "note": "SaaS・音声 ・ 一次情報（公式サポート）で確認",
-      "url": "",
-      "ask": "「Notta」について、自社で気をつけることは？"
-    },
-    {
-      "title": "スターツ出版「オズモール」",
-      "date": "2026-12-21 公表",
-      "count": "件数未公表",
-      "method": "【続報】新環境で再構築し12/21 10:30に一部再開",
-      "impact": "旅行予約・婦人科予約・アプリを除き再開。影響範囲の拡大はなく、一部会員のメールアドレス漏えいの可能性のみ",
-      "note": "メディア・予約 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「スターツ出版オズモール」について、自社で気をつけることは？"
-    },
-    {
-      "title": "インフォネット「infoCMS」",
-      "date": "2026-12-21 公表",
-      "count": "96,663名",
-      "method": "【続報】第4報。影響範囲は第3報から不変",
-      "impact": "顧客11組織、累計96,663名。静的HTMLによる暫定公開はほぼ完了、本格復旧は2027年1〜2月予定",
-      "note": "CMS・自治体等 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「インフォネットinfoCMS」について、自社で気をつけることは？"
-    },
-    {
-      "title": "UP-T（丸井織物）",
-      "date": "2026-12-21 公表",
-      "count": "件数未公表",
-      "method": "外部メール配信サービス連携API経由の不正アクセス（12/19 14:51遮断）",
-      "impact": "一部利用者の氏名・住所・メール・電話・購入履歴の一部が漏えい。パスワード・口座・カードは含まず。原因・人数は調査中",
-      "note": "小売・EC ・ 二次情報で確認",
-      "url": "",
-      "ask": "「UP-T」について、自社で気をつけることは？"
-    },
-    {
-      "title": "大丸鋲螺製作所オンラインショップ",
-      "date": "2026-12-21 公表",
-      "count": "1,941人",
-      "method": "12/2〜5にオンラインショップシステムへ侵入。認証設定の一部が初期設定のままだったことが原因と公表",
-      "impact": "1,941人（氏名・会社・住所・電話・メール・生年月日・暗号化パスワード・注文履歴）。カード情報は保有せず",
-      "note": "小売・EC ・ 二次情報で確認",
-      "url": "",
-      "ask": "「大丸鋲螺製作所オンラインショップ」について、自社で気をつけることは？"
-    },
-    {
-      "title": "東京都（研修プラットフォーム「manaable」）",
-      "date": "2026-12-21 公表",
-      "count": "1,190名",
-      "method": "研修プラットフォームへの侵入",
-      "impact": "受講者・都職員あわせて1,190名の個人情報が漏えいした可能性",
-      "note": "自治体・研修 ・ 二次情報で確認",
-      "url": "",
-      "ask": "「東京都」について、自社で気をつけることは？"
-    },
-    {
-      "title": "佐川急便「お荷物問い合わせサービス」関連（京輪社・TAC等）",
-      "date": "2026-12-21 公表",
-      "count": "全体は既出（再計上なし）",
-      "method": "【続報】顧客企業が自社配送データの対象化を公表",
-      "impact": "全体最大約5,323万件（重複含む）は既出のため再計上しない。顧客企業別の件数は未確認",
-      "note": "物流 ・ 一次情報（顧客企業公表）で確認",
-      "url": "",
-      "ask": "「佐川急便お荷物問い合わせサービス関連」について、自社で気をつけることは？"
-    }
-  ],
-  "incidentsNote": "2026/12/22 | 12/21公表分を中心に掲載（大型公表が集中）",
-  "vendors": [
-    {
-      "name": "Apple",
-      "status": "更新あり",
-      "hasUpdate": true,
-      "body": "iOS／iPadOS 27.3.1（CVE-2026-145459、悪用の可能性を公表）ほか2件を12/21公開。対象端末を27.3.1へ更新",
-      "meta": "Tier Tier 1 ・ X引用: 確認なし",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-      "ask": "「Apple」の今日の更新について教えて"
-    },
-    {
-      "name": "HPE（BMCカテゴリ）",
-      "status": "更新あり（続報・未掲載分）",
-      "hasUpdate": true,
-      "body": "【続報（未掲載分）】iLO 13件（HPESBHF05210／05205、12/18公表）。Critical 2件。Dell iDRAC・Lenovo XClarityの新規は確認できず。iLO 7 v1.27／iLO 6 v1.80／iLO 5 v3.23以降へ更新、IPMI無効化確認",
-      "meta": "Tier Tier 2（BMC） ・ X引用: 確認なし",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US",
-      "ask": "「HPE（BMCカテゴリ）」の今日の更新について教えて"
-    },
-    {
-      "name": "JPRS／セコムトラストシステムズ（STS）",
-      "status": "更新あり（続報・本日失効）",
-      "hasUpdate": true,
-      "body": "【続報】延期分15,110枚のうちJPRS従来型証明書が本日12/22に失効。生命・重要インフラ影響分は12/26までに失効。本日中に全配備先で新証明書提示・エラーなしを確認",
-      "meta": "Tier 期限対応 ・ X引用: 確認なし",
-      "url": "",
-      "ask": "「JPRS／セコムトラストシステムズ（STS）」の今日の更新について教えて"
-    },
-    {
-      "name": "Google（Chrome） / Microsoft / Cisco／Fortinet／VMware（Broadcom） / その他Tier 1（Adobe・Oracle・SAP等） / 隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ） 等（Tier 1 一括）",
-      "status": "新規なし・継続注意",
-      "hasUpdate": false,
-      "body": "本日の新規公式更新は確認できず。継続して各ベンダーの公式アドバイザリを確認してください。",
-      "meta": "Tier 1 ・ X引用: 確認なし",
-      "url": null,
-      "ask": null
-    }
-  ],
-  "ipa": [
-    {
-      "category": "注意喚起",
-      "date": "2026-12-22",
-      "dedup": "→ 更新なし",
-      "title": "JPCERT/CC：本日新規なし",
-      "body": "JPCERT/CC RSSの最新は12/18 Node.js注意喚起（CVE-2026-143945）で、新規公表は確認できず。",
-      "url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
-      "ask": "「JPCERT/CC：本日新規なし」について、要点を教えて"
-    },
-    {
-      "category": "JVN",
-      "date": "2026-12-21",
-      "dedup": "→ 新規",
-      "title": "mackerel-agentのアクセス制限不備（CVE-2026-154848）",
-      "body": "Linuxパッケージ0.35.1〜0.89.0未満。ログイン済みローカル利用者がプラグイン実行権限でアクセスできるファイルを改ざんし得る。CVSS 3.1で7.1、修正は0.89.0。ローカル前提のためマスター選定基準外として本欄に掲載。",
-      "url": "https://jvn.jp/vu/JVNVU96673373/",
-      "ask": "「mackerel-agentのアクセス制限不備」について、要点を教えて"
-    },
-    {
-      "category": "JVN",
-      "date": "2026-12-21",
-      "dedup": "→ 新規",
-      "title": "Cente MQTTcの境界外読み取り（CVE-2026-154327）",
-      "body": "1.21以前。細工したMQTTパケットで製品がクラッシュし得る。CVSS 3.1で5.3、修正版番号は未確認。選定基準外として本欄に掲載。",
-      "url": "https://jvn.jp/vu/JVNVU99894117/",
-      "ask": "「Cente MQTTcの境界外読み取り」について、要点を教えて"
-    },
-    {
-      "category": "KEV",
-      "date": "2026-12-22",
-      "dedup": "→ 更新なし",
-      "title": "CISA KEV：新規追加なし",
-      "body": "カタログ2026.12.18、総数1,861件。前回スナップショットからの追加は0件。",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "ask": "「CISA KEV：新規追加なし」について、要点を教えて"
-    },
-    {
-      "category": "SCS",
-      "date": "2026-12-22",
-      "dedup": "→ 更新なし",
-      "title": "SCS評価制度：本日更新なし",
-      "body": "評価機関等のリストは2026年12月下旬、登録申請ガイドは12月末頃、★3／★4申請受付は2027年3月予定（既出）。下段に機械収集リストを掲載。",
-      "url": "",
-      "ask": "「SCS評価制度：本日更新なし」について、要点を教えて"
-    }
-  ],
-  "social": {
-    "note": "Instagram の検索は承認済みクエリ4件で検索のみ実施（投稿はしません）。X は API 未接続のため、X引用は二次情報のみを確認しています。海外動向は2026-12-22 ダッシュボード収集分です。",
-    "overseasLabel": "海外動向: ",
-    "overseas": "Fnac Darty（フランス）データ窃取（識別子なし、12/21確認。アプリケーションの不備を突きサーバDBから顧客データを抽出。氏名・メール・郵便住所が対象で、銀行情報・パスワードは対象外とされる。件数・侵入時期・日本国内影響は未確認）／ Carrefour Belgium（Bonus Card）（識別子なし、12/20確認。ロイヤルティプログラムのデータ（氏名・住所・メール・生年月日・電話・カード番号）へアクセス。銀行・決済・パスワードは対象外とされる。件数・日本国内影響は未確認）／ Eurostar（委託先アプリ）（識別子なし、12/17の委託先アプリ事案を12/19〜20に公表。氏名・メール・電話・生年月日・旅程・予約番号・座席番号が見られた可能性。決済・パスポート・パスワードは対象外とされる。件数・委託先名・日本国内影響は未確認）",
-    "searchLabel": "本日の検索状況: ",
-    "searchStatus": "Instagram ソーシャルサーチで0件検出（検証状態はいずれも「SNS投稿・未確認」）。X は未接続、X引用は 確認なし（X引用・二次情報）",
-    "items": []
-  },
-  "notes": "※ 漏えい件数合計は公表された最大値の単純合計で、区分・事案間の重複を含みます。佐川急便全体最大約5,323万件は既出のため再計上していません。件数未公表の事案は含みません。",
-  "sources": [
-    {
-      "label": "損害保険ジャパン「i-entry」侵入（）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
-    },
-    {
-      "label": "三井住友信託銀行「ライフガイド」等侵入（）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/"
-    },
-    {
-      "label": "HPE iLO 5/6/7 複数脆弱性（CVE-2026-155706）",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
-    },
-    {
-      "label": "Apple iOS／iPadOS 27.3.1（CVE-2026-145459）",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
-    },
-    {
-      "label": "Keycloak identity brokering認証回避（CVE-2026-127227）",
-      "url": "https://breachnews.com/cyber-attacks/keycloak-cve-2026-127227-authentication-bypass/"
-    },
-    {
-      "label": "HPE iLO 5/6/7（IPMI）（CVE-2026-155706）",
-      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05205en_us&docLocale=en_US"
-    },
-    {
-      "label": "OpenWrt uhttpd（GHSA-788h-w5m4-j5xv）",
-      "url": "https://github.com/openwrt/uhttpd/security/advisories/GHSA-788h-w5m4-j5xv"
-    },
-    {
-      "label": "Proxmox VE（PSA-2026-00130-1）",
-      "url": "https://datazone.de/en/aktuelles/proxmox-ve-security-advisories-december-21-2026/"
-    },
-    {
-      "label": "JPCERT/CC：本日新規なし",
-      "url": "https://www.jpcert.or.jp/rss/jpcert.rdf"
-    },
-    {
-      "label": "mackerel-agentのアクセス制限不備（CVE-2026-154848）",
-      "url": "https://jvn.jp/vu/JVNVU96673373/"
-    },
-    {
-      "label": "Cente MQTTcの境界外読み取り（CVE-2026-154327）",
-      "url": "https://jvn.jp/vu/JVNVU99894117/"
-    },
-    {
-      "label": "CISA KEV：新規追加なし",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-    }
-  ],
-  "qaRules": [
-    {
-      "keys": [
-        "一番危ない",
-        "いちばん危ない",
-        "最優先",
-        "まず何を",
-        "今日の要点",
-        "top5",
-        "TOP5"
-      ],
-      "answer": "今日一番危ないのは 損害保険ジャパン「i-entry」侵入（区分別最大値合計 約2,757万件 ・ 悪用・公開は未確認（12/21時点））だよ。【続報】12/4侵入の規模が新たに公表された。契約者情報最大1,162万件等、区分別最大値の単純合計は約2,757万件で重複含む。口座・カード・マイナンバーは確認されず、悪用・公開も未確認。まずやることは 便乗連絡に警戒し、確認は公式窓口から行うこと。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #1",
-        "損害保険ジャパン「i-entry」侵入"
-      ]
-    },
-    {
-      "keys": [
-        "損害保険ジャパン「i-entry」侵入",
-        "損害保険ジャパン「i-entry」侵入"
-      ],
-      "answer": "【続報】12/4侵入の規模が新たに公表された。契約者情報最大1,162万件等、区分別最大値の単純合計は約2,757万件で重複含む。口座・カード・マイナンバーは確認されず、悪用・公開も未確認。対策は 便乗連絡に警戒し、確認は公式窓口から行うこと。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #1",
-        "損害保険ジャパン「i-entry」侵入"
-      ]
-    },
-    {
-      "keys": [
-        "三井住友信託銀行「ライフガイド」等侵入",
-        "三井住友信託銀行「ライフガイド」等侵入"
-      ],
-      "answer": "DC加入者等約360万件（基礎年金番号含む、給付受給者約21万件は振込口座含む）と積立申請者約17万件（850件は暗証番号を含み得る）。サービス停止中、再開未定。対策は 便乗連絡に警戒し、暗証番号変更の案内有無を公式で確認すること。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #2",
-        "三井住友信託銀行「ライフガイド」等侵入"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 5/6/7 複数脆弱性",
-        "CVE-2026-155706"
-      ],
-      "answer": "【続報（未掲載分）】12/18公表分。IPMI-over-LAN認証回避（9.0／CVSS 4.0で9.2）とiLO 7 Firmware Update Managerメモリ破壊（9.1）を含む13件。連鎖でiLO 7上の任意コード実行に至り得る。修正はiLO 7 v1.27／iLO 6 v1.80／iLO 5 v3.23以降。対策は 更新＋IPMI無効化確認＋管理ネットワーク隔離。検証：CVEレコード・二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #3",
-        "HPE iLO 5/6/7 複数脆弱性"
-      ]
-    },
-    {
-      "keys": [
-        "Apple iOS／iPadOS 27.3.1",
-        "CVE-2026-145459"
-      ],
-      "answer": "MobileBackupの細工したSQLite処理で任意コード実行。AppleはiOS 27.3未満を狙った標的型攻撃で悪用された可能性があるとの報告を把握と公表。WebKit・BoringSSLの修正も含む。対策は 27.3.1へ更新、要職者・高リスク利用者を優先。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #4",
-        "Apple iOS／iPadOS 27.3.1"
-      ]
-    },
-    {
-      "keys": [
-        "Keycloak identity brokering認証回避",
-        "CVE-2026-127227"
-      ],
-      "answer": "【続報（未掲載分）】外部IdP連携構成で、外部IdPの有効アカウントからパスワード・MFAなしに管理者含む任意ユーザーとしてログインできる。12/20に侵害調査で初期侵入に使われた疑いが報道された。12/21の26.8.4でも認証まわりの修正追加。対策は 26.8.4以降へ更新＋不審ログイン調査。検証：二次情報で確認だよ。",
-      "grounds": [
-        "TOP5 #5",
-        "Keycloak identity brokering認証回避"
-      ]
-    },
-    {
-      "keys": [
-        "漏えい",
-        "情報漏えい",
-        "国内",
-        "事案"
-      ],
-      "answer": "国内では 損害保険ジャパン（Scala Communications「i-entry」）（区分別最大値合計 約2,757万件）など 14件の事案が公表されているよ。漏えい合計は 最大値単純合計 約3,240万件 だよ。",
-      "grounds": [
-        "国内事案"
-      ]
-    },
-    {
-      "keys": [
-        "Apple"
-      ],
-      "answer": "Appleの今日の更新は iOS／iPadOS 27.3.1（CVE-2026-145459、悪用の可能性を公表）ほか2件を12/21公開。対象端末を27.3.1へ更新 だよ。",
-      "grounds": [
-        "Apple"
-      ]
-    },
-    {
-      "keys": [
-        "HPE（BMCカテゴリ）"
-      ],
-      "answer": "HPE（BMCカテゴリ）の今日の更新は 【続報（未掲載分）】iLO 13件（HPESBHF05210／05205、12/18公表）。Critical 2件。Dell iDRAC・Lenovo XClarityの新規は確認できず。iLO 7 v1.27／iLO 6 v1.80／iLO 5 v3.23以降へ更新、IPMI無効化確認 だよ。",
-      "grounds": [
-        "HPE（BMCカテゴリ）"
-      ]
-    },
-    {
-      "keys": [
-        "JPRS／セコムトラストシステムズ（STS）"
-      ],
-      "answer": "JPRS／セコムトラストシステムズ（STS）の今日の更新は 【続報】延期分15,110枚のうちJPRS従来型証明書が本日12/22に失効。生命・重要インフラ影響分は12/26までに失効。本日中に全配備先で新証明書提示・エラーなしを確認 だよ。",
-      "grounds": [
-        "JPRS／セコムトラストシステムズ（STS）"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155716"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7 Firmware Update Managerのメモリ破壊。認証済み高権限ユーザーが細工したファームウェアパッケージで任意コード実行またはDoSに至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155716",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155707"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7のASN.1解析における複数のメモリ破壊。DoSに至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155707",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155709"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7の権限昇格。権限分離制御を回避してrootで任意コード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155709",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155714"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7のSSH設定アクセス制御の問題。昇格した権限でコード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155714",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155715"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7のWebサーバ権限管理の問題。昇格した権限でコード実行に至り得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155715",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155708"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7のファームウェア検証における署名検証回避。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155708",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155718"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7 Firmware Update Managerのメモリ破壊。認証済み高権限ユーザーによる任意コード実行またはDoS。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155718",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "HPE iLO 7",
-        "CVE-2026-155712"
-      ],
-      "answer": "HPE iLO 7【続報（未掲載分）】iLO 7 RedfishのSNMP設定。管理権限の遠隔ユーザーがSNMP設定指示を注入し、SNMPサービスがアクセスできるファイルを上書きし得る。HPEはiLO 7の複数脆弱性の連鎖で任意コード実行・管理環境侵害に至り得ると明記。修正はiLO 7 v1.27以降／iLO 6 v1.80以降／iLO 5（Gen10）v3.23以降（旧版へのロールバック不可）の不具合です。v1.27未満 が影響を受けます。修正版は v1.27以降（旧版へのロールバック不可） です。だよ。対策は HPE iLO 7を修正版（v1.27以降（旧版へのロールバック不可））へ更新だよ。",
-      "grounds": [
-        "CVE-2026-155712",
-        "HPE iLO 7"
-      ]
-    },
-    {
-      "keys": [
-        "OpenWrt uhttpd",
-        "GHSA-788h-w5m4-j5xv"
-      ],
-      "answer": "OpenWrt uhttpdLuCIのWebサーバuhttpdの/ubus JSON-RPC listメソッドに未認証で到達できるヒープ破壊。Web画面に到達できる者は認証なしにrootでコマンド実行し得る（報告者が25.12.6で実証）。既定ファイアウォールはWAN側を遮断するため、到達範囲はLAN等に限られる。CVEは未割当。25.12.7へ更新することの不具合です。25.12.7未満（uhttpd-mod-ubus搭載全リリース） が影響を受けます。修正版は 25.12.7以降。暫定はLuCI到達範囲を管理ネットワークに制限、またはuhttpd停止 です。だよ。対策は OpenWrt uhttpdを修正版（25.12.7以降。暫定はLuCI到達範囲を管理ネットワークに制限、またはuhttpd停止）へ更新だよ。",
-      "grounds": [
-        "GHSA-788h-w5m4-j5xv",
-        "OpenWrt uhttpd"
-      ]
-    },
-    {
-      "keys": [
-        "Proxmox VE",
-        "PSA-2026-00130-1"
-      ],
-      "answer": "Proxmox VE12/21公表の9件のアドバイザリ（PSA-2026-00130-1〜00138-1）の代表。細工したQEMUスナップショット状態によりホストrootでコード実行し得るほか、任意ホストファイル書き込み、リモート移行時のVMディスク書き込み、SDNコマンド注入等を含む。CVE・CVSSは公表なし。全ノードを更新することの不具合です。修正前パッケージ が影響を受けます。修正版は qemu-server 9.2.25以降、pve-container 6.1.30以降、lxc-pve 7.0.0-3以降、libpve-network-api-perl 1.6.16以降 です。だよ。対策は Proxmox VEを修正版（qemu-server 9.2.25以降、pve-container 6.1.30以降、lxc-pve 7.0.0-3以降、libpve-network-api-perl 1.6.16以降）へ更新だよ。",
-      "grounds": [
-        "PSA-2026-00130-1",
-        "Proxmox VE"
-      ]
-    },
-    {
-      "keys": [
-        "天気",
-        "予報",
-        "嵐"
-      ],
-      "answer": "今日のサイバー天気は「大雨」だよ。緊急 5 ・ 高 8 ・ KEV 0。国内は 14件、漏えいは 最大値単純合計 約3,240万件 だよ。",
-      "grounds": [
-        "今日のサイバー天気",
-        "本日の指標"
-      ]
-    },
-    {
-      "keys": [
-        "対策",
-        "やること",
-        "アクション"
-      ],
-      "answer": "今日やることは JPRS従来型証明書の失効日である本日12/22中に、延期分15,110枚の入れ替え完了と、全配備先で新証明書が提示され証明書エラーが出ていないことを確認する。12/26失効分も前倒しで確認する（情シス／サイト保守）、HPE iLOは7をv1.27以降、6をv1.80以降、5（Gen10）をv3.23以降へ更新し、使わないIPMI-over-LANは無効のままにする。管理ネットワーク外から到達できるiLOは隔離する（サーバ管理者）、Keycloak（外部IdP連携構成）は26.8.4以降へ更新し（最低26.8.3）、Red Hat buildは26.4.19／26.6.10、RH SSO 7.6は7.6.15へ更新する。更新前は管理者アカウントの不審ログインを調査する（認証基盤管理者） だよ。",
-      "grounds": [
-        "実施すべき対策",
-        "本日のアクション"
-      ]
-    },
-    {
-      "keys": [
-        "ipa",
-        "IPA",
-        "scs"
-      ],
-      "answer": "IPAの今日の掲載は JPCERT/CC：本日新規なし、mackerel-agentのアクセス制限不備（CVE-2026-154848）、Cente MQTTcの境界外読み取り（CVE-2026-154327）、CISA KEV：新規追加なし、SCS評価制度：本日更新なし だよ。",
-      "grounds": [
-        "IPA・SCS評価制度"
-      ]
-    },
-    {
-      "keys": [
-        "instagram",
-        "Instagram",
-        "SNS"
-      ],
-      "answer": "Instagram の検索で 0件検出したよ。内容は未確認として扱うよ。",
-      "grounds": [
-        "海外動向・SNS・Instagram ソーシャルサーチ"
-      ]
-    }
-  ],
-  "qaExamples": [
-    "今日一番危ないのはどれ？まず何をすべき？",
-    "損害保険ジャパン「i-entry」侵入の脆弱性はどんな内容？",
-    "KEVの期限が近いものはある？"
-  ]
-},
 "2026-12-23": {
   "meta": {
     "dateValue": "2026-12-23",
@@ -7476,10 +6241,811 @@ var REPORT_DATA_BY_DATE = {
     "USAEL「TRIPHOO」の脆弱性はどんな内容？",
     "KEVの期限が近いものはある？"
   ]
+},
+"2026-12-29": {
+  "meta": {
+    "dateValue": "2026-12-29",
+    "dateLabel": "2026/12/29",
+    "dateOptions": [
+      {
+        "value": "2026-12-29",
+        "label": "2026/12/29"
+      }
+    ],
+    "period": "対象期間: 主に 2026-12-28〜12-29"
+  },
+  "snsTrial": null,
+  "tiles": [
+    {
+      "icon": "flame",
+      "bg": "var(--critical)",
+      "badge": "5",
+      "label": "TOP5",
+      "sub": "重要アラート",
+      "target": "top5",
+      "ariaLabel": "TOP5（重要アラート）へ移動する"
+    },
+    {
+      "icon": "radar",
+      "bg": "var(--critical)",
+      "badge": "4",
+      "label": "脆弱性",
+      "sub": "緊急 4件",
+      "target": "vulnerabilities",
+      "ariaLabel": "脆弱性（緊急 4件）へ移動する",
+      "sev": "緊急"
+    },
+    {
+      "icon": "shield",
+      "bg": "#7a271a",
+      "badge": "3",
+      "label": "KEV",
+      "sub": "悪用確認済み",
+      "target": "vulnerabilities",
+      "ariaLabel": "KEV（悪用確認済み）へ移動する",
+      "kev": true
+    },
+    {
+      "icon": "bug",
+      "bg": "var(--accent)",
+      "badge": "5",
+      "label": "脆弱性一覧",
+      "sub": "全5件",
+      "target": "vulnerabilities",
+      "ariaLabel": "脆弱性一覧（全5件）へ移動する"
+    },
+    {
+      "icon": "checklist",
+      "bg": "#027a48",
+      "badge": "10",
+      "label": "対策",
+      "sub": "やること一覧",
+      "target": "countermeasures",
+      "ariaLabel": "対策（やること一覧）へ移動する"
+    },
+    {
+      "icon": "pin",
+      "bg": "var(--medium)",
+      "badge": "8",
+      "label": "国内事案",
+      "sub": "8件",
+      "target": "incidents",
+      "ariaLabel": "国内事案（8件）へ移動する"
+    },
+    {
+      "icon": "database",
+      "bg": "#b54708",
+      "badge": null,
+      "label": "漏洩件数",
+      "sub": "最大値単純合計 約38万件等",
+      "target": "incidents",
+      "ariaLabel": "漏洩件数（最大値単純合計 約38万件等）へ移動する"
+    },
+    {
+      "icon": "building",
+      "bg": "#363f72",
+      "badge": "0",
+      "label": "ベンダー",
+      "sub": "0件更新",
+      "target": "vendor",
+      "ariaLabel": "ベンダー（0件更新）へ移動する"
+    },
+    {
+      "icon": "landmark",
+      "bg": "#363f72",
+      "badge": "4",
+      "label": "IPA・SCS",
+      "sub": "4件掲載",
+      "target": "ipa",
+      "ariaLabel": "IPA・SCS（4件掲載）へ移動する"
+    },
+    {
+      "icon": "instagram",
+      "bg": "#c13584",
+      "badge": null,
+      "label": "Instagram",
+      "sub": "0件検出",
+      "target": "social",
+      "ariaLabel": "Instagram（0件検出）へ移動する"
+    },
+    {
+      "icon": "help",
+      "bg": "#0e7c6b",
+      "badge": null,
+      "label": "質問",
+      "sub": "SARAに聞く",
+      "target": "ask",
+      "ariaLabel": "質問（SARAに聞く）へ移動する"
+    }
+  ],
+  "xStatus": "X: X API未接続のため未確認（X引用は二次情報のみ確認。本日は 確認なし。X投稿URL・拡散状況は未確認／取得不可）",
+  "forecast": {
+    "level": "雨",
+    "statsLines": [
+      "緊急 4 ・ 高 1 ・ KEV 3",
+      "国内 8 ・ 漏洩 最大値単純合計 約38万件等"
+    ],
+    "patterns": [
+      {
+        "topic": "サイバー",
+        "face": "serious",
+        "text": "本日は、CISA KEVに3件が新規追加されました。Movable Typeの認証不要コード実行（CVE-2026-139968、CVSS 9.8）とSonicWall SMA1000の認証回避（CVE-2026-152654、CVSS 9.8）は現実度が上がり悪用確認済みとなり、Rocket Terminal Emulator Web Editionの認証欠如（CVE-2026-155261）も悪用確認済みです。あわせて、MSP向けHaloPSAの認証不要RCE「Halo2Shell」は公開検証コードに続き実悪用が確認され、GROWIでは悪用が疑われる事象の報告があります。PaperCut NG/MFの修正版は本日12月29日08:00（日本時間）提供予定です。国内では、ミンカブの法人向け金融情報サービスでID・パスワード約28万件の参照が確認され、デジタル庁GSSでは政府職員らの個人情報約6万1千件の漏えいおそれが公表されました。詳しくは各シートをご覧ください。気になることがあれば聞いてね。"
+      },
+      {
+        "topic": "ベンダー",
+        "face": "serious",
+        "text": "ベンダー情報だよ。今日は PaperCut（NG/MF） に公式更新があったよ。【続報】修正版26.0.8／25.0.15は本日12/29 08:00（日本時間）提供予定。作成時点では提供開始・CVE番号は未確認 ほか 2 件のベンダー更新も確認してるよ。"
+      },
+      {
+        "topic": "グルメ",
+        "face": "smile",
+        "text": "今日のグルメニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
+      },
+      {
+        "topic": "ガジェット",
+        "face": "worried",
+        "text": "今日のガジェットニュースは、まだ確認できていないよ。ニュースサイトで確認できた日に、ここで感想を話すね。"
+      }
+    ]
+  },
+  "top5": [
+    {
+      "rank": 1,
+      "severity": "緊急",
+      "followup": true,
+      "title": "SonicWall SMA1000認証回避",
+      "meta": "CVE-2026-152654 ・ CVSS 9.8 (v3) ・ 悪用確認済み（KEV掲載）",
+      "overview": "【続報】現実度が上がりました。12/28にCISA KEVへ追加され、悪用確認済みとなりました。管理コンソールREST APIの認証回避で、設定の閲覧・変更や、SSH到達時はOS乗っ取りにつながり得ます。",
+      "reality": "悪用確認済み／根拠：CISA KEV 2026-12-28追加",
+      "action": "12.4.3-04052以降へ更新し侵害確認。検証：KEV・ベンダー公式で確認",
+      "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+      "ask": "「SonicWall SMA1000認証回避」について、まず何をすべき？"
+    },
+    {
+      "rank": 2,
+      "severity": "緊急",
+      "followup": true,
+      "title": "Movable Typeコード実行",
+      "meta": "CVE-2026-139968 ・ CVSS 9.8 (v3) ・ 悪用確認済み（KEV掲載）",
+      "overview": "【続報】12/28にCISA KEVへ追加されました。Listing Frameworkの不備で、アカウントなしにPerlコードを実行し得ます。修正版は12/22公開済みです。",
+      "reality": "悪用確認済み／根拠：CISA KEV 2026-12-28追加、シックス・アパート攻撃観測",
+      "action": "9.3.3／9.0.13／8.8.9へ更新しログ確認。検証：KEV・ベンダー公式で確認",
+      "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+      "ask": "「Movable Typeコード実行」について、まず何をすべき？"
+    },
+    {
+      "rank": 3,
+      "severity": "緊急",
+      "followup": false,
+      "title": "HaloPSA「Halo2Shell」",
+      "meta": "CVE未割当 / CVSS 9.8（研究者評価） ・ 悪用確認済み",
+      "overview": "MSP向けPSA基盤HaloPSAで、認証なしにSYSTEM権限でコードを実行し得る検証コードが12/27公開され、未更新の自前運用環境で実悪用が確認されました。ホスト型は修正済みです。",
+      "reality": "悪用確認済み／根拠：Huntress SOC観測とHalo公表（二次情報）",
+      "action": "自前運用は到達を止めて2.250.115／2.264.9へ更新。検証：二次情報で確認",
+      "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+      "ask": "「HaloPSA「Halo2Shell」」について、まず何をすべき？"
+    },
+    {
+      "rank": 4,
+      "severity": "緊急",
+      "followup": true,
+      "title": "PaperCut NG/MF修正版本日提供",
+      "meta": "CVE未公表 ・ 悪用確認済み",
+      "overview": "【続報】悪用確認済みゼロデイ連鎖の修正版26.0.8／25.0.15が本日12/29 08:00（日本時間）提供予定です。作成時点では提供開始は未確認です。",
+      "reality": "悪用確認済み／根拠：PaperCut公表（二次情報で確認）",
+      "action": "08:00に更新し、到達遮断と侵害確認を継続。検証：二次情報で確認",
+      "url": "https://labs.beazley.security/advisories/BSL-A1277",
+      "ask": "「PaperCut NG/MF修正版本日提供」について、まず何をすべき？"
+    },
+    {
+      "rank": 5,
+      "severity": "緊急",
+      "followup": false,
+      "title": "ミンカブID・パスワード参照",
+      "meta": "約28万件 ・ 二次被害は未確認",
+      "overview": "法人向けFX・商品先物情報サービスのログイン情報管理DBへ不正アクセスがあり、ID・パスワード約28万件、氏名約2,300件、メールアドレス約120件が第三者に参照されたと公表されました。取引口座の認証情報ではないと説明されています。",
+      "reality": "-",
+      "action": "パスワード変更と便乗連絡警戒。検証：二次情報で確認（適時開示引用）",
+      "url": "https://sitepick.jp/articles/minkabu-solution-incident/",
+      "ask": "「ミンカブID・パスワード参照」について、まず何をすべき？"
+    }
+  ],
+  "vulns": [
+    {
+      "cve": "CVE-2026-152654",
+      "sev": "緊急",
+      "product": "SonicWall SMA1000",
+      "vendor": "SonicWall",
+      "category": "境界機器（リモートアクセス）",
+      "type": "【続報】現実度が上がりました。2026-12-28にCISA KEVへ追加され、悪用確認済みとなりました。SMA1000管理コンソールREST APIの認証回避（CWE-288）で、管理インターフェースへ到達できる認証なしの攻撃者が機器設定を読み取り、セキュリティ設定を変更し得ます。SSHへ到達できる場合は基盤OSの乗っ取りにつながり得るとCISAが説明しています。対象は6210／7210／8200vの12.4.3-03670以前の12.4.xで、修正版は12.4.3-04052です。12.5.xとSMA 100 Seriesは対象外です",
+      "cvss": "9.8",
+      "cvssNote": "CVSS 3.0、SonicWall評価",
+      "exploit": "悪用確認済み（KEV掲載）",
+      "reality": "悪用確認済み／根拠：CISA KEV 2026-12-28追加",
+      "verify": "KEV・ベンダー公式で確認",
+      "kev": "KEV掲載",
+      "deadline": "2026-12-31",
+      "route": "KEV差分",
+      "os": "OS非依存 / 未確認（専用ファームウェア）",
+      "affected": "6210／7210／8200v、12.4.3-03670以前の12.4.x。12.5.xとSMA 100 Seriesは対象外",
+      "fixed": "12.4.3-04052以降へ更新。管理画面・SSHの到達制限と侵害確認",
+      "action": "12.4.3-04052以降へ更新し侵害確認。検証：KEV・ベンダー公式で確認",
+      "overview": "【続報】現実度が上がりました。12/28にCISA KEVへ追加され、悪用確認済みとなりました。管理コンソールREST APIの認証回避で、設定の閲覧・変更や、SSH到達時はOS乗っ取りにつながり得ます。",
+      "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "sev": "緊急",
+      "product": "Movable Type",
+      "vendor": "シックス・アパート",
+      "category": "CMS",
+      "type": "【続報】2026-12-28にCISA KEVへ追加されました。Listing Frameworkのコード注入で、アカウントなしの遠隔攻撃者がサーバー上で任意のPerlコードを実行し得ます。対象はMovable Type／Advanced 5.1以降（サポート終了版含む）とPremiumで、修正版9.3.3／9.0.13／8.8.9（Premium 2.21含む）は12/22公開済みです。未更新期間のログ確認が必要です",
+      "cvss": "9.8",
+      "cvssNote": "CVSS 3.0）／9.3（CVSS 4.0",
+      "exploit": "悪用確認済み（KEV掲載）",
+      "reality": "悪用確認済み／根拠：CISA KEV 2026-12-28追加、シックス・アパートの攻撃観測公表",
+      "verify": "KEV・ベンダー公式で確認",
+      "kev": "KEV掲載",
+      "deadline": "2026-12-31",
+      "route": "KEV差分",
+      "os": "OS非依存 / 未確認",
+      "affected": "5.1以降（サポート終了版含む）、Premium含む。9.3.2／9.0.12／8.8.8以前等",
+      "fixed": "9.3.3／9.0.13／8.8.9（Premium 2.21）へ更新しログ確認",
+      "action": "9.3.3／9.0.13／8.8.9へ更新しログ確認。検証：KEV・ベンダー公式で確認",
+      "overview": "【続報】12/28にCISA KEVへ追加されました。Listing Frameworkの不備で、アカウントなしにPerlコードを実行し得ます。修正版は12/22公開済みです。",
+      "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+    },
+    {
+      "cve": "未割当（Halo2Shell）",
+      "sev": "緊急",
+      "product": "HaloPSA",
+      "vendor": "Halo Service Solutions",
+      "category": "MSP基盤（PSA）",
+      "type": "MSP・社内IT向けチケット／PSA基盤HaloPSAで、認証なしの要求からSYSTEM権限のコード実行に至る検証コード「Halo2Shell」が2026-12-27に公開され、未更新の自前運用環境で実悪用が確認されました。ホスト型は修正・復旧済みで、自前運用向け修正版はStable 2.250.115／Beta 2.264.9と報じられています。CVEは未割当で、対象バージョン範囲の全容は未確認です",
+      "cvss": "9.8",
+      "cvssNote": "研究者評価",
+      "exploit": "悪用確認済み（KEV未掲載）",
+      "reality": "悪用確認済み／根拠：Huntress SOCの実悪用観測とHalo公表（二次情報）",
+      "verify": "二次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "SNSソーシャルサーチ（手がかり）・二次情報",
+      "os": "OS非依存 / 未確認",
+      "affected": "自前運用環境（検証は2.250.112。範囲全容は未確認）。ホスト型は修正済み",
+      "fixed": "Stable 2.250.115／Beta 2.264.9へ更新。更新まで到達停止",
+      "action": "HaloPSAを修正版（Stable 2.250.115／Beta 2.264.9へ更新。更新まで到達停止）へ更新",
+      "overview": "MSP・社内IT向けチケット／PSA基盤HaloPSAで、認証なしの要求からSYSTEM権限のコード実行に至る検証コード「Halo2Shell」が2026-12-27に公開され、未更新の自前運用環境で実悪用が確認されました。ホスト型は修正・復旧済みで、自前運用向け修正版はStable 2.250.115／Beta 2.264.9と報じられています。CVEは未割当で、対象バージョン範囲の全容は未確認ですの不具合です。自前運用環境（検証は2.250.112。範囲全容は未確認）。ホスト型は修正済み が影響を受けます。修正版は Stable 2.250.115／Beta 2.264.9へ更新。更新まで到達停止 です。",
+      "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "sev": "緊急",
+      "product": "Rocket Terminal Emulator Web Edition",
+      "vendor": "Rocket Software",
+      "category": "基幹接続（ターミナル）",
+      "type": "【続報（未掲載分）】2026-12-28にCISA KEVへ追加されました。RTE Webの重要機能への認証欠如で、認証なしの攻撃者がWebSocket経由のTCP接続の踏み台として使い、通常到達できない内部ネットワークやホストへ接続し得ます。対象はRTE Web 10.x全般で、修正版10.3.1.5は12/22提供済みです。Web Deployment Managerも同版で修正され、保存されたメインフレーム認証情報の変更が案内されています",
+      "cvss": "7.2",
+      "cvssNote": "CVSS 3.1）／6.9（CVSS 4.0",
+      "exploit": "悪用確認済み（KEV掲載）",
+      "reality": "悪用確認済み／根拠：CISA KEV 2026-12-28追加、Rocket Softwareの悪用報告公表",
+      "verify": "KEV・二次情報で確認（ベンダー公表引用）",
+      "kev": "KEV掲載",
+      "deadline": "2026-12-31",
+      "route": "KEV差分",
+      "os": "OS非依存 / 未確認",
+      "affected": "RTE Web 10.x全般、WDMも対象",
+      "fixed": "10.3.1.5へ更新し保存認証情報を変更",
+      "action": "Rocket Terminal Emulator Web Editionを修正版（10.3.1.5へ更新し保存認証情報を変更）へ更新",
+      "overview": "【続報（未掲載分）】2026-12-28にCISA KEVへ追加されました。RTE Webの重要機能への認証欠如で、認証なしの攻撃者がWebSocket経由のTCP接続の踏み台として使い、通常到達できない内部ネットワークやホストへ接続し得ます。対象はRTE Web 10.x全般で、修正版10.3.1.5は12/22提供済みです。Web Deployment Managerも同版で修正され、保存されたメインフレーム認証情報の変更が案内されていますの不具合です。RTE Web 10.x全般、WDMも対象 が影響を受けます。修正版は 10.3.1.5へ更新し保存認証情報を変更 です。",
+      "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+    },
+    {
+      "cve": "CVE-2026-158844",
+      "sev": "高",
+      "product": "GROWI",
+      "vendor": "GROWI, Inc.",
+      "category": "Wiki（国内）",
+      "type": "招待ユーザー有効化APIの権限チェック欠如（CWE-862）で、有効なログインセッションを持つユーザーが管理者の設定した制限を外し、制限されたページを閲覧・編集し得ます。対象はv1.0.0〜v8.0.11、修正版はv8.0.12です。開発者は悪用は未確認としつつ、悪用が疑われる事象の報告があると説明しています。更新しても改変済みアカウント設定は戻らないため確認が必要です",
+      "cvss": "8.6",
+      "cvssNote": "CVSS 4.0）／8.1（CVSS 3.1",
+      "exploit": "悪用疑い報告あり（確定は未確認、KEV未掲載）",
+      "reality": "悪用情報あり（未検証）／根拠：JVN JVNVU#91629745が引用する開発者説明（範囲：JVN・JPCERT・KEV）",
+      "verify": "JVN一次情報で確認",
+      "kev": "",
+      "deadline": "",
+      "route": "JVN RSS",
+      "os": "OS非依存 / 未確認",
+      "affected": "v1.0.0〜v8.0.11",
+      "fixed": "v8.0.12以降へ更新（v8.0.13以降が望ましい）。アカウント設定確認",
+      "action": "GROWIを修正版（v8.0.12以降へ更新（v8.0.13以降が望ましい）。アカウント設定確認）へ更新",
+      "overview": "招待ユーザー有効化APIの権限チェック欠如（CWE-862）で、有効なログインセッションを持つユーザーが管理者の設定した制限を外し、制限されたページを閲覧・編集し得ます。対象はv1.0.0〜v8.0.11、修正版はv8.0.12です。開発者は悪用は未確認としつつ、悪用が疑われる事象の報告があると説明しています。更新しても改変済みアカウント設定は戻らないため確認が必要ですの不具合です。v1.0.0〜v8.0.11 が影響を受けます。修正版は v8.0.12以降へ更新（v8.0.13以降が望ましい）。アカウント設定確認 です。",
+      "url": "https://jvn.jp/vu/JVNVU91629745/"
+    }
+  ],
+  "actions": [
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "SonicWall SMA1000（6210／7210／8200v）の12.4.xは12.4.3-04052以降へ更新し、更新前後で管理画面・SSHへの到達制限と侵害有無の確認を行う。CISAの対応目安は2026-12-31です（ネットワーク管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "Movable Typeは9.3.3／9.0.13／8.8.9（Premiumは9.3.3／9.0.13／2.21）へ更新し、12/22以降未更新だった期間のアクセスログと管理者アカウントを確認する。CISAの対応目安は2026-12-31です（Web管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "HaloPSAを自前運用する場合はインターネット到達を止めたうえでStable 2.250.115／Beta 2.264.9へ更新し、不審なAPIアプリケーションや管理者パスワード変更がないか確認する（情シス／MSP担当）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "PaperCut NG/MFは本日08:00提供予定の26.0.8／25.0.15へ更新する。24以前は26へ移行してから適用し、更新までインターネット到達の遮断と侵害確認を継続する（情シス／印刷基盤管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "Rocket Terminal Emulator Web Edition／Web Deployment Managerは10.3.1.5へ更新し、保存されたメインフレーム認証情報を変更してアクセスログを確認する。CISAの対応目安は2026-12-31です（基幹系管理者）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "GROWIはv8.0.12以降へ更新し（v8.0.13以降が望ましい）、覚えのないアカウント有効化や閲覧専用解除がないかユーザー管理画面を確認する（情シス）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今日中",
+      "today": true,
+      "text": "ミンカブ、デジタル庁、グロービス、LINE MUSIC、イオン等を名乗る便乗連絡に警戒する。パスワード変更や再ログインは公式サイト・公式アプリから直接行い、メールのリンクから入力しない（全社員）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "今週中",
+      "today": false,
+      "text": "マイナポータルは12/29 0:00〜1/4 8:30に全体停止中のため、電子申請等を要する業務は窓口・郵送等の代替手順を使う（総務／情シス）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "継続",
+      "today": false,
+      "text": "Chrome P-256期限対応（期限2027-03-15）：自社サイトの証明書チェーンを確認し、CA・ホスティング事業者に移行計画を確認する（サイト保守）",
+      "owner": " ・ 対象: "
+    },
+    {
+      "deadline": "継続",
+      "today": false,
+      "text": "年末年始対策（IPA 12/17公表）：外部公開アプリと外部サービスの棚卸し、保有データの再点検、休暇中の連絡体制を確認する。通知の宛先が個人メールだけになっていないかテスト通知で確かめる（情シス）",
+      "owner": " ・ 対象: "
+    }
+  ],
+  "incidents": [
+    {
+      "title": "ミンカブ・ジ・インフォノイド（法人向け金融情報サービス）",
+      "date": "2026-12-28 公表",
+      "count": "約28万件",
+      "method": "法人向けFX・商品先物情報サービスのログイン情報管理DBサーバーへの不正アクセスを12/21に確認し、保有情報が第三者に参照されたと公表",
+      "impact": "ID・パスワード約28万件、氏名約2,300件、メールアドレス約120件（項目別件数で重複含み）。売買・送金機能はなく、金融機関口座のログイン情報ではないと説明。パスワード保存形式と対象者総数は未公表",
+      "note": "金融情報サービス ・ 二次情報で確認（適時開示引用）",
+      "url": "",
+      "ask": "「ミンカブ・ジ・インフォノイド」について、自社で気をつけることは？"
+    },
+    {
+      "title": "デジタル庁（GSSファイル共有サービス）",
+      "date": "2026-12-28 公表",
+      "count": "約6万1千件",
+      "method": "【続報】政府基盤システムGSSのファイル共有サービスへの不正アクセスで、ファイルの一部が外部流出したおそれ。7/30から不正アクセスがあり、11/12検知・停止",
+      "impact": "政府職員らの個人情報約6万1千件（氏名約4万1千件、電話番号・住所各約1万5千件、メールアドレス約5千件、重複含み）の漏えいおそれ。行政文書も漏えいおそれだが内容・件数は未公表。二次被害は未確認",
+      "note": "政府基盤 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「デジタル庁」について、自社で気をつけることは？"
+    },
+    {
+      "title": "グロービス（経営大学院出願システム）",
+      "date": "2026-12-28 公表",
+      "count": "25,441件",
+      "method": "出願システムで使用するソフトウェアの脆弱性を悪用した不正アクセス。12/24に可能性を判断し一部システムを停止",
+      "impact": "出願システム利用者のメールアドレス、ハッシュ化パスワード、平文の初期パスワード（一部）が漏えい。英語版公表では25,441件、平文初期パスワード確定158人・最大290人と説明。日本語版では件数精査中",
+      "note": "教育・研修 ・ 一次情報（グロービス）で確認",
+      "url": "",
+      "ask": "「グロービス」について、自社で気をつけることは？"
+    },
+    {
+      "title": "LINEヤフー（LINE MUSIC）",
+      "date": "2026-12-28 公表",
+      "count": "約1万5,200人",
+      "method": "外部で入手したとみられるメールアドレス・パスワードによるウェブ版への不正ログイン（12/13〜14）。未利用者のアカウント不正作成も確認",
+      "impact": "国内約1,200人、国外約14,000人の表示名、登録メールアドレス、プロフィール画像URL、有料プラン購入状況等が閲覧された可能性。電話番号・住所・決済情報は対象外。12/14に2段階認証を強制適用",
+      "note": "音楽配信 ・ 二次情報で確認（公式公表引用）",
+      "url": "",
+      "ask": "「LINEヤフー」について、自社で気をつけることは？"
+    },
+    {
+      "title": "イオンリテール（イオンネットスーパー）",
+      "date": "2026-12-28 公表",
+      "count": "漏えい件数は未公表",
+      "method": "「おうちでイオン イオンネットスーパー」への第三者不正アクセスを確認し、サイトを一時停止。12/26にシステム障害が発生",
+      "impact": "関東・中部・近畿・中国四国で新規注文不可、復旧時期未定。会員情報の漏えい有無は調査中。クレジットカード情報は保持していないと説明。確定済み注文は配達予定",
+      "note": "小売・EC ・ 二次情報で確認",
+      "url": "",
+      "ask": "「イオンリテール」について、自社で気をつけることは？"
+    },
+    {
+      "title": "海洋研究開発機構（JAMSTEC）",
+      "date": "2026-12-28 公表",
+      "count": "267人＋118ファイル",
+      "method": "研究船3隻の乗船者向けサーバー（12/21）と横浜研究所公開サーバー（12/24）への不正アクセス",
+      "impact": "研究者ら267人分の氏名・所属・連絡先と、未公開を含む観測データ118ファイルが漏えい。地球シミュレータ論文著者1,040人分は公開済み情報。船の運航・安全保障情報への影響はないと説明",
+      "note": "研究機関 ・ 二次情報で確認",
+      "url": "",
+      "ask": "「海洋研究開発機構」について、自社で気をつけることは？"
+    },
+    {
+      "title": "高島屋（タカシマヤセゾンカード）",
+      "date": "2026-12-28 公表",
+      "count": "27人",
+      "method": "【続報】クレディセゾン監視システム不正アクセスの波及。発行カードの一部顧客情報が漏えいした可能性",
+      "impact": "対象は現状27人で、顧客識別番号の漏えい疑い。カード番号・暗証番号・セキュリティコードの漏えいは未確認。タカシマヤカード等は対象外",
+      "note": "百貨店・カード ・ 二次情報で確認",
+      "url": "",
+      "ask": "「高島屋」について、自社で気をつけることは？"
+    },
+    {
+      "title": "デジタル庁（マイナポータル）",
+      "date": "2026-12-29 公表",
+      "count": "-",
+      "method": "【続報】不正アクセスを踏まえた計画的全体停止が12/29 0:00に開始",
+      "impact": "1/4 8:30まで全体停止予定。自分の情報の閲覧と健康保険証利用登録も不可。医療機関・薬局でのマイナ保険証利用には影響がないと説明",
+      "note": "政府・行政手続き ・ 二次情報で確認",
+      "url": "",
+      "ask": "「デジタル庁」について、自社で気をつけることは？"
+    }
+  ],
+  "incidentsNote": "2026/12/29 | 12/28公表分と続報を掲載",
+  "vendors": [
+    {
+      "name": "PaperCut（NG/MF）",
+      "status": "更新あり（続報）",
+      "hasUpdate": true,
+      "body": "【続報】修正版26.0.8／25.0.15は本日12/29 08:00（日本時間）提供予定。作成時点では提供開始・CVE番号は未確認。08:00に更新し、到達遮断と侵害確認を継続",
+      "meta": "Tier 隠れた境界（印刷管理） ・ X引用: 確認なし",
+      "url": "https://labs.beazley.security/advisories/BSL-A1277",
+      "ask": "「PaperCut（NG/MF）」の今日の更新について教えて"
+    },
+    {
+      "name": "シックス・アパート（Movable Type）",
+      "status": "更新あり（続報）",
+      "hasUpdate": true,
+      "body": "【続報】CVE-2026-139968が12/28にCISA KEVへ追加。修正版は12/22公開済み。修正版へ更新しログ確認",
+      "meta": "Tier Tier 1（国内CMS） ・ X引用: 確認なし",
+      "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+      "ask": "「シックス・アパート（Movable Type）」の今日の更新について教えて"
+    },
+    {
+      "name": "SonicWall（SMA1000）",
+      "status": "更新あり（続報）",
+      "hasUpdate": true,
+      "body": "【続報】CVE-2026-152654が12/28にCISA KEVへ追加され現実度が上昇。12.4.3-04052以降へ更新し侵害確認",
+      "meta": "Tier Tier 1（境界機器） ・ X引用: 確認なし",
+      "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+      "ask": "「SonicWall（SMA1000）」の今日の更新について教えて"
+    },
+    {
+      "name": "Google（Chrome） / その他Tier 1（NAS・ネットワーク機器等） / 隠れた境界カテゴリ（IP-KVM・シリアルコンソール・UPS/PDU・複合機・プリンタ・カメラ） 等（Tier 1 一括）",
+      "status": "新規なし・継続注意",
+      "hasUpdate": false,
+      "body": "本日の新規公式更新は確認できず。継続して各ベンダーの公式アドバイザリを確認してください。",
+      "meta": "Tier 1 ・ X引用: 確認なし",
+      "url": null,
+      "ask": null
+    }
+  ],
+  "ipa": [
+    {
+      "category": "JPCERT",
+      "date": "2026-12-29",
+      "dedup": "→ 新規",
+      "title": "JPCERT/CC注意喚起：本日新規なし",
+      "body": "RSS確認。最新は12/24更新のMovable Type注意喚起（at260042）",
+      "url": "https://www.jpcert.or.jp/rss/jpcert.rdf",
+      "ask": "「JPCERT/CC注意喚起：本日新規なし」について、要点を教えて"
+    },
+    {
+      "category": "JVN",
+      "date": "2026-12-28",
+      "dedup": "→ 既出→脆弱性マスター参照",
+      "title": "JVN：GROWI権限チェック欠如（JVNVU#91629745）／Tera Term更新（JVN#95360045）",
+      "body": "GROWIは脆弱性マスター掲載。Tera Termは12/8公表分のCVE・影響・修正版の明確化で、既掲載のため再掲載しない",
+      "url": "https://jvn.jp/vu/JVNVU91629745/",
+      "ask": "「JVN：GROWI権限チェック欠如／Tera Term更新」について、要点を教えて"
+    },
+    {
+      "category": "KEV",
+      "date": "2026-12-28",
+      "dedup": "→ 新規",
+      "title": "CISA KEV：新規追加3件",
+      "body": "Movable Type、SonicWall SMA1000、Rocket Terminal Emulator。カタログ総数1,870件、CISAの対応目安はいずれも2026-12-31",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "ask": "「CISA KEV：新規追加3件」について、要点を教えて"
+    },
+    {
+      "category": "SCS",
+      "date": "2026-12-29",
+      "dedup": "→ 新規",
+      "title": "SCS評価制度：本日新規更新は確認できず",
+      "body": "12/24の評価機関等公表以降、新規更新は確認できず。下段に機械収集リストを掲載",
+      "url": "https://iaudit.jp/column/scs-evaluation-audit/",
+      "ask": "「SCS評価制度：本日新規更新は確認できず」について、要点を教えて"
+    }
+  ],
+  "social": {
+    "note": "Instagram の検索は承認済みクエリ4件で検索のみ実施（投稿はしません）。X は API 未接続のため、X引用は二次情報のみを確認しています。海外動向は2026-12-29 ダッシュボード収集分です。",
+    "overseasLabel": "海外動向: ",
+    "overseas": "HaloPSA「Halo2Shell」（海外公表）（CVE未割当、12/27に検証コード公開、12/28に未更新自前運用環境で実悪用確認。日本国内の利用状況・被害は未確認。脆弱性マスターに掲載）／ SonicWall／Rocket KEV追加（海外公表）（CVE-2026-152654／CVE-2026-155261、12/28にCISA KEVへ追加。日本国内被害は未確認。脆弱性マスターに掲載）／ PaperCut NG/MFゼロデイ悪用（続報）（CVE未公表、【続報】修正版は本日12/29 08:00（日本時間）提供予定。日本国内の利用状況・被害は未確認）",
+    "searchLabel": "本日の検索状況: ",
+    "searchStatus": "Instagram ソーシャルサーチで0件検出（検証状態はいずれも「SNS投稿・未確認」）。X は未接続、X引用は 確認なし（X引用・二次情報）",
+    "items": []
+  },
+  "notes": "※ 漏えい件数合計は公表された最大値・確定値の単純合計で、区分・事案間の重複を含みます。ミンカブはID・パスワード約28万件、デジタル庁GSSは約6万1千件、グロービスは25,441件、LINE MUSICは約1万5,200人です。イオン・高島屋等は調査中・内数のため合計の読み方に注意してください。",
+  "sources": [
+    {
+      "label": "SonicWall SMA1000認証回避（CVE-2026-152654）",
+      "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+    },
+    {
+      "label": "Movable Typeコード実行（CVE-2026-139968）",
+      "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+    },
+    {
+      "label": "HaloPSA「Halo2Shell」（）",
+      "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+    },
+    {
+      "label": "PaperCut NG/MF修正版本日提供（）",
+      "url": "https://labs.beazley.security/advisories/BSL-A1277"
+    },
+    {
+      "label": "ミンカブID・パスワード参照（）",
+      "url": "https://sitepick.jp/articles/minkabu-solution-incident/"
+    },
+    {
+      "label": "Rocket Terminal Emulator Web Edition（CVE-2026-155261）",
+      "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+    },
+    {
+      "label": "GROWI（CVE-2026-158844）",
+      "url": "https://jvn.jp/vu/JVNVU91629745/"
+    },
+    {
+      "label": "JPCERT/CC注意喚起：本日新規なし",
+      "url": "https://www.jpcert.or.jp/rss/jpcert.rdf"
+    },
+    {
+      "label": "CISA KEV：新規追加3件",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "label": "SCS評価制度：本日新規更新は確認できず",
+      "url": "https://iaudit.jp/column/scs-evaluation-audit/"
+    }
+  ],
+  "qaRules": [
+    {
+      "keys": [
+        "一番危ない",
+        "いちばん危ない",
+        "最優先",
+        "まず何を",
+        "今日の要点",
+        "top5",
+        "TOP5"
+      ],
+      "answer": "今日一番危ないのは SonicWall SMA1000認証回避（CVE-2026-152654 ・ CVSS 9.8 (v3) ・ 悪用確認済み（KEV掲載））だよ。【続報】現実度が上がりました。12/28にCISA KEVへ追加され、悪用確認済みとなりました。管理コンソールREST APIの認証回避で、設定の閲覧・変更や、SSH到達時はOS乗っ取りにつながり得ます。まずやることは 12.4.3-04052以降へ更新し侵害確認。検証：KEV・ベンダー公式で確認だよ。",
+      "grounds": [
+        "TOP5 #1",
+        "SonicWall SMA1000認証回避"
+      ]
+    },
+    {
+      "keys": [
+        "SonicWall SMA1000認証回避",
+        "CVE-2026-152654"
+      ],
+      "answer": "【続報】現実度が上がりました。12/28にCISA KEVへ追加され、悪用確認済みとなりました。管理コンソールREST APIの認証回避で、設定の閲覧・変更や、SSH到達時はOS乗っ取りにつながり得ます。対策は 12.4.3-04052以降へ更新し侵害確認。検証：KEV・ベンダー公式で確認だよ。",
+      "grounds": [
+        "TOP5 #1",
+        "SonicWall SMA1000認証回避"
+      ]
+    },
+    {
+      "keys": [
+        "Movable Typeコード実行",
+        "CVE-2026-139968"
+      ],
+      "answer": "【続報】12/28にCISA KEVへ追加されました。Listing Frameworkの不備で、アカウントなしにPerlコードを実行し得ます。修正版は12/22公開済みです。対策は 9.3.3／9.0.13／8.8.9へ更新しログ確認。検証：KEV・ベンダー公式で確認だよ。",
+      "grounds": [
+        "TOP5 #2",
+        "Movable Typeコード実行"
+      ]
+    },
+    {
+      "keys": [
+        "HaloPSA「Halo2Shell」",
+        "HaloPSA「Halo2Shell」"
+      ],
+      "answer": "MSP向けPSA基盤HaloPSAで、認証なしにSYSTEM権限でコードを実行し得る検証コードが12/27公開され、未更新の自前運用環境で実悪用が確認されました。ホスト型は修正済みです。対策は 自前運用は到達を止めて2.250.115／2.264.9へ更新。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #3",
+        "HaloPSA「Halo2Shell」"
+      ]
+    },
+    {
+      "keys": [
+        "PaperCut NG/MF修正版本日提供",
+        "PaperCut NG/MF修正版本日提供"
+      ],
+      "answer": "【続報】悪用確認済みゼロデイ連鎖の修正版26.0.8／25.0.15が本日12/29 08:00（日本時間）提供予定です。作成時点では提供開始は未確認です。対策は 08:00に更新し、到達遮断と侵害確認を継続。検証：二次情報で確認だよ。",
+      "grounds": [
+        "TOP5 #4",
+        "PaperCut NG/MF修正版本日提供"
+      ]
+    },
+    {
+      "keys": [
+        "ミンカブID・パスワード参照",
+        "ミンカブID・パスワード参照"
+      ],
+      "answer": "法人向けFX・商品先物情報サービスのログイン情報管理DBへ不正アクセスがあり、ID・パスワード約28万件、氏名約2,300件、メールアドレス約120件が第三者に参照されたと公表されました。取引口座の認証情報ではないと説明されています。対策は パスワード変更と便乗連絡警戒。検証：二次情報で確認（適時開示引用）だよ。",
+      "grounds": [
+        "TOP5 #5",
+        "ミンカブID・パスワード参照"
+      ]
+    },
+    {
+      "keys": [
+        "KEV",
+        "期限",
+        "対応期限",
+        "けーぶ"
+      ],
+      "answer": "KEVに載っているのは CVE-2026-152654（KEV掲載（CISAの対応目安 2026-12-31））、CVE-2026-139968（KEV掲載（CISAの対応目安 2026-12-31））、CVE-2026-155261（KEV掲載（CISAの対応目安 2026-12-31）） だよ。期限が近いものから片付けよう。",
+      "grounds": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "keys": [
+        "漏えい",
+        "情報漏えい",
+        "国内",
+        "事案"
+      ],
+      "answer": "国内では ミンカブ・ジ・インフォノイド（法人向け金融情報サービス）（約28万件）など 8件の事案が公表されているよ。漏えい合計は 最大値単純合計 約38万件等 だよ。",
+      "grounds": [
+        "国内事案"
+      ]
+    },
+    {
+      "keys": [
+        "PaperCut（NG/MF）"
+      ],
+      "answer": "PaperCut（NG/MF）の今日の更新は 【続報】修正版26.0.8／25.0.15は本日12/29 08:00（日本時間）提供予定。作成時点では提供開始・CVE番号は未確認。08:00に更新し、到達遮断と侵害確認を継続 だよ。",
+      "grounds": [
+        "PaperCut（NG/MF）"
+      ]
+    },
+    {
+      "keys": [
+        "シックス・アパート（Movable Type）"
+      ],
+      "answer": "シックス・アパート（Movable Type）の今日の更新は 【続報】CVE-2026-139968が12/28にCISA KEVへ追加。修正版は12/22公開済み。修正版へ更新しログ確認 だよ。",
+      "grounds": [
+        "シックス・アパート（Movable Type）"
+      ]
+    },
+    {
+      "keys": [
+        "SonicWall（SMA1000）"
+      ],
+      "answer": "SonicWall（SMA1000）の今日の更新は 【続報】CVE-2026-152654が12/28にCISA KEVへ追加され現実度が上昇。12.4.3-04052以降へ更新し侵害確認 だよ。",
+      "grounds": [
+        "SonicWall（SMA1000）"
+      ]
+    },
+    {
+      "keys": [
+        "HaloPSA",
+        "未割当（Halo2Shell）"
+      ],
+      "answer": "HaloPSAMSP・社内IT向けチケット／PSA基盤HaloPSAで、認証なしの要求からSYSTEM権限のコード実行に至る検証コード「Halo2Shell」が2026-12-27に公開され、未更新の自前運用環境で実悪用が確認されました。ホスト型は修正・復旧済みで、自前運用向け修正版はStable 2.250.115／Beta 2.264.9と報じられています。CVEは未割当で、対象バージョン範囲の全容は未確認ですの不具合です。自前運用環境（検証は2.250.112。範囲全容は未確認）。ホスト型は修正済み が影響を受けます。修正版は Stable 2.250.115／Beta 2.264.9へ更新。更新まで到達停止 です。だよ。対策は HaloPSAを修正版（Stable 2.250.115／Beta 2.264.9へ更新。更新まで到達停止）へ更新だよ。",
+      "grounds": [
+        "未割当（Halo2Shell）",
+        "HaloPSA"
+      ]
+    },
+    {
+      "keys": [
+        "Rocket Terminal Emulator Web Edition",
+        "CVE-2026-155261"
+      ],
+      "answer": "Rocket Terminal Emulator Web Edition【続報（未掲載分）】2026-12-28にCISA KEVへ追加されました。RTE Webの重要機能への認証欠如で、認証なしの攻撃者がWebSocket経由のTCP接続の踏み台として使い、通常到達できない内部ネットワークやホストへ接続し得ます。対象はRTE Web 10.x全般で、修正版10.3.1.5は12/22提供済みです。Web Deployment Managerも同版で修正され、保存されたメインフレーム認証情報の変更が案内されていますの不具合です。RTE Web 10.x全般、WDMも対象 が影響を受けます。修正版は 10.3.1.5へ更新し保存認証情報を変更 です。だよ。対策は Rocket Terminal Emulator Web Editionを修正版（10.3.1.5へ更新し保存認証情報を変更）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-155261",
+        "Rocket Terminal Emulator Web Edition"
+      ]
+    },
+    {
+      "keys": [
+        "GROWI",
+        "CVE-2026-158844"
+      ],
+      "answer": "GROWI招待ユーザー有効化APIの権限チェック欠如（CWE-862）で、有効なログインセッションを持つユーザーが管理者の設定した制限を外し、制限されたページを閲覧・編集し得ます。対象はv1.0.0〜v8.0.11、修正版はv8.0.12です。開発者は悪用は未確認としつつ、悪用が疑われる事象の報告があると説明しています。更新しても改変済みアカウント設定は戻らないため確認が必要ですの不具合です。v1.0.0〜v8.0.11 が影響を受けます。修正版は v8.0.12以降へ更新（v8.0.13以降が望ましい）。アカウント設定確認 です。だよ。対策は GROWIを修正版（v8.0.12以降へ更新（v8.0.13以降が望ましい）。アカウント設定確認）へ更新だよ。",
+      "grounds": [
+        "CVE-2026-158844",
+        "GROWI"
+      ]
+    },
+    {
+      "keys": [
+        "天気",
+        "予報",
+        "嵐"
+      ],
+      "answer": "今日のサイバー天気は「雨」だよ。緊急 4 ・ 高 1 ・ KEV 3。国内は 8件、漏えいは 最大値単純合計 約38万件等 だよ。",
+      "grounds": [
+        "今日のサイバー天気",
+        "本日の指標"
+      ]
+    },
+    {
+      "keys": [
+        "対策",
+        "やること",
+        "アクション"
+      ],
+      "answer": "今日やることは SonicWall SMA1000（6210／7210／8200v）の12.4.xは12.4.3-04052以降へ更新し、更新前後で管理画面・SSHへの到達制限と侵害有無の確認を行う。CISAの対応目安は2026-12-31です（ネットワーク管理者）、Movable Typeは9.3.3／9.0.13／8.8.9（Premiumは9.3.3／9.0.13／2.21）へ更新し、12/22以降未更新だった期間のアクセスログと管理者アカウントを確認する。CISAの対応目安は2026-12-31です（Web管理者）、HaloPSAを自前運用する場合はインターネット到達を止めたうえでStable 2.250.115／Beta 2.264.9へ更新し、不審なAPIアプリケーションや管理者パスワード変更がないか確認する（情シス／MSP担当） だよ。",
+      "grounds": [
+        "実施すべき対策",
+        "本日のアクション"
+      ]
+    },
+    {
+      "keys": [
+        "ipa",
+        "IPA",
+        "scs"
+      ],
+      "answer": "IPAの今日の掲載は JPCERT/CC注意喚起：本日新規なし、JVN：GROWI権限チェック欠如（JVNVU#91629745）／Tera Term更新（JVN#95360045）、CISA KEV：新規追加3件、SCS評価制度：本日新規更新は確認できず だよ。",
+      "grounds": [
+        "IPA・SCS評価制度"
+      ]
+    },
+    {
+      "keys": [
+        "instagram",
+        "Instagram",
+        "SNS"
+      ],
+      "answer": "Instagram の検索で 0件検出したよ。内容は未確認として扱うよ。",
+      "grounds": [
+        "海外動向・SNS・Instagram ソーシャルサーチ"
+      ]
+    }
+  ],
+  "qaExamples": [
+    "今日一番危ないのはどれ？まず何をすべき？",
+    "SonicWall SMA1000認証回避の脆弱性はどんな内容？",
+    "KEVの期限が近いものはある？"
+  ]
 }
 };
-var DATE_NAV_DATES = ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"];
-var DATE_NAV_LATEST = "2026-12-28";
+var DATE_NAV_DATES = ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"];
+var DATE_NAV_LATEST = "2026-12-29";
 var DATE_NAV_CURRENT = (function () {
   var v = new URLSearchParams(location.search).get("date");
   return DATE_NAV_DATES.indexOf(v) >= 0 ? v : DATE_NAV_LATEST;
@@ -8300,9 +7866,9 @@ document.getElementById("bubble-news-ask").addEventListener("click", function ()
 
     </script>
     <script>
-// 版スタンプ: inject.py が 2026-12-28T06:41:39+09:00 を生成時刻(ISO)に置換して埋め込む
+// 版スタンプ: inject.py が 2026-12-29T06:41:17+09:00 を生成時刻(ISO)に置換して埋め込む
 (function(){
-  var stamp = "2026-12-28T06:41:39+09:00";
+  var stamp = "2026-12-29T06:41:17+09:00";
   if (stamp.indexOf("@@") === 0) return; // 未置換なら何もしない
   var el = document.getElementById("build-stamp");
   if (el) el.textContent = "版：" + stamp.replace("T"," ").slice(0,16);
