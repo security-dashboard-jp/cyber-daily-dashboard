@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>会計計算 / Total</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#111827;color:#fff;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:16px;gap:12px}
+.total{background:#1f2937;border-radius:20px;padding:16px;text-align:center}
+.total .label{font-size:18px;letter-spacing:.2em;color:#9ca3af}
+.total .amount{font-size:72px;font-weight:800;line-height:1.1}
+.total .items{font-size:20px;color:#d1d5db}
+.item{flex:1;background:#1f2937;border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.item .name{font-size:26px;font-weight:700}
+.item .en{font-size:16px;color:#9ca3af}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.price{font-size:24px;color:#fbbf24;font-weight:700}
+.qty{display:flex;align-items:center;gap:14px}
+button{border:0;border-radius:16px;background:#374151;color:#fff;font-size:36px;width:72px;height:72px;font-weight:700;touch-action:manipulation}
+button:active{background:#4b5563}
+.count{font-size:44px;font-weight:800;min-width:56px;text-align:center}
+.reset{width:100%;height:64px;font-size:24px;background:#7f1d1d}
+</style></head><body>
+<div class="total"><div class="label">合計 / TOTAL</div><div class="amount" id="amount">¥0</div><div class="items" id="items">0 items</div></div>
+<div id="list" style="display:contents"></div>
+<button class="reset" id="reset">リセット / Reset</button>
+<script>
+const products=[
+ {name:"新刊カレンダーセット",en:"Calendar Set",price:2000},
+ {name:"アクリルスタンド",en:"Acrylic Stand",price:2000},
+ {name:"真空マグカップ",en:"Vacuum Mug",price:2000}];
+const counts=[0,0,0];const list=document.getElementById("list");
+products.forEach((p,i)=>{
+ const d=document.createElement("div");d.className="item";
+ d.innerHTML=`<div class="name">${p.name}</div><div class="en">${p.en}</div>
+ <div class="row"><div class="price">¥${p.price.toLocaleString()}</div>
+ <div class="qty"><button aria-label="minus">−</button><div class="count">0</div><button aria-label="plus">＋</button></div></div>`;
+ const [minus,plus]=d.querySelectorAll("button");const c=d.querySelector(".count");
+ minus.onclick=()=>{counts[i]=Math.max(0,counts[i]-1);c.textContent=counts[i];update()};
+ plus.onclick=()=>{counts[i]=Math.min(20,counts[i]+1);c.textContent=counts[i];update()};
+ list.appendChild(d);});
+function update(){
+ const total=counts.reduce((s,n,i)=>s+n*products[i].price,0);
+ const items=counts.reduce((s,n)=>s+n,0);
+ document.getElementById("amount").textContent="¥"+total.toLocaleString();
+ document.getElementById("items").textContent=items+" items";}
+document.getElementById("reset").onclick=()=>{
+ counts.fill(0);document.querySelectorAll(".count").forEach(c=>c.textContent="0");update();};
+update();
+</script></body></html>
